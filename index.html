@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>urPackage — Classic Unreal Engine Tools &amp; UT2004 Character Packs</title>
+  <meta name="description" content="Home of Unrealizer, classic Unreal Engine tools, and UT2004 character packs by urPackage. Made for the Unreal modding community.">
+  <link rel="canonical" href="https://urpackage.github.io/">
+  <meta property="og:site_name" content="urPackage">
+  <meta property="og:title" content="urPackage — Unrealizer &amp; UT2004 Character Packs">
+  <meta property="og:description" content="Inspect, convert, and kitbash classic Unreal Engine characters, weapons, and maps with Unrealizer, plus download UT2004 character packs and follow upcoming ports.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://urpackage.github.io/">
+  <meta property="og:image" content="https://urpackage.github.io/assets/img/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://urpackage.github.io/assets/img/og-preview.jpg">
+  <meta name="theme-color" content="#090808">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="hud-bg" aria-hidden="true">
+    <div class="hud-hex"></div>
+    <div class="hud-sweep"></div>
+    <div class="hud-scanlines"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#top" aria-label="urPackage home">
+        <img src="assets/img/urpackage-lockup.png" alt="urPackage" width="316" height="96">
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#unrealizer">Unrealizer</a>
+        <a href="#packs">Released Packs</a>
+        <a href="#workshop">Workshop</a>
+        <a href="#links">Links</a>
+        <a class="nav-cta" href="https://github.com/urpackage/Unrealizer/releases" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/img/urpackage-keyart.jpg" alt="" aria-hidden="true" width="1920" height="1080" loading="eager" fetchpriority="high">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hud-kicker">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>UNREAL COMMUNITY MOD HUB // urPACKAGE</span>
+        </div>
+
+        <h1 class="hero-title">
+          Classic Unreal Engine Tools &amp; <span class="gold-accent">Character Packs</span>
+        </h1>
+
+        <p class="hero-lead">
+          Open-source asset tools and Unreal Tournament 2004 character packs built for Unreal players, modders, and 3D modelers.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#unrealizer">Explore Unrealizer</a>
+          <a class="btn btn-ghost" href="#packs">Browse Released Packs</a>
+        </div>
+
+        <ul class="social-strip" aria-label="urPackage community profiles">
+          <li><a href="https://github.com/urpackage" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.nexusmods.com/profile/urPackage" target="_blank" rel="noopener noreferrer">Nexus Mods</a></li>
+          <li><a href="https://www.moddb.com/members/urpackage" target="_blank" rel="noopener noreferrer">ModDB</a></li>
+          <li><a href="https://gamebanana.com/members/808304" target="_blank" rel="noopener noreferrer">GameBanana</a></li>
+          <li><a href="https://www.youtube.com/@urPackage" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://steamcommunity.com/id/urpackage" target="_blank" rel="noopener noreferrer">Steam</a></li>
+        </ul>
+
+        <div class="hud-stats" role="list" aria-label="Project overview">
+          <div class="stat-cell" role="listitem">
+            <span class="stat-val">3</span>
+            <span class="stat-label">Released UT2004 Packs</span>
+          </div>
+          <div class="stat-cell" role="listitem">
+            <span class="stat-val">113</span>
+            <span class="stat-label">Ported Characters</span>
+          </div>
+          <div class="stat-cell" role="listitem">
+            <span class="stat-val">UE1–UE3</span>
+            <span class="stat-label">PC + Console Editions</span>
+          </div>
+          <div class="stat-cell" role="listitem">
+            <span class="stat-val">GPL-3.0-or-later</span>
+            <span class="stat-label">Open Source Tooling</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="unrealizer">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">FLAGSHIP TOOL // UNREALIZER v0.1.0</span>
+          <h2>Unrealizer: Made for the Unreal Community</h2>
+          <p class="section-intro">
+            I made <strong>Unrealizer</strong> so anyone can inspect, convert, and kitbash classic Unreal assets in one free desktop app and CLI tool. Point it at game folders you already own, and export characters, weapons, maps, textures, and sounds to glTF, FBX, PNG, WAV, 3D-printable STL/3MF, or UT2004 <code>.usx</code> packages.
+          </p>
+        </div>
+
+        <div class="mixer-callout hud-panel">
+          <div class="mixer-badge">FAVORITE FEATURE</div>
+          <div class="mixer-copy">
+            <h3>Character &amp; Weapon Mixer + Shareable Recipes</h3>
+            <p>
+              Take a head from one character, swap arms from another, or combine weapon barrels, stocks, grips, and custom projectiles right inside the 3D viewer. Mixes save to small <code>.recipe.json</code> files holding only package paths and part picks, so anyone can share builds without posting copyrighted game files. I cannot wait to see what the community creates and shares with each other.
+            </p>
+          </div>
+          <div class="mixer-links">
+            <a class="btn btn-gold btn-sm" href="https://github.com/urpackage/Unrealizer/discussions" target="_blank" rel="noopener noreferrer">Share Recipes on Discussions</a>
+          </div>
+        </div>
+
+        <div class="viewer-showcase hud-panel">
+          <div class="viewer-toolbar">
+            <div class="viewer-tabs" role="tablist" aria-label="Unrealizer interface modes">
+              <button class="tab-btn is-active" type="button" role="tab" id="tab-browser" tabindex="0" aria-selected="true" aria-controls="viewer-stage" data-tab="browser">3D Asset Browser</button>
+              <button class="tab-btn" type="button" role="tab" id="tab-character" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="character">Character Mixer</button>
+              <button class="tab-btn" type="button" role="tab" id="tab-weapon" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="weapon">Weapon Mixer</button>
+              <button class="tab-btn" type="button" role="tab" id="tab-map" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="map">Map Builder</button>
+              <button class="tab-btn" type="button" role="tab" id="tab-photo" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="photo">Photo Mode</button>
+              <button class="tab-btn" type="button" role="tab" id="tab-script" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="script">UnrealScript</button>
+            </div>
+            <div class="viewer-nav-btns">
+              <button class="icon-btn" id="showcase-prev" type="button" aria-label="Previous screenshot">&larr;</button>
+              <button class="icon-btn" id="showcase-next" type="button" aria-label="Next screenshot">&rarr;</button>
+            </div>
+          </div>
+
+          <div class="viewer-stage" id="viewer-stage" role="tabpanel" aria-labelledby="tab-browser">
+            <figure class="viewer-figure">
+              <button class="shot-trigger" id="stage-zoom-btn" type="button" aria-label="Inspect full size: 3D Asset Browser and Skeleton Inspector">
+                <img id="stage-img" src="assets/img/unrealizer-browser.jpg" alt="Unrealizer 3D Asset Browser showing MercFemaleA with skeleton bone overlay" width="1280" height="800" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Click to inspect full size</span>
+              </button>
+              <figcaption class="viewer-caption" aria-live="polite">
+                <div>
+                  <span class="cap-tag" id="stage-kicker">VIEWER // 01 OF 06</span>
+                  <h3 id="stage-title">3D Asset Browser &amp; Skeleton Inspector</h3>
+                  <p id="stage-desc">Scan classic Unreal installs, filter assets by package or type, and inspect meshes, animations, bones, and materials side by side.</p>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="specs-grid">
+          <article class="hud-panel spec-card">
+            <div class="card-head">
+              <span class="card-code">ENGINE SUPPORT // CLASSIC TO CONSOLES</span>
+              <h3>Supported Games &amp; Formats</h3>
+            </div>
+            <dl class="engine-list">
+              <div class="engine-row">
+                <dt>UE1</dt>
+                <dd>Unreal Gold, UT99 PC, UT99 PlayStation 2 (<code>.umd</code>, <code>.lin</code>, AICA audio), and UT99 Dreamcast (<code>.pvr</code>, <code>.adx</code>, <code>.dat</code>).</dd>
+              </div>
+              <div class="engine-row">
+                <dt>UE2</dt>
+                <dd>Unreal Championship 1, UT2003, UT2004, Unreal II (<code>.un2</code>, Golem <code>.gem</code>), and Unreal Championship 2 (Xbox).</dd>
+              </div>
+              <div class="engine-row">
+                <dt>UE3</dt>
+                <dd>Unreal Tournament 3 PC, PS3 (big-endian <code>.xxx</code>, RSX textures, <code>.msf</code> audio), Xbox 360 (LZX, tiled textures, <code>.xma</code> audio), plus <code>--to ut2004</code> export.</dd>
+              </div>
+              <div class="engine-row is-paused">
+                <dt>UE4 / UE5</dt>
+                <dd><strong>Paused:</strong> early <code>.pak</code>, <code>.utoc</code>, and <code>.uasset</code> readers sit in the repo while development focuses on classic UE1–UE3 tools.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="hud-panel spec-card">
+            <div class="card-head">
+              <span class="card-code">COMMAND LINE // QUICK START</span>
+              <h3>CLI Commands</h3>
+              <button class="copy-btn" id="copy-cli-btn" type="button" aria-live="polite" data-copy="unrealizer scan &lt;any-game-file-or-folder&gt;&#10;unrealizer convert &lt;pkg&gt; --to gltf --asset &lt;Name&gt;&#10;unrealizer mix hero.recipe.json -o out/&#10;unrealizer print hero.recipe.json --height 120 -o mini.3mf&#10;unrealizer recipe check hero.recipe.json">Copy commands</button>
+            </div>
+            <pre class="cli-block" tabindex="0"><code><span class="c-dim"># Detect game, list assets, print convert hints</span>
+<span class="c-gold">unrealizer</span> scan &lt;any-game-file-or-folder&gt;
+
+<span class="c-dim"># Export rigged characters, weapons, or maps to glTF / FBX</span>
+<span class="c-gold">unrealizer</span> convert &lt;pkg&gt; --to gltf --asset &lt;Name&gt;
+
+<span class="c-dim"># Build character or weapon mixes from .recipe.json</span>
+<span class="c-gold">unrealizer</span> mix hero.recipe.json -o out/
+
+<span class="c-dim"># Watertight 3D-printable STL / 3MF figurines</span>
+<span class="c-gold">unrealizer</span> print hero.recipe.json --height 120 -o mini.3mf
+
+<span class="c-dim"># Check that a recipe carries no copyrighted game assets</span>
+<span class="c-gold">unrealizer</span> recipe check hero.recipe.json</code></pre>
+            <div class="spec-actions">
+              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage/Unrealizer/releases" target="_blank" rel="noopener noreferrer">Download v0.1.0</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/urpackage/Unrealizer" target="_blank" rel="noopener noreferrer">Source &amp; Docs</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/urpackage/Unrealizer/blob/main/blender/README.md" target="_blank" rel="noopener noreferrer">Blender Add-on</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="packs">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">UT2004 RELEASES // SHIPPED MODS</span>
+          <h2>Released Character Packs</h2>
+          <p class="section-intro">
+            Downloadable UT2004 character packs with team skins, voice banks, custom gibs, and server-ready package layouts.
+          </p>
+        </div>
+
+        <div class="packs-grid">
+          <article class="hud-panel pack-card">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-ut3.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="UT3 Characters for UT2004 (Release 1.3)" data-zoom-alt="UT3 Characters for UT2004 showcase banner with five Unreal Tournament 3 factions" aria-label="Inspect full size: UT3 Characters for UT2004 (Release 1.3)">
+              <img src="assets/img/pack-ut3.jpg" alt="UT3 Characters for UT2004 showcase artwork featuring characters from five factions" width="1280" height="720" loading="lazy">
+              <span class="pack-version">Release 1.3</span>
+            </button>
+            <div class="pack-body">
+              <h3>UT3 Characters for UT2004</h3>
+              <p>All 76 Unreal Tournament 3 multiplayer characters across 5 factions rebuilt for UT2004.</p>
+              <ul class="pack-points">
+                <li>Normal-baked skins and full 4-color team shaders</li>
+                <li>UT3 faction voice banks and custom gib pieces</li>
+                <li>UTComp compatibility for online play</li>
+              </ul>
+              <div class="link-pills">
+                <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2513" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+                <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10" target="_blank" rel="noopener noreferrer">ModDB</a>
+                <a class="pill-link" href="https://youtu.be/f4ZVktA88d0" target="_blank" rel="noopener noreferrer">YouTube Trailer</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hud-panel pack-card">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-uc2.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Unreal Championship 2 Character Pack (FinalRev 5.5.1)" data-zoom-alt="Unreal Championship 2 Character Pack showcase with Raiden, Malcolm, and Jackhammer" aria-label="Inspect full size: Unreal Championship 2 Character Pack (FinalRev 5.5.1)">
+              <img src="assets/img/pack-uc2.jpg" alt="Unreal Championship 2 Character Pack artwork showcasing UC2 champions ported to UT2004" width="1280" height="720" loading="lazy">
+              <span class="pack-version">FinalRev 5.5.1</span>
+            </button>
+            <div class="pack-body">
+              <h3>Unreal Championship 2 Character Pack</h3>
+              <p>36 Unreal Championship 2 Xbox characters converted for Unreal Tournament 2004.</p>
+              <ul class="pack-points">
+                <li>Team shaders, UC2 voice banks, and bot portraits</li>
+                <li>Custom Karma ragdolls and species setups</li>
+                <li>Server-safe package layout tested on OldUnreal</li>
+              </ul>
+              <div class="link-pills">
+                <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2472" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+                <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean" target="_blank" rel="noopener noreferrer">ModDB</a>
+                <a class="pill-link" href="https://gamebanana.com/mods/233179" target="_blank" rel="noopener noreferrer">GameBanana</a>
+                <a class="pill-link" href="https://ut99.org/viewtopic.php?t=17419" target="_blank" rel="noopener noreferrer">UT99.org</a>
+                <a class="pill-link" href="https://www.oldunreal.com/phpBB3/viewtopic.php?t=11551" target="_blank" rel="noopener noreferrer">OldUnreal</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="hud-panel pack-card">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-hebeny.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Hebeny (UC1 Memphis) for UT2004 (v1.0)" data-zoom-alt="Hebeny UC1 Memphis character in UT2004 showing front, side, and back views with gold and teal armor" aria-label="Inspect full size: Hebeny (UC1 Memphis) for UT2004 (v1.0)">
+              <img src="assets/img/pack-hebeny.jpg" alt="Hebeny UC1 Memphis character rendered in UT2004 with Unreal Championship gloss shaders" width="1280" height="720" loading="lazy">
+              <span class="pack-version">v1.0</span>
+            </button>
+            <div class="pack-body">
+              <h3>Hebeny (UC1 Memphis)</h3>
+              <p>Adds the 2002 Xbox Unreal Championship face art and gloss shader stock UT2004 left out for Hebeny.</p>
+              <ul class="pack-points">
+                <li>Genuine 2002 Xbox face texture and <code>TexEnvMap</code> gloss</li>
+                <li>4 team skins, 1.5x gibs, and Xbox SFX</li>
+                <li>Tested on OldUnreal 3374 with UTComp support</li>
+              </ul>
+              <div class="link-pills">
+                <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2515" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
+                <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10" target="_blank" rel="noopener noreferrer">ModDB</a>
+                <a class="pill-link" href="https://gamebanana.com/mods/749140" target="_blank" rel="noopener noreferrer">GameBanana</a>
+                <a class="pill-link" href="https://youtu.be/dxcK8zIC1EI" target="_blank" rel="noopener noreferrer">YouTube Trailer</a>
+                <a class="pill-link" href="https://ut99.org/viewtopic.php?t=17418" target="_blank" rel="noopener noreferrer">UT99.org</a>
+                <a class="pill-link" href="https://www.oldunreal.com/phpBB3/viewtopic.php?t=11550" target="_blank" rel="noopener noreferrer">OldUnreal</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workshop">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">PORTFOLIO // WORK IN PROGRESS</span>
+          <h2>In the Workshop (WIPs)</h2>
+          <p class="section-intro">
+            Upcoming character ports and classic mod updates on the workbench.
+          </p>
+        </div>
+
+        <div class="wip-grid">
+          <article class="hud-panel wip-card">
+            <span class="wip-status">ACTIVE WIP</span>
+            <h3>UT99 Characters for UT2004</h3>
+            <p>Classic PC, PlayStation 2, and Dreamcast Unreal Tournament rosters rigged onto UT2004 skeletons with original skins.</p>
+          </article>
+
+          <article class="hud-panel wip-card">
+            <span class="wip-status">ACTIVE WIP</span>
+            <h3>Unreal II Characters for UT2004</h3>
+            <p>Golem-engine character conversions from <em>Unreal II: The Awakening</em> rebuilt for Unreal Tournament 2004.</p>
+          </article>
+
+          <article class="hud-panel wip-card">
+            <span class="wip-status">VERSION 2.0</span>
+            <h3>UT99 Robots for UT3</h3>
+            <p>Remastered Xan Mk.I and classic Unreal Tournament 99 robot combatants updated for Unreal Tournament 3.</p>
+          </article>
+
+          <article class="hud-panel wip-card">
+            <span class="wip-status">RESTORATION</span>
+            <h3>urPackage UT2004 Restoration Pack</h3>
+            <p>Recovered classic <code>urPackage</code> releases fixed and repackaged for current OldUnreal UT2004 builds.</p>
+          </article>
+
+          <article class="hud-panel wip-card">
+            <span class="wip-status">R&amp;D TESTS</span>
+            <h3>Experimental Rigging Tests</h3>
+            <p>Pipeline tests pushing Unrealizer's skeletal retargeting and shader baking across older engine formats.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="links">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">CHANNELS // COMMUNITY</span>
+          <h2>urPackage Profiles &amp; Mirrors</h2>
+          <p class="section-intro">
+            Follow releases, watch trailers, or share Unrealizer mixes in community threads.
+          </p>
+        </div>
+
+        <div class="channels-grid">
+          <a class="hud-panel channel-card" href="https://github.com/urpackage" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">CODE &amp; RELEASES</span>
+            <h3>GitHub</h3>
+            <p>Unrealizer source code, desktop installers, recipe checks, and Discussions.</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://www.nexusmods.com/profile/urPackage" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">MOD HOST</span>
+            <h3>Nexus Mods</h3>
+            <p>UT3 Characters v1.3, UC2 FinalRev 5.5.1, Hebeny UC1 v1.0, and changelogs.</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://www.moddb.com/members/urpackage" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">ADDONS &amp; DEVLOGS</span>
+            <h3>ModDB</h3>
+            <p>Download mirrors, image galleries, and release news.</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://gamebanana.com/members/808304" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">MOD MIRROR</span>
+            <h3>GameBanana</h3>
+            <p>Community mirrors for UC2 Character Pack and Hebeny (UC1 Memphis).</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://www.youtube.com/@urPackage" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">TRAILERS &amp; GUIDES</span>
+            <h3>YouTube</h3>
+            <p>Release trailers, tool walkthroughs, and side-by-side character comparisons.</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://steamcommunity.com/id/urpackage" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">PLAYER PROFILE</span>
+            <h3>Steam</h3>
+            <p>In-game screenshots, mod links, and match invites.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand"><strong>urPackage</strong> — Classic Unreal Engine Tools &amp; Character Packs</p>
+        <p class="footer-note">
+          Unrealizer is free software under GPL-3.0-or-later and ships zero copyrighted game assets. Always use files from games you own. All packs and mods here are free fan projects for the Unreal community.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/urpackage/Unrealizer" target="_blank" rel="noopener noreferrer">Unrealizer Repo</a>
+        <a href="https://github.com/urpackage/Unrealizer/discussions" target="_blank" rel="noopener noreferrer">Recipe Discussions</a>
+        <a href="https://github.com/urpackage/Unrealizer/blob/main/LEGAL.md" target="_blank" rel="noopener noreferrer">LEGAL.md</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog hud-panel">
+      <div class="lightbox-bar">
+        <span id="lightbox-title">Screenshot preview</span>
+        <button class="icon-btn" id="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      </div>
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Full-size preview image" width="1280" height="800">
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

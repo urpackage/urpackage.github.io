@@ -1,0 +1,21 @@
+# urPackage Mod Hub
+
+Static GitHub Pages site for **urPackage** (`https://urpackage.github.io/`), showcasing:
+
+- **[Unrealizer](https://github.com/urpackage/Unrealizer)** (`GPL-3.0-or-later`): Classic Unreal Engine converter, 3D viewer, and Character & Weapon Mixer
+- **Released UT2004 character packs:** UT3 Characters for UT2004 (Release 1.3), Unreal Championship 2 Character Pack (FinalRev 5.5.1), and Hebeny (UC1 Memphis, v1.0)
+- **Workshop WIPs** and community links (GitHub, Nexus Mods, ModDB, GameBanana, YouTube, Steam)
+
+## Local preview
+
+```bash
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Then open `http://127.0.0.1:8765/`.
+
+## Assets & Licensing
+
+- Site layout and scripts cover the **urPackage** mod catalog and link directly to off-site downloads and [Unrealizer](https://github.com/urpackage/Unrealizer).
+- Promotional banners and screenshots live in `assets/img/` as metadata-stripped web images derived from **urPackage** mod galleries and Unrealizer viewer captures.
+- This repository ships zero copyrighted game files.
