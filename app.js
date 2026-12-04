@@ -5,7 +5,7 @@
       src: "assets/img/unrealizer-browser.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 3D Asset Browser in the Slate theme showing MercFemaleB with skeleton overlay",
+      alt: "Unrealizer 0.3.5 3D Asset Browser in the Slate theme showing MercFemaleB with skeleton overlay",
       kicker: "VIEWER // 01 OF 07",
       title: "3D Asset Browser & Studio Viewport",
       desc: "Scan classic Unreal installs, filter assets by package or type, double-click textures, audio, or scripts to open them, and inspect meshes clearly on the bright Studio Grey backdrop."
@@ -15,7 +15,7 @@
       src: "assets/img/unrealizer-themes.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 in Studio Light theme and Clay shading mode showing UT3 Krall with Theme menu open",
+      alt: "Unrealizer 0.3.5 in Studio Light theme and Clay shading mode showing UT3 Krall with Theme menu open",
       kicker: "VIEWER // 02 OF 07",
       title: "UI Themes, Studio Backdrops & Clay Shading",
       desc: "Switch between five UI themes, seven viewport backdrops plus a custom color picker, four lighting rigs, a live brightness slider, and Clay shading to inspect mesh forms clearly."
@@ -25,7 +25,7 @@
       src: "assets/img/unrealizer-character-mixer.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 Character Mixer combining MercFemaleB and EgyptFemaleA parts on a Studio Grey backdrop",
+      alt: "Unrealizer 0.3.5 Character Mixer combining MercFemaleB and EgyptFemaleA parts on a Studio Grey backdrop",
       kicker: "VIEWER // 03 OF 07",
       title: "Character Part Mixer",
       desc: "Swap heads, torsos, arms, hands, legs, and feet across packages inside the 3D viewer, then export glTF or tiny .recipe.json files to share."
@@ -35,7 +35,7 @@
       src: "assets/img/unrealizer-weapon-mixer.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 Weapon Mixer combining UE1 UPak weapon parts and UPakRocket projectile",
+      alt: "Unrealizer 0.3.5 Weapon Mixer combining UE1 UPak weapon parts and UPakRocket projectile",
       kicker: "VIEWER // 04 OF 07",
       title: "Weapon & Projectile Mixer",
       desc: "Combine bodies, barrels, stocks, and grips, attach custom projectiles, tune fire modes, and export ready-to-use UnrealScript mutators."
@@ -45,7 +45,7 @@
       src: "assets/img/unrealizer-map-builder.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 Map Builder showing DM-Kitbash starter arena with selected Ramp brush",
+      alt: "Unrealizer 0.3.5 Map Builder showing DM-Kitbash starter arena with selected Ramp brush",
       kicker: "VIEWER // 05 OF 07",
       title: "Map Builder",
       desc: "Carve rooms, drop static meshes from any classic Unreal game, place lights and player starts, and export .t3d and glTF levels."
@@ -55,7 +55,7 @@
       src: "assets/img/unrealizer-photo-mode.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 Photo Mode previewing MercFemaleB with Neon lighting and outline glow",
+      alt: "Unrealizer 0.3.5 Photo Mode previewing MercFemaleB with Neon lighting and outline glow",
       kicker: "VIEWER // 06 OF 07",
       title: "Showcase Photo Mode",
       desc: "Stage turntable frames, switch lighting styles, and capture crisp showcase PNG renders right from the viewer or CLI."
@@ -65,7 +65,7 @@
       src: "assets/img/unrealizer-unrealscript.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.4 UnrealScript workspace in Warm Paper theme showing MutLowGrav mutator code",
+      alt: "Unrealizer 0.3.5 UnrealScript workspace in Warm Paper theme showing MutLowGrav mutator code",
       kicker: "VIEWER // 07 OF 07",
       title: "UnrealScript Workspace",
       desc: "Browse extracted script classes, follow inheritance trees, inspect default properties, and compile mutators through ucc make."
