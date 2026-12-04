@@ -1159,3 +1159,27 @@ code {
 .hire-contact { margin-top: 24px; }
 .hire-contact a { color: var(--gold); }
 .footer-maker a { color: #C4B5FD; }
+
+/* Released section: 2x2 pack grid and classic releases strip */
+.packs-grid-released {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.classic-releases {
+  margin-top: 24px;
+  padding: 20px 24px;
+}
+
+.classic-releases h3 {
+  margin: 0 0 6px;
+}
+
+.classic-releases p {
+  margin: 0 0 12px;
+}
+
+@media (max-width: 760px) {
+  .packs-grid-released {
+    grid-template-columns: 1fr;
+  }
+}
