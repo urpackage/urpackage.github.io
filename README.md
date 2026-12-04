@@ -20,4 +20,4 @@ Then open `http://127.0.0.1:8765/`.
 
 - Site layout and scripts cover the **urPackage** mod catalog and link directly to off-site downloads and [Unrealizer](https://github.com/urpackage-org/Unrealizer).
 - Promotional banners and screenshots live in `assets/img/` as metadata-stripped web images derived from **urPackage** mod galleries and Unrealizer viewer captures.
-- This repository ships zero copyrighted game files.
+- This repository contains no game files.

@@ -5,10 +5,10 @@
       src: "assets/img/unrealizer-browser.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.5 3D Asset Browser in the Slate theme showing MercFemaleB with skeleton overlay",
+      alt: "Unrealizer 0.3.5 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay",
       kicker: "VIEWER // 01 OF 07",
       title: "3D Asset Browser & Studio Viewport",
-      desc: "Scan classic Unreal installs, filter assets by package or type, double-click textures, audio, or scripts to open them, and inspect meshes clearly on the bright Studio Grey backdrop."
+      desc: "Scan Unreal installs from UE1 to UE5, filter by package or type, and open meshes, textures, sounds and scripts."
     },
     {
       id: "themes",
@@ -25,47 +25,47 @@
       src: "assets/img/unrealizer-character-mixer.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.5 Character Mixer combining MercFemaleB and EgyptFemaleA parts on a Studio Grey backdrop",
+      alt: "Corrupt Merc preset mixing UT2004 MercMaleA with UT3 Welding Robot head and arms",
       kicker: "VIEWER // 03 OF 07",
       title: "Character Part Mixer",
-      desc: "Swap heads, torsos, arms, hands, legs, and feet across packages inside the 3D viewer, then export glTF or tiny .recipe.json files to share."
+      desc: "Swap heads, torsos, arms, hands, legs and feet across games. Export glTF, install into UT2004, or save a .recipe.json to share."
     },
     {
       id: "weapon",
       src: "assets/img/unrealizer-weapon-mixer.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.5 Weapon Mixer combining UE1 UPak weapon parts and UPakRocket projectile",
+      alt: "Eightball Minigun preset combining UT99, UT2004 and UT3 weapon parts",
       kicker: "VIEWER // 04 OF 07",
       title: "Weapon & Projectile Mixer",
-      desc: "Combine bodies, barrels, stocks, and grips, attach custom projectiles, tune fire modes, and export ready-to-use UnrealScript mutators."
+      desc: "Combine bodies, barrels, stocks and grips from different games, pick a projectile, and tune fire modes."
     },
     {
       id: "map",
       src: "assets/img/unrealizer-map-builder.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.5 Map Builder showing DM-Kitbash starter arena with selected Ramp brush",
+      alt: "Unrealizer 0.3.5 Map Builder starter map with a UT2004 trophy static mesh added",
       kicker: "VIEWER // 05 OF 07",
       title: "Map Builder",
-      desc: "Carve rooms, drop static meshes from any classic Unreal game, place lights and player starts, and export .t3d and glTF levels."
+      desc: "Carve rooms, add static meshes from any supported game, place lights and player starts, and export .t3d and glTF."
     },
     {
       id: "photo",
       src: "assets/img/unrealizer-photo-mode.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.5 Photo Mode previewing MercFemaleB with Neon lighting and outline glow",
+      alt: "Unrealizer Photo Mode rendering Corrupt Merc with Studio lighting, shadows and ambient occlusion",
       kicker: "VIEWER // 06 OF 07",
-      title: "Showcase Photo Mode",
-      desc: "Stage turntable frames, switch lighting styles, and capture crisp showcase PNG renders right from the viewer or CLI."
+      title: "Photo Mode",
+      desc: "Render PNGs with shadows, ambient occlusion and PBR shading from the viewer, or turntables with unrealizer render --orbit."
     },
     {
       id: "script",
       src: "assets/img/unrealizer-unrealscript.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.5 UnrealScript workspace in Warm Paper theme showing MutLowGrav mutator code",
+      alt: "Unrealizer 0.3.5 UnrealScript workspace in Warm Paper theme with UT2004 classes loaded and MutLowGrav open",
       kicker: "VIEWER // 07 OF 07",
       title: "UnrealScript Workspace",
       desc: "Browse extracted script classes, follow inheritance trees, inspect default properties, and compile mutators through ucc make."
