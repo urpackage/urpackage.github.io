@@ -1154,3 +1154,8 @@ code {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Work with me */
+.hire-contact { margin-top: 24px; }
+.hire-contact a { color: var(--gold); }
+.footer-maker a { color: #C4B5FD; }
