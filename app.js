@@ -5,7 +5,7 @@
       src: "assets/img/unrealizer-browser.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.8 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay",
+      alt: "Unrealizer 0.3.9 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay",
       kicker: "VIEWER // 01 OF 07",
       title: "3D Asset Browser & Studio Viewport",
       desc: "Scan Unreal installs from UE1 to UE5, filter by package or type, and open meshes, textures, sounds and scripts."
@@ -15,7 +15,7 @@
       src: "assets/img/unrealizer-themes.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.8 in Studio Light theme and Clay shading mode showing UT3 Krall with Theme menu open",
+      alt: "Unrealizer 0.3.9 in Studio Light theme and Clay shading mode showing UT3 Krall with Theme menu open",
       kicker: "VIEWER // 02 OF 07",
       title: "UI Themes, Studio Backdrops & Clay Shading",
       desc: "Switch between five UI themes, seven viewport backdrops plus a custom color picker, four lighting rigs, a live brightness slider, and Clay shading to inspect mesh forms clearly."
@@ -45,7 +45,7 @@
       src: "assets/img/unrealizer-map-builder.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.8 Map Builder starter map with a UT2004 trophy static mesh added",
+      alt: "Unrealizer 0.3.9 Map Builder starter map with a UT2004 trophy static mesh added",
       kicker: "VIEWER // 05 OF 07",
       title: "Map Builder",
       desc: "Carve rooms, add static meshes from any supported game, place lights and player starts, and export .t3d and glTF."
@@ -65,7 +65,7 @@
       src: "assets/img/unrealizer-unrealscript.jpg",
       width: 1280,
       height: 800,
-      alt: "Unrealizer 0.3.8 UnrealScript workspace in Warm Paper theme with UT2004 classes loaded and MutLowGrav open",
+      alt: "Unrealizer 0.3.9 UnrealScript workspace in Warm Paper theme with UT2004 classes loaded and MutLowGrav open",
       kicker: "VIEWER // 07 OF 07",
       title: "UnrealScript Workspace",
       desc: "Browse extracted script classes, follow inheritance trees, inspect default properties, and compile mutators through ucc make."
