@@ -1,8 +1,8 @@
 # urPackage Unreal Canon: character index
 
-> 227 known and found characters from the Unreal series, each one ported by urPackage. Updated 2026-12-06. Web version: https://urpackage.net/canon.html
+> 228 known and found characters from the Unreal series, each one ported by urPackage. Updated 2026-12-06. Web version: https://urpackage.net/canon.html
 
-Status: IN GAME = Playable in the original release.; BONUS PACK = Added in an official bonus pack.; CONSOLE ONLY = Only in a console version.; FOUND = Cut or unused; found in the game files.; VARIANT = An urPackage variant built from original parts.
+Status: IN GAME = Playable in the original release.; BONUS PACK = Added in an official bonus pack.; CONSOLE ONLY = Only in a console version.; NON-ROSTER = In the game, but not a fighter you could pick.; FOUND = Cut or unused; found in the game files.; VARIANT = An urPackage variant built from original parts.
 
 Not affiliated with or endorsed by Epic Games. Characters belong to their owners. Lore links go to the Liandri Archives, a community wiki.
 
@@ -167,6 +167,7 @@ Official PC release of the skeletal console models.
 Characters that only appeared in the PlayStation 2 or Dreamcast versions.
 
 - **Damien** (console only). PS2 challenge boss, on the Kane body. Ported in: [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518). [Entry](https://urpackage.net/canon.html#ut99-damien)
+- **Dominator (PS2)** (console only). PS2 Skaarj boss, on its own body. Ported in: [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518). [Entry](https://urpackage.net/canon.html#ut99-dominator-ps2)
 - **Throk** (console only). PS2 select-screen Skaarj Hybrid. Ported in: [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518). [Entry](https://urpackage.net/canon.html#ut99-throk)
 - **Thunder** (console only). PS2 select-screen Raw Steel fighter. Ported in: [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518). [Entry](https://urpackage.net/canon.html#ut99-thunder)
 - **Rampage** (console only). Dreamcast War Machine character with his own taunts. Ported in: [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518). [Entry](https://urpackage.net/canon.html#ut99-rampage)
@@ -235,7 +236,7 @@ The first Xbox Unreal game.
 
 ## Unreal Championship 2 (2005)
 
-The Xbox-only Liandri Conflict roster, plus two characters found unused in the game files.
+The Xbox-only Liandri Conflict roster, three characters from the game who were never pickable fighters, and two cut characters found in the game files.
 
 
 ### Roster
@@ -248,10 +249,8 @@ The Xbox-only Liandri Conflict roster, plus two characters found unused in the g
 - **Corrosion** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-corrosion)
 - **Devastation** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-devastation)
 - **Raptor** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-raptor)
-- **Liandri Bot v1** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-liandri-bot-v1)
 - **Syzygy** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-syzygy)
 - **Anubis** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-anubis)
-- **Merc Anubis** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-merc-anubis)
 - **Apophis** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-apophis)
 - **Darius** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-darius)
 - **Hyena** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-hyena)
@@ -266,13 +265,20 @@ The Xbox-only Liandri Conflict roster, plus two characters found unused in the g
 - **Judas** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-judas)
 - **Lauren** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-lauren)
 - **Lilith** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-lilith)
-- **Necris Selket** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-necris-selket)
 - **Garek** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-garek)
 - **Korig** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-korig)
 - **Kraag** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-kraag)
 - **Szalor** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-szalor)
 - **Torgr** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-torgr)
 - **Raiden** (in game). Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-raiden)
+
+### Outside the roster
+
+In the shipped game, but not among the fighters you could pick.
+
+- **Merc Anubis** (non-roster). The tutorial version of Anubis, in his mercenary gear. Not in the selectable roster. Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-merc-anubis)
+- **Security Bot (Liandri v1)** (non-roster). A Liandri security bot with its own character class in the game files. Not a roster fighter. Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-security-bot-liandri-v1)
+- **Necris Selket** (non-roster). A Necris version of Selket with her own model and class in the game files. Not a roster fighter. Ported in: [Unreal Championship 2 Character Pack](https://www.nexusmods.com/unrealtournament2004/mods/2472). [Entry](https://urpackage.net/canon.html#uc2-necris-selket)
 
 ### Found in the files
 

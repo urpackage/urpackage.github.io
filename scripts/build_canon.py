@@ -30,6 +30,7 @@ STATUS = {
     "shipped": ("IN GAME", "Playable in the original release."),
     "bonus": ("BONUS PACK", "Added in an official bonus pack."),
     "console": ("CONSOLE ONLY", "Only in a console version."),
+    "npc": ("NON-ROSTER", "In the game, but not a fighter you could pick."),
     "found": ("FOUND", "Cut or unused; found in the game files."),
     "variant": ("VARIANT", "An urPackage variant built from original parts."),
 }
@@ -104,7 +105,7 @@ def build() -> int:
                     f'</article>')
             body.append("</div></div>")
         body.append("</section>")
-    rare = sum(1 for c in flat if c["status"] in ("found", "console"))
+    rare = sum(1 for c in flat if c["status"] in ("found", "console", "npc"))
     tpl = (ROOT / "canon" / "template.html").read_text(encoding="utf-8")
     page = (tpl.replace("{{NAV}}", "\n".join(nav))
                .replace("{{DECKS}}", "\n".join(body))

@@ -312,6 +312,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
 .cn-st-bonus { color: var(--gold-light); border-color: rgba(255, 222, 128, 0.45); }
 .cn-st-console { color: #9fb4ff; border-color: rgba(159, 180, 255, 0.45); }
 .cn-st-found { color: var(--bg-obsidian); background: var(--hud-teal); border-color: var(--hud-teal); }
+.cn-st-npc { color: #e7a3ff; border-color: rgba(231, 163, 255, 0.45); }
 .cn-st-variant { color: var(--gold); border-color: var(--border-bright); }
 @media (max-width: 760px) {
   .cn-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }

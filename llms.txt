@@ -36,7 +36,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 
 ## The Unreal Canon (character index)
 
-- [The Unreal Canon](https://urpackage.net/canon.html): a searchable index of 227 known and found Unreal series characters, from Unreal (1998), UT99 (PC, PS2, Dreamcast, bonus packs), Unreal Championship, Unreal Championship 2 and UT3, plus the UT2004 characters urPackage ported to UT3. Each entry gives the game, team or body, a status (in game, bonus pack, console only, found in the game files, or urPackage variant), the urPackage pack that ports it, and a lore link to the Liandri Archives. Permalinks: canon.html#<id>. Search by URL: https://urpackage.net/canon.html?q=xan
+- [The Unreal Canon](https://urpackage.net/canon.html): a searchable index of 228 known and found Unreal series characters, from Unreal (1998), UT99 (PC, PS2, Dreamcast, bonus packs), Unreal Championship, Unreal Championship 2 and UT3, plus the UT2004 characters urPackage ported to UT3. Each entry gives the game, team or body, a status (in game, bonus pack, console only, non-roster, found in the game files, or urPackage variant), the urPackage pack that ports it, and a lore link to the Liandri Archives. Permalinks: canon.html#<id>. Search by URL: https://urpackage.net/canon.html?q=xan
 - Whole index as one Markdown file: https://urpackage.net/canon.md. JSON: https://urpackage.net/data/canon.json
 - Notes are original; no game bios, manuals or wiki text are copied.
 

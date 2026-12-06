@@ -1,10 +1,11 @@
 {
  "updated": "2026-12-06",
- "count": 227,
+ "count": 228,
  "statuses": {
   "shipped": "Playable in the original release.",
   "bonus": "Added in an official bonus pack.",
   "console": "Only in a console version.",
+  "npc": "In the game, but not a fighter you could pick.",
   "found": "Cut or unused; found in the game files.",
   "variant": "An urPackage variant built from original parts."
  },
@@ -1404,6 +1405,23 @@
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Damien"
   },
   {
+   "id": "ut99-dominator-ps2",
+   "name": "Dominator (PS2)",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Console only",
+   "status": "console",
+   "note": "PS2 Skaarj boss, on its own body.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-dominator-ps2",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dominator"
+  },
+  {
    "id": "ut99-throk",
    "name": "Throk",
    "game": "Unreal Tournament (1999)",
@@ -1982,23 +2000,6 @@
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raptor"
   },
   {
-   "id": "uc2-liandri-bot-v1",
-   "name": "Liandri Bot v1",
-   "game": "Unreal Championship 2",
-   "deck": "uc2",
-   "group": "Roster",
-   "status": "shipped",
-   "note": "",
-   "ported_in": [
-    {
-     "title": "Unreal Championship 2 Character Pack",
-     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
-    }
-   ],
-   "url": "https://urpackage.net/canon.html#uc2-liandri-bot-v1",
-   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Liandri+Bot+v1"
-  },
-  {
    "id": "uc2-syzygy",
    "name": "Syzygy",
    "game": "Unreal Championship 2",
@@ -2031,23 +2032,6 @@
    ],
    "url": "https://urpackage.net/canon.html#uc2-anubis",
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Anubis"
-  },
-  {
-   "id": "uc2-merc-anubis",
-   "name": "Merc Anubis",
-   "game": "Unreal Championship 2",
-   "deck": "uc2",
-   "group": "Roster",
-   "status": "shipped",
-   "note": "",
-   "ported_in": [
-    {
-     "title": "Unreal Championship 2 Character Pack",
-     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
-    }
-   ],
-   "url": "https://urpackage.net/canon.html#uc2-merc-anubis",
-   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Merc+Anubis"
   },
   {
    "id": "uc2-apophis",
@@ -2288,23 +2272,6 @@
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lilith"
   },
   {
-   "id": "uc2-necris-selket",
-   "name": "Necris Selket",
-   "game": "Unreal Championship 2",
-   "deck": "uc2",
-   "group": "Roster",
-   "status": "shipped",
-   "note": "",
-   "ported_in": [
-    {
-     "title": "Unreal Championship 2 Character Pack",
-     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
-    }
-   ],
-   "url": "https://urpackage.net/canon.html#uc2-necris-selket",
-   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Necris+Selket"
-  },
-  {
    "id": "uc2-garek",
    "name": "Garek",
    "game": "Unreal Championship 2",
@@ -2405,6 +2372,57 @@
    ],
    "url": "https://urpackage.net/canon.html#uc2-raiden",
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raiden"
+  },
+  {
+   "id": "uc2-merc-anubis",
+   "name": "Merc Anubis",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Outside the roster",
+   "status": "npc",
+   "note": "The tutorial version of Anubis, in his mercenary gear. Not in the selectable roster.",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-merc-anubis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Merc+Anubis"
+  },
+  {
+   "id": "uc2-security-bot-liandri-v1",
+   "name": "Security Bot (Liandri v1)",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Outside the roster",
+   "status": "npc",
+   "note": "A Liandri security bot with its own character class in the game files. Not a roster fighter.",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-security-bot-liandri-v1",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Security+Bot"
+  },
+  {
+   "id": "uc2-necris-selket",
+   "name": "Necris Selket",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Outside the roster",
+   "status": "npc",
+   "note": "A Necris version of Selket with her own model and class in the game files. Not a roster fighter.",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-necris-selket",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Necris+Selket"
   },
   {
    "id": "uc2-ahket",

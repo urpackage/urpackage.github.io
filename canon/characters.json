@@ -825,6 +825,15 @@
        "game": "Unreal Tournament (1999)"
       },
       {
+       "name": "Dominator (PS2)",
+       "note": "PS2 Skaarj boss, on its own body.",
+       "status": "console",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
        "name": "Throk",
        "note": "PS2 select-screen Skaarj Hybrid.",
        "status": "console",
@@ -1118,7 +1127,7 @@
    "id": "uc2",
    "code": "UC2",
    "title": "Unreal Championship 2 (2005)",
-   "blurb": "The Xbox-only Liandri Conflict roster, plus two characters found unused in the game files.",
+   "blurb": "The Xbox-only Liandri Conflict roster, three characters from the game who were never pickable fighters, and two cut characters found in the game files.",
    "groups": [
     {
      "title": "Roster",
@@ -1189,14 +1198,6 @@
        "game": "Unreal Championship 2"
       },
       {
-       "name": "Liandri Bot v1",
-       "status": "shipped",
-       "packs": [
-        "uc2"
-       ],
-       "game": "Unreal Championship 2"
-      },
-      {
        "name": "Syzygy",
        "status": "shipped",
        "packs": [
@@ -1206,14 +1207,6 @@
       },
       {
        "name": "Anubis",
-       "status": "shipped",
-       "packs": [
-        "uc2"
-       ],
-       "game": "Unreal Championship 2"
-      },
-      {
-       "name": "Merc Anubis",
        "status": "shipped",
        "packs": [
         "uc2"
@@ -1333,14 +1326,6 @@
        "game": "Unreal Championship 2"
       },
       {
-       "name": "Necris Selket",
-       "status": "shipped",
-       "packs": [
-        "uc2"
-       ],
-       "game": "Unreal Championship 2"
-      },
-      {
        "name": "Garek",
        "status": "shipped",
        "packs": [
@@ -1383,6 +1368,39 @@
       {
        "name": "Raiden",
        "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      }
+     ]
+    },
+    {
+     "title": "Outside the roster",
+     "note": "In the shipped game, but not among the fighters you could pick.",
+     "chars": [
+      {
+       "name": "Merc Anubis",
+       "note": "The tutorial version of Anubis, in his mercenary gear. Not in the selectable roster.",
+       "status": "npc",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Security Bot (Liandri v1)",
+       "note": "A Liandri security bot with its own character class in the game files. Not a roster fighter.",
+       "status": "npc",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Necris Selket",
+       "note": "A Necris version of Selket with her own model and class in the game files. Not a roster fighter.",
+       "status": "npc",
        "packs": [
         "uc2"
        ],
