@@ -161,10 +161,12 @@ def get_github():
              "project": "unrealizer", "downloads": total, "url": f"https://github.com/{GITHUB_REPO}/releases"}]
 
 
-# UTzone sits behind a "not a bot" check, so the daily job does not scrape it.
-# Its numbers are refreshed from a logged-in browser with --utzone-json FILE
-# (a list of {"key": file id, "downloads": n}) and otherwise carried forward.
-BROWSER_ONLY = {"utzone"}
+# UTzone (a "not a bot" check) and ModDB (403 to GitHub's runners) are not
+# scraped by the daily job. Their numbers are refreshed from a real browser:
+#   update_downloads.py --browser-json FILE
+# where FILE is {"utzone": {"2662": 2072, ...}, "moddb": {"/games/...": 41, ...}}
+# (keys as in the lists above). That run touches only those sources.
+BROWSER_ONLY = {"utzone", "moddb"}
 
 SOURCES = [
     ("utzone", "UTzone.de", get_utzone),
@@ -181,18 +183,24 @@ def main():
     prev_sources = {s["id"]: s for s in prev.get("sources", [])}
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     sources, failures = [], []
-    utz_file = sys.argv[sys.argv.index("--utzone-json") + 1] if "--utzone-json" in sys.argv else None
+    browser = None
+    if "--browser-json" in sys.argv:
+        browser = json.loads(Path(sys.argv[sys.argv.index("--browser-json") + 1]).read_text())
     for sid, label, fn in SOURCES:
-        if sid in BROWSER_ONLY and not utz_file:
+        keep = (sid in BROWSER_ONLY) != (browser is not None) or (browser is not None and sid not in browser)
+        if keep:
             old = prev_sources.get(sid)
             if old:
                 sources.append(old)
-                print(f"kept {label}: {old['total']} (browser-refreshed, checked {old['checked_at']})")
+                print(f"kept {label}: {old['total']} (checked {old['checked_at']})")
             continue
         try:
-            if sid == "utzone":
-                fresh = {str(r["key"]): int(r["downloads"]) for r in json.loads(Path(utz_file).read_text())}
-                items = [dict(i, downloads=fresh.get(i["key"], i["downloads"])) for i in prev_sources[sid]["items"]]
+            if browser is not None:
+                fresh = {str(k): int(v) for k, v in browser[sid].items()}
+                missing = [i["key"] for i in prev_sources[sid]["items"] if i["key"] not in fresh]
+                if missing:
+                    raise ValueError(f"browser data missing {missing}")
+                items = [dict(i, downloads=fresh[i["key"]]) for i in prev_sources[sid]["items"]]
             else:
                 items = fn()
             sources.append({"id": sid, "label": label, "items": items, "checked_at": now, "stale": False,
@@ -231,7 +239,7 @@ def main():
     print(f"total {total}")
     if not dry:
         OUT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    if len(failures) == len(SOURCES) - len(BROWSER_ONLY):
+    if failures and browser is not None or len(failures) == len(SOURCES) - len(BROWSER_ONLY):
         sys.exit(1)
 
 

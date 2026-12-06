@@ -267,7 +267,7 @@
       ],
       "checked_at": "2026-12-06T18:05:00Z",
       "stale": false,
-      "method": "auto",
+      "method": "browser",
       "total": 4017
     },
     {
