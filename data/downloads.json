@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T18:05:00Z",
-  "total": 43308,
+  "updated_at": "2026-12-06T18:00:28Z",
+  "total": 43309,
   "sources": [
     {
       "id": "utzone",
@@ -122,20 +122,6 @@
       "label": "GameBanana",
       "items": [
         {
-          "key": "233179",
-          "name": "Unreal Championship 2 Roster",
-          "project": "uc2",
-          "downloads": 6466,
-          "url": "https://gamebanana.com/mods/233179"
-        },
-        {
-          "key": "686114",
-          "name": "Unreal Championship 2 Model Pack for UT2004",
-          "project": "uc2",
-          "downloads": 39,
-          "url": "https://gamebanana.com/mods/686114"
-        },
-        {
           "key": "749895",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
@@ -148,9 +134,23 @@
           "project": "hebeny",
           "downloads": 8,
           "url": "https://gamebanana.com/mods/749140"
+        },
+        {
+          "key": "686114",
+          "name": "Unreal Championship 2 Model Pack for UT2004",
+          "project": "uc2",
+          "downloads": 39,
+          "url": "https://gamebanana.com/mods/686114"
+        },
+        {
+          "key": "233179",
+          "name": "Unreal Championship 2 Roster",
+          "project": "uc2",
+          "downloads": 6466,
+          "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-06T18:05:00Z",
+      "checked_at": "2026-12-06T18:00:28Z",
       "stale": false,
       "method": "auto",
       "total": 6525
@@ -345,7 +345,7 @@
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-06T18:05:00Z",
+      "checked_at": "2026-12-06T18:00:28Z",
       "stale": false,
       "method": "auto",
       "total": 476
@@ -358,14 +358,14 @@
           "key": "urpackage-org/Unrealizer",
           "name": "Unrealizer releases (15 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 282,
+          "downloads": 283,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
         }
       ],
-      "checked_at": "2026-12-06T18:05:00Z",
+      "checked_at": "2026-12-06T18:00:28Z",
       "stale": false,
       "method": "auto",
-      "total": 282
+      "total": 283
     }
   ],
   "projects": [
@@ -432,12 +432,12 @@
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 309,
+      "total": 310,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 282
+        "github": 283
       }
     },
     {
