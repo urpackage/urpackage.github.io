@@ -1,0 +1,490 @@
+{
+  "updated_at": "2026-12-06T18:05:00Z",
+  "total": 43308,
+  "sources": [
+    {
+      "id": "utzone",
+      "label": "UTzone.de",
+      "items": [
+        {
+          "key": "3414",
+          "name": "UC2 Model Pack 2010 (replaced by UC2 Roster)",
+          "project": "uc2",
+          "downloads": 6847,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=3414"
+        },
+        {
+          "key": "4732",
+          "name": "Unreal Championship 2 Roster",
+          "project": "uc2",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4732"
+        },
+        {
+          "key": "3466",
+          "name": "UT3 Characters v1.9 2010 (replaced by UT3 Roster)",
+          "project": "ut3roster",
+          "downloads": 8995,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=3466"
+        },
+        {
+          "key": "4733",
+          "name": "Unreal Tournament 3 Roster",
+          "project": "ut3roster",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4733"
+        },
+        {
+          "key": "4734",
+          "name": "Unreal Tournament (1999) Roster",
+          "project": "ut99roster",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4734"
+        },
+        {
+          "key": "4735",
+          "name": "Hebeny (Unreal Championship 1 Memphis)",
+          "project": "hebeny",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4735"
+        },
+        {
+          "key": "4736",
+          "name": "Unrealizer",
+          "project": "unrealizer",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4736"
+        },
+        {
+          "key": "2662",
+          "name": "UT99 Robots for UT3 (Xan Mk I, Mk II, WarBoss)",
+          "project": "robots",
+          "downloads": 2072,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=2662"
+        },
+        {
+          "key": "2667",
+          "name": "Xan Mark I (UT99) for UT3 - old v1.0",
+          "project": "robots",
+          "downloads": 896,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=2667"
+        },
+        {
+          "key": "4730",
+          "name": "Mr. Crow & Harlequin (UT2004) for UT3",
+          "project": "crow",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4730"
+        },
+        {
+          "key": "4731",
+          "name": "Cathode & Divisor (UT2004) for UT3",
+          "project": "cathode",
+          "downloads": 1,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=4731"
+        },
+        {
+          "key": "3612",
+          "name": "Nova Terra (StarCraft II) for UT2004",
+          "project": "nova",
+          "downloads": 2780,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=3612"
+        },
+        {
+          "key": "3613",
+          "name": "Nova Terra (StarCraft II) for UT3",
+          "project": "nova",
+          "downloads": 3381,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=3613"
+        },
+        {
+          "key": "2663",
+          "name": "Jeanette (VTM Bloodlines) for UT3",
+          "project": "jeanette",
+          "downloads": 3717,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=2663"
+        },
+        {
+          "key": "3473",
+          "name": "Gears of War Marcus & Dom for UT2004",
+          "project": "gow",
+          "downloads": 3313,
+          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=3473"
+        }
+      ],
+      "checked_at": "2026-12-06T18:05:00Z",
+      "stale": false,
+      "method": "browser",
+      "total": 32008
+    },
+    {
+      "id": "gamebanana",
+      "label": "GameBanana",
+      "items": [
+        {
+          "key": "233179",
+          "name": "Unreal Championship 2 Roster",
+          "project": "uc2",
+          "downloads": 6466,
+          "url": "https://gamebanana.com/mods/233179"
+        },
+        {
+          "key": "686114",
+          "name": "Unreal Championship 2 Model Pack for UT2004",
+          "project": "uc2",
+          "downloads": 39,
+          "url": "https://gamebanana.com/mods/686114"
+        },
+        {
+          "key": "749895",
+          "name": "Unreal Tournament (1999) Roster",
+          "project": "ut99roster",
+          "downloads": 12,
+          "url": "https://gamebanana.com/mods/749895"
+        },
+        {
+          "key": "749140",
+          "name": "Hebeny (UC1 Memphis) for UT2004",
+          "project": "hebeny",
+          "downloads": 8,
+          "url": "https://gamebanana.com/mods/749140"
+        }
+      ],
+      "checked_at": "2026-12-06T18:05:00Z",
+      "stale": false,
+      "method": "auto",
+      "total": 6525
+    },
+    {
+      "id": "moddb",
+      "label": "ModDB",
+      "items": [
+        {
+          "key": "/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean",
+          "name": "Unreal Championship 2 Roster",
+          "project": "uc2",
+          "downloads": 41,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/uc2-finalrev-55",
+          "name": "UC2 FinalRev 5.5",
+          "project": "uc2",
+          "downloads": 73,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-55"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/uc2-finalrev5-0",
+          "name": "UC2 FinalRev 5.0",
+          "project": "uc2",
+          "downloads": 145,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev5-0"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/uc2-finalrev4",
+          "name": "Unreal Championship 2 Model Pack for UT2004",
+          "project": "uc2",
+          "downloads": 315,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev4"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/unreal-championship-2-model-pack-final-rev31",
+          "name": "Unreal Championship 2 Model Pack Final Rev3.1",
+          "project": "uc2",
+          "downloads": 3309,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-championship-2-model-pack-final-rev31"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10",
+          "name": "Unreal Tournament 3 Roster",
+          "project": "ut3roster",
+          "downloads": 45,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10",
+          "name": "Unreal Tournament (1999) Roster v1.0",
+          "project": "ut99roster",
+          "downloads": 32,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10",
+          "name": "Hebeny (UC1 Memphis) for UT2004 v1.0",
+          "project": "hebeny",
+          "downloads": 14,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/downloads/unrealizer-v010",
+          "name": "Unrealizer v0.3.5",
+          "project": "unrealizer",
+          "downloads": 25,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010"
+        },
+        {
+          "key": "/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss",
+          "name": "UT99 Robots for UT3 (Xan Mark I, Xan Mark II, WarBoss)",
+          "project": "robots",
+          "downloads": 2,
+          "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss"
+        },
+        {
+          "key": "/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3",
+          "name": "Mr. Crow & Harlequin (UT2004) for UT3",
+          "project": "crow",
+          "downloads": 2,
+          "url": "https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3"
+        },
+        {
+          "key": "/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3",
+          "name": "Cathode & Divisor (UT2004) for UT3",
+          "project": "cathode",
+          "downloads": 2,
+          "url": "https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3"
+        },
+        {
+          "key": "/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3",
+          "name": "Nova Terra (StarCraft II) for UT3",
+          "project": "nova",
+          "downloads": 3,
+          "url": "https://www.moddb.com/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3"
+        },
+        {
+          "key": "/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3",
+          "name": "Jeanette (Vampire: The Masquerade - Bloodlines) for UT3",
+          "project": "jeanette",
+          "downloads": 2,
+          "url": "https://www.moddb.com/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3"
+        },
+        {
+          "key": "/games/unreal-tournament-2004/addons/gears-of-war-marcus-dom-for-ut2004",
+          "name": "Gears of War Marcus & Dom for UT2004",
+          "project": "gow",
+          "downloads": 7,
+          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/gears-of-war-marcus-dom-for-ut2004"
+        }
+      ],
+      "checked_at": "2026-12-06T18:05:00Z",
+      "stale": false,
+      "method": "auto",
+      "total": 4017
+    },
+    {
+      "id": "nexus",
+      "label": "Nexus Mods",
+      "items": [
+        {
+          "key": "unrealtournament2004/2472",
+          "name": "Unreal Championship 2 Roster",
+          "project": "uc2",
+          "downloads": 384,
+          "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+        },
+        {
+          "key": "unrealtournament2004/2513",
+          "name": "Unreal Tournament 3 Roster",
+          "project": "ut3roster",
+          "downloads": 49,
+          "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+        },
+        {
+          "key": "unrealtournament2004/2515",
+          "name": "Hebeny (Unreal Championship 1 Memphis)",
+          "project": "hebeny",
+          "downloads": 9,
+          "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
+        },
+        {
+          "key": "unrealtournament2004/2516",
+          "name": "Unrealizer",
+          "project": "unrealizer",
+          "downloads": 1,
+          "url": "https://www.nexusmods.com/unrealtournament2004/mods/2516"
+        },
+        {
+          "key": "unrealtournament2004/2518",
+          "name": "Unreal Tournament (1999) Roster",
+          "project": "ut99roster",
+          "downloads": 27,
+          "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+        },
+        {
+          "key": "unrealtournament3/154",
+          "name": "UT99 Robots for UT3 (Xan Mark I - Xan Mark II - WarBoss)",
+          "project": "robots",
+          "downloads": 2,
+          "url": "https://www.nexusmods.com/unrealtournament3/mods/154"
+        },
+        {
+          "key": "unrealtournament3/155",
+          "name": "Cathode and Divisor (UT2004) for UT3",
+          "project": "cathode",
+          "downloads": 1,
+          "url": "https://www.nexusmods.com/unrealtournament3/mods/155"
+        },
+        {
+          "key": "unrealtournament3/156",
+          "name": "Mr. Crow and Harlequin (UT2004) for UT3",
+          "project": "crow",
+          "downloads": 1,
+          "url": "https://www.nexusmods.com/unrealtournament3/mods/156"
+        },
+        {
+          "key": "unrealtournament3/157",
+          "name": "Jeanette (Vampire The Masquerade - Bloodlines) for UT3",
+          "project": "jeanette",
+          "downloads": 1,
+          "url": "https://www.nexusmods.com/unrealtournament3/mods/157"
+        },
+        {
+          "key": "unrealtournament3/158",
+          "name": "Nova Terra (StarCraft II) for UT3",
+          "project": "nova",
+          "downloads": 1,
+          "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
+        }
+      ],
+      "checked_at": "2026-12-06T18:05:00Z",
+      "stale": false,
+      "method": "auto",
+      "total": 476
+    },
+    {
+      "id": "github",
+      "label": "GitHub Releases",
+      "items": [
+        {
+          "key": "urpackage-org/Unrealizer",
+          "name": "Unrealizer releases (15 versions, binaries only)",
+          "project": "unrealizer",
+          "downloads": 282,
+          "url": "https://github.com/urpackage-org/Unrealizer/releases"
+        }
+      ],
+      "checked_at": "2026-12-06T18:05:00Z",
+      "stale": false,
+      "method": "auto",
+      "total": 282
+    }
+  ],
+  "projects": [
+    {
+      "id": "uc2",
+      "name": "Unreal Championship 2 Roster (all builds)",
+      "total": 17620,
+      "by_source": {
+        "utzone": 6848,
+        "gamebanana": 6505,
+        "moddb": 3883,
+        "nexus": 384
+      }
+    },
+    {
+      "id": "ut3roster",
+      "name": "Unreal Tournament 3 Roster (all builds)",
+      "total": 9090,
+      "by_source": {
+        "utzone": 8996,
+        "moddb": 45,
+        "nexus": 49
+      }
+    },
+    {
+      "id": "nova",
+      "name": "Nova Terra (StarCraft II)",
+      "total": 6165,
+      "by_source": {
+        "utzone": 6161,
+        "moddb": 3,
+        "nexus": 1
+      }
+    },
+    {
+      "id": "jeanette",
+      "name": "Jeanette (VTMB) for UT3",
+      "total": 3720,
+      "by_source": {
+        "utzone": 3717,
+        "moddb": 2,
+        "nexus": 1
+      }
+    },
+    {
+      "id": "gow",
+      "name": "Gears of War Marcus & Dom",
+      "total": 3320,
+      "by_source": {
+        "utzone": 3313,
+        "moddb": 7
+      }
+    },
+    {
+      "id": "robots",
+      "name": "UT99 Robots for UT3",
+      "total": 2972,
+      "by_source": {
+        "utzone": 2968,
+        "moddb": 2,
+        "nexus": 2
+      }
+    },
+    {
+      "id": "unrealizer",
+      "name": "Unrealizer",
+      "total": 309,
+      "by_source": {
+        "utzone": 1,
+        "moddb": 25,
+        "nexus": 1,
+        "github": 282
+      }
+    },
+    {
+      "id": "ut99roster",
+      "name": "Unreal Tournament (1999) Roster",
+      "total": 72,
+      "by_source": {
+        "utzone": 1,
+        "gamebanana": 12,
+        "moddb": 32,
+        "nexus": 27
+      }
+    },
+    {
+      "id": "hebeny",
+      "name": "Hebeny (UC1 Memphis)",
+      "total": 32,
+      "by_source": {
+        "utzone": 1,
+        "gamebanana": 8,
+        "moddb": 14,
+        "nexus": 9
+      }
+    },
+    {
+      "id": "crow",
+      "name": "Mr. Crow & Harlequin for UT3",
+      "total": 4,
+      "by_source": {
+        "utzone": 1,
+        "moddb": 2,
+        "nexus": 1
+      }
+    },
+    {
+      "id": "cathode",
+      "name": "Cathode & Divisor for UT3",
+      "total": 4,
+      "by_source": {
+        "utzone": 1,
+        "moddb": 2,
+        "nexus": 1
+      }
+    }
+  ],
+  "not_counted": [
+    "Unreal Archive (no public download counts)",
+    "UT99.org and OldUnreal forum posts (link to the files above)"
+  ]
+}

@@ -287,3 +287,29 @@
     }
   });
 })();
+
+// Download counter: reads data/downloads.json, refreshed daily by
+// .github/workflows/download-stats.yml. The HTML keeps the last known
+// numbers so the hero still reads right if this fetch fails.
+(() => {
+  const totalEl = document.querySelector("[data-dl-total]");
+  if (!totalEl) return;
+  const fmt = (n) => Number(n).toLocaleString("en-US");
+  fetch("data/downloads.json", { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((d) => {
+      if (!d || !d.total) return;
+      totalEl.textContent = fmt(d.total);
+      const parts = [...d.sources]
+        .sort((a, b) => b.total - a.total)
+        .map((s) => `${s.label} ${fmt(s.total)}`);
+      const bd = document.querySelector("[data-dl-breakdown]");
+      if (bd) bd.textContent = parts.join(" · ");
+      const up = document.querySelector("[data-dl-updated]");
+      if (up && d.updated_at) {
+        const day = new Date(d.updated_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+        up.textContent = `Public counters, every release and older build included. Updated ${day}.`;
+      }
+    })
+    .catch(() => {});
+})();
