@@ -8,6 +8,8 @@ Static GitHub Pages site for **urPackage™** (`https://urpackage.net/`, also se
 - **Workshop WIPs** and community links (GitHub, Nexus Mods, ModDB, GameBanana, YouTube, Steam)
 - **Commissions** (`commissions.html`): services, rates, honest scope, proof links and contact for paid UT2004/UT3 work
 - **Download counter** in the hero: the combined download total across UTzone, GameBanana, ModDB, Nexus Mods and GitHub, read from `data/downloads.json`. A GitHub Action refreshes Nexus, GameBanana and GitHub daily (`scripts/update_downloads.py`); ModDB and UTzone block CI runners, so a separate daily browser run fills those. Add every new upload to the lists in `scripts/update_downloads.py`.
+- **For AI tools and search:** `llms.txt` (plain-text summary of the hub, packs, Unrealizer and commissions), `robots.txt` (all crawlers allowed), `sitemap.xml`, and schema.org JSON-LD on every page (Organization, Person, SoftwareApplication, released packs, commissions Service with rates). Update `llms.txt` and the JSON-LD when a pack, version or rate changes.
+- **Mobile and speed:** fonts are self-hosted in `assets/fonts/` (SIL OFL), images are WebP with 640w/960w sizes in `srcset`, and the hero has a portrait crop for phones.
 - **Legal** (`legal.html`): fan content notice, "free, never for sale" policy, trademark and copyright lines, rights holder contact
 
 ## Local preview

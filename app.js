@@ -2,7 +2,7 @@
   const SHOTS = [
     {
       id: "browser",
-      src: "assets/img/unrealizer-browser.jpg",
+      src: "assets/img/unrealizer-browser.webp",
       width: 1280,
       height: 800,
       alt: "Unrealizer 0.3.10 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay",
@@ -12,7 +12,7 @@
     },
     {
       id: "themes",
-      src: "assets/img/unrealizer-themes.jpg",
+      src: "assets/img/unrealizer-themes.webp",
       width: 1280,
       height: 800,
       alt: "Unrealizer 0.3.10 in Studio Light theme and Clay shading mode showing UT3 Krall with Theme menu open",
@@ -22,7 +22,7 @@
     },
     {
       id: "character",
-      src: "assets/img/unrealizer-character-mixer.jpg",
+      src: "assets/img/unrealizer-character-mixer.webp",
       width: 1280,
       height: 800,
       alt: "Corrupt Merc preset mixing UT2004 MercMaleA with UT3 Welding Robot head and arms",
@@ -32,7 +32,7 @@
     },
     {
       id: "weapon",
-      src: "assets/img/unrealizer-weapon-mixer.jpg",
+      src: "assets/img/unrealizer-weapon-mixer.webp",
       width: 1280,
       height: 800,
       alt: "Eightball Minigun preset combining UT99, UT2004 and UT3 weapon parts",
@@ -42,7 +42,7 @@
     },
     {
       id: "map",
-      src: "assets/img/unrealizer-map-builder.jpg",
+      src: "assets/img/unrealizer-map-builder.webp",
       width: 1280,
       height: 800,
       alt: "Unrealizer 0.3.10 Map Builder starter map with a UT2004 trophy static mesh added",
@@ -52,7 +52,7 @@
     },
     {
       id: "photo",
-      src: "assets/img/unrealizer-photo-mode.jpg",
+      src: "assets/img/unrealizer-photo-mode.webp",
       width: 1280,
       height: 800,
       alt: "Unrealizer Photo Mode rendering Corrupt Merc with Studio lighting, shadows and ambient occlusion",
@@ -62,7 +62,7 @@
     },
     {
       id: "script",
-      src: "assets/img/unrealizer-unrealscript.jpg",
+      src: "assets/img/unrealizer-unrealscript.webp",
       width: 1280,
       height: 800,
       alt: "Unrealizer 0.3.10 UnrealScript workspace in Warm Paper theme with UT2004 classes loaded and MutLowGrav open",

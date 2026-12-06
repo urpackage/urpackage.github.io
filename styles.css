@@ -1,3 +1,10 @@
+/* Self-hosted fonts (SIL OFL 1.1, licenses in assets/fonts/) */
+@font-face { font-family: "Chakra Petch"; src: url(assets/fonts/chakra-petch-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Chakra Petch"; src: url(assets/fonts/chakra-petch-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Chakra Petch"; src: url(assets/fonts/chakra-petch-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Inter"; src: url(assets/fonts/inter-var-latin.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url(assets/fonts/jetbrains-mono-var-latin.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
+
 :root {
   --bg-obsidian: #090808;
   --bg-panel: #120e0b;
@@ -687,6 +694,7 @@ code {
 }
 
 .spec-card {
+  min-width: 0;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -1011,10 +1019,13 @@ code {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 4px 18px;
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-family: var(--font-mono);
   font-size: 0.84rem;
   color: var(--text-muted);
@@ -1133,7 +1144,7 @@ code {
   .wip-grid,
   .channels-grid,
   .engine-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .section {

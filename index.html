@@ -19,29 +19,334 @@
   <meta name="theme-color" content="#090808">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jared Fisher",
-    "alternateName": ["urPackage", "YourPackage", "jf1shh"],
-    "url": "https://urpackage.net/",
-    "email": "mailto:urpackage@gmail.com",
-    "sameAs": [
-      "https://jf1shh.github.io/",
-      "https://github.com/jf1shh",
-      "https://github.com/urpackage-org",
-      "https://www.moddb.com/members/urpackage",
-      "https://www.nexusmods.com/profile/urPackage",
-      "https://gamebanana.com/members/808304",
-      "https://www.youtube.com/@urPackage",
-      "https://steamcommunity.com/id/urpackage"
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://urpackage.net/#site",
+      "url": "https://urpackage.net/",
+      "name": "urPackage Mod Hub",
+      "publisher": {
+        "@id": "https://urpackage.net/#org"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://urpackage.net/#org",
+      "name": "urPackage",
+      "url": "https://urpackage.net/",
+      "logo": "https://urpackage.net/assets/img/apple-touch-icon.png",
+      "foundingDate": "2009",
+      "founder": {
+        "@id": "https://jf1shh.github.io/#person"
+      },
+      "description": "Unreal modding label by Jared Fisher (jf1shh): free UT2004 and UT3 character ports and the open-source Unrealizer tool, since 2009.",
+      "email": "mailto:urpackage@gmail.com",
+      "sameAs": [
+        "https://github.com/urpackage-org",
+        "https://www.moddb.com/members/urpackage",
+        "https://www.nexusmods.com/profile/urPackage",
+        "https://gamebanana.com/members/808304",
+        "https://www.youtube.com/@urPackage"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jf1shh.github.io/#person",
+      "name": "Jared Fisher",
+      "alternateName": [
+        "urPackage",
+        "YourPackage",
+        "jf1shh"
+      ],
+      "url": "https://jf1shh.github.io/",
+      "sameAs": [
+        "https://urpackage.net/",
+        "https://github.com/jf1shh",
+        "https://github.com/urpackage-org",
+        "https://www.moddb.com/members/urpackage",
+        "https://www.nexusmods.com/profile/urPackage",
+        "https://gamebanana.com/members/808304",
+        "https://www.youtube.com/@urPackage",
+        "https://steamcommunity.com/id/urpackage"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://urpackage.net/#webpage",
+      "url": "https://urpackage.net/",
+      "name": "urPackage™ Mod Hub: Unrealizer and UT2004 character packs",
+      "isPartOf": {
+        "@id": "https://urpackage.net/#site"
+      },
+      "about": {
+        "@id": "https://urpackage.net/#org"
+      },
+      "mainEntity": {
+        "@id": "https://urpackage.net/#unrealizer"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://urpackage.net/#unrealizer",
+      "name": "Unrealizer",
+      "softwareVersion": "0.3.10",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows, Linux",
+      "description": "Free, open-source app and CLI for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Exports glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004. Includes no game files.",
+      "license": "https://spdx.org/licenses/GPL-3.0-or-later.html",
+      "url": "https://github.com/urpackage-org/Unrealizer",
+      "downloadUrl": "https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.10",
+      "codeRepository": "https://github.com/urpackage-org/Unrealizer",
+      "screenshot": "https://urpackage.net/assets/img/unrealizer-browser.webp",
+      "author": {
+        "@id": "https://jf1shh.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://urpackage.net/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "sameAs": [
+        "https://www.nexusmods.com/unrealtournament2004/mods/2516",
+        "https://www.moddb.com/games/unreal-tournament-2004/downloads/unrealizer-v010",
+        "https://gamebanana.com/tools/25223"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://urpackage.net/#releases",
+      "name": "Released urPackage character packs (free)",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Unreal Tournament (1999) Roster for UT2004",
+            "version": "1.0",
+            "description": "150 playable UT99 characters rebuilt for UT2004 from the PC, PlayStation 2, Dreamcast and Unreal 1 assets, with team skins, classic voices, gibs and UTComp support.",
+            "image": "https://urpackage.net/assets/img/pack-ut99.webp",
+            "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518",
+            "sameAs": [
+              "https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10",
+              "https://gamebanana.com/mods/749895"
+            ],
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 2004"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "UT3 Characters for UT2004",
+            "version": "1.3",
+            "description": "All 76 Unreal Tournament 3 multiplayer characters across 5 factions rebuilt for UT2004, with team shaders, faction voice banks and custom gibs.",
+            "image": "https://urpackage.net/assets/img/pack-ut3.webp",
+            "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513",
+            "sameAs": [
+              "https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10"
+            ],
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 2004"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Unreal Championship 2 Character Pack for UT2004",
+            "version": "FinalRev 5.5.1",
+            "description": "36 Unreal Championship 2 Xbox characters converted for UT2004, with team shaders, UC2 voice banks, bot portraits and custom Karma ragdolls.",
+            "image": "https://urpackage.net/assets/img/pack-uc2.webp",
+            "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472",
+            "sameAs": [
+              "https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean",
+              "https://gamebanana.com/mods/233179"
+            ],
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 2004"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Hebeny (UC1 Memphis) for UT2004",
+            "version": "1.0",
+            "description": "Restores the 2002 Xbox Unreal Championship face art and gloss shader for Hebeny in UT2004, with 4 team skins and Xbox SFX.",
+            "image": "https://urpackage.net/assets/img/pack-hebeny.webp",
+            "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515",
+            "sameAs": [
+              "https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10",
+              "https://gamebanana.com/mods/749140"
+            ],
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 2004"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Mr. Crow & Harlequin for UT3",
+            "url": "https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3",
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 3"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Cathode & Divisor for UT3",
+            "url": "https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3",
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 3"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "UT99 Robots for UT3 v1.1",
+            "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss",
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 3"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Nova Terra for UT3",
+            "url": "https://www.moddb.com/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3",
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 3"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Jeanette for UT3",
+            "url": "https://www.moddb.com/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3",
+            "isAccessibleForFree": true,
+            "genre": "Game mod",
+            "about": {
+              "@type": "VideoGame",
+              "name": "Unreal Tournament 3"
+            },
+            "author": {
+              "@id": "https://jf1shh.github.io/#person"
+            },
+            "publisher": {
+              "@id": "https://urpackage.net/#org"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -80,7 +385,10 @@
   <main id="main-content">
     <section class="hero" id="top">
       <div class="hero-media" aria-hidden="true">
-        <img src="assets/img/urpackage-keyart.jpg" alt="" aria-hidden="true" width="1920" height="1080" loading="eager" fetchpriority="high">
+        <picture>
+          <source media="(max-width: 760px)" srcset="assets/img/urpackage-keyart-mobile.webp" width="720" height="1080">
+          <img src="assets/img/urpackage-keyart.webp" alt="" aria-hidden="true" width="1920" height="1080" loading="eager" fetchpriority="high">
+        </picture>
         <div class="hero-scrim"></div>
       </div>
 
@@ -183,8 +491,8 @@
           <div class="viewer-stage" id="viewer-stage" role="tabpanel" aria-labelledby="tab-browser">
             <figure class="viewer-figure">
               <button class="shot-trigger" id="stage-zoom-btn" type="button" aria-label="Inspect full size: 3D Asset Browser & Studio Viewport">
-                <img id="stage-img" src="assets/img/unrealizer-browser.jpg" alt="Unrealizer 0.3.10 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay" width="1280" height="800" loading="lazy">
-                <span class="zoom-pill" aria-hidden="true">Click to inspect full size</span>
+                <img id="stage-img" src="assets/img/unrealizer-browser.webp" alt="Unrealizer 0.3.10 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay" width="1280" height="800" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
               </button>
               <figcaption class="viewer-caption" aria-live="polite">
                 <div>
@@ -280,8 +588,8 @@
 
         <div class="packs-grid">
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/corrupt-merc.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Corrupt Merc (UT2004 + UT3)" data-zoom-alt="Corrupt Merc combining UT2004 MercMaleA torso and legs with UT3 Welding Robot head and arms" aria-label="Inspect full size: Corrupt Merc (UT2004 + UT3)">
-              <img src="assets/img/showcases/corrupt-merc.jpg" alt="Corrupt Merc mixing UT2004 MercMaleA and UT3 Welding Robot" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/corrupt-merc.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Corrupt Merc (UT2004 + UT3)" data-zoom-alt="Corrupt Merc combining UT2004 MercMaleA torso and legs with UT3 Welding Robot head and arms" aria-label="Inspect full size: Corrupt Merc (UT2004 + UT3)">
+              <img src="assets/img/showcases/corrupt-merc.webp" srcset="assets/img/showcases/corrupt-merc-640w.webp 640w, assets/img/showcases/corrupt-merc-960w.webp 960w, assets/img/showcases/corrupt-merc.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Corrupt Merc mixing UT2004 MercMaleA and UT3 Welding Robot" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -294,8 +602,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/krall-jugg.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Krall Juggernaut (UT2004 + UT3)" data-zoom-alt="Krall Juggernaut combining UT2004 JuggMaleA limbs with UT3 Krall Male armor and horned head" aria-label="Inspect full size: Krall Juggernaut (UT2004 + UT3)">
-              <img src="assets/img/showcases/krall-jugg.jpg" alt="Krall Juggernaut mixing UT2004 JuggMaleA and UT3 Krall Male" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/krall-jugg.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Krall Juggernaut (UT2004 + UT3)" data-zoom-alt="Krall Juggernaut combining UT2004 JuggMaleA limbs with UT3 Krall Male armor and horned head" aria-label="Inspect full size: Krall Juggernaut (UT2004 + UT3)">
+              <img src="assets/img/showcases/krall-jugg.webp" srcset="assets/img/showcases/krall-jugg-640w.webp 640w, assets/img/showcases/krall-jugg-960w.webp 960w, assets/img/showcases/krall-jugg.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Krall Juggernaut mixing UT2004 JuggMaleA and UT3 Krall Male" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -308,8 +616,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/ironguard-merc.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="IronGuard Merc (UT2004 + UT3)" data-zoom-alt="IronGuard Merc combining UT2004 MercMaleC legs and arms with UT3 IronGuard Male torso and mask" aria-label="Inspect full size: IronGuard Merc (UT2004 + UT3)">
-              <img src="assets/img/showcases/ironguard-merc.jpg" alt="IronGuard Merc mixing UT2004 MercMaleC and UT3 IronGuard Male" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/ironguard-merc.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="IronGuard Merc (UT2004 + UT3)" data-zoom-alt="IronGuard Merc combining UT2004 MercMaleC legs and arms with UT3 IronGuard Male torso and mask" aria-label="Inspect full size: IronGuard Merc (UT2004 + UT3)">
+              <img src="assets/img/showcases/ironguard-merc.webp" srcset="assets/img/showcases/ironguard-merc-640w.webp 640w, assets/img/showcases/ironguard-merc-960w.webp 960w, assets/img/showcases/ironguard-merc.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="IronGuard Merc mixing UT2004 MercMaleC and UT3 IronGuard Male" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -322,8 +630,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/skaarj-corrupt.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Skaarj Corrupt Hybrid (UT2004 + UT3)" data-zoom-alt="Skaarj Corrupt Hybrid combining the UT2004 Skaarj body, BotA cyber arms, and UT3 Corrupt Male head" aria-label="Inspect full size: Skaarj Corrupt Hybrid (UT2004 + UT3)">
-              <img src="assets/img/showcases/skaarj-corrupt.jpg" alt="Skaarj Corrupt Hybrid mixing the UT2004 Skaarj, BotA, and UT3 Corrupt Male" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/skaarj-corrupt.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Skaarj Corrupt Hybrid (UT2004 + UT3)" data-zoom-alt="Skaarj Corrupt Hybrid combining the UT2004 Skaarj body, BotA cyber arms, and UT3 Corrupt Male head" aria-label="Inspect full size: Skaarj Corrupt Hybrid (UT2004 + UT3)">
+              <img src="assets/img/showcases/skaarj-corrupt.webp" srcset="assets/img/showcases/skaarj-corrupt-640w.webp 640w, assets/img/showcases/skaarj-corrupt-960w.webp 960w, assets/img/showcases/skaarj-corrupt.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Skaarj Corrupt Hybrid mixing the UT2004 Skaarj, BotA, and UT3 Corrupt Male" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -336,8 +644,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/iron-valkyrie.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="IronGuard Valkyrie (UT2004 + UT3)" data-zoom-alt="IronGuard Valkyrie combining UT2004 EgyptFemaleA, NightFemaleA, and UT3 IronGuard Female head and gauntlets" aria-label="Inspect full size: IronGuard Valkyrie (UT2004 + UT3)">
-              <img src="assets/img/showcases/iron-valkyrie.jpg" alt="IronGuard Valkyrie mixing UT2004 EgyptFemaleA, NightFemaleA, and UT3 IronGuard Female" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/iron-valkyrie.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="IronGuard Valkyrie (UT2004 + UT3)" data-zoom-alt="IronGuard Valkyrie combining UT2004 EgyptFemaleA, NightFemaleA, and UT3 IronGuard Female head and gauntlets" aria-label="Inspect full size: IronGuard Valkyrie (UT2004 + UT3)">
+              <img src="assets/img/showcases/iron-valkyrie.webp" srcset="assets/img/showcases/iron-valkyrie-640w.webp 640w, assets/img/showcases/iron-valkyrie-960w.webp 960w, assets/img/showcases/iron-valkyrie.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="IronGuard Valkyrie mixing UT2004 EgyptFemaleA, NightFemaleA, and UT3 IronGuard Female" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -350,8 +658,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/tri-era-shock.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Tri-Era Shock Hybrid (UT99 + UT2004 + UT3)" data-zoom-alt="Tri-Era Shock Hybrid combining UT3 Shock Rifle body, UT2004 Link Gun barrel, and UT99 Eightball stock" aria-label="Inspect full size: Tri-Era Shock Hybrid (UT99 + UT2004 + UT3)">
-              <img src="assets/img/showcases/tri-era-shock.jpg" alt="Tri-Era Shock Hybrid combining UT3 Shock Rifle, UT2004 Link Gun barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/tri-era-shock.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Tri-Era Shock Hybrid (UT99 + UT2004 + UT3)" data-zoom-alt="Tri-Era Shock Hybrid combining UT3 Shock Rifle body, UT2004 Link Gun barrel, and UT99 Eightball stock" aria-label="Inspect full size: Tri-Era Shock Hybrid (UT99 + UT2004 + UT3)">
+              <img src="assets/img/showcases/tri-era-shock.webp" srcset="assets/img/showcases/tri-era-shock-640w.webp 640w, assets/img/showcases/tri-era-shock-960w.webp 960w, assets/img/showcases/tri-era-shock.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Tri-Era Shock Hybrid combining UT3 Shock Rifle, UT2004 Link Gun barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT99 + UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -364,8 +672,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/flak-leviathan.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Flak Leviathan (UT99 + UT2004 + UT3)" data-zoom-alt="Flak Leviathan combining UT3 Flak Cannon frame, UT2004 Flak barrel, and UT99 Eightball stock" aria-label="Inspect full size: Flak Leviathan (UT99 + UT2004 + UT3)">
-              <img src="assets/img/showcases/flak-leviathan.jpg" alt="Flak Leviathan combining UT3 Flak Cannon, UT2004 Flak barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/flak-leviathan.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Flak Leviathan (UT99 + UT2004 + UT3)" data-zoom-alt="Flak Leviathan combining UT3 Flak Cannon frame, UT2004 Flak barrel, and UT99 Eightball stock" aria-label="Inspect full size: Flak Leviathan (UT99 + UT2004 + UT3)">
+              <img src="assets/img/showcases/flak-leviathan.webp" srcset="assets/img/showcases/flak-leviathan-640w.webp 640w, assets/img/showcases/flak-leviathan-960w.webp 960w, assets/img/showcases/flak-leviathan.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Flak Leviathan combining UT3 Flak Cannon, UT2004 Flak barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT99 + UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -378,8 +686,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/plasma-link-hybrid.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Plasma Link Hybrid (UT99 + UT2004 + UT3)" data-zoom-alt="Plasma Link Hybrid combining UT3 Link Gun receiver, UT2004 New Link Gun barrel, and UT99 Pulse Gun stock" aria-label="Inspect full size: Plasma Link Hybrid (UT99 + UT2004 + UT3)">
-              <img src="assets/img/showcases/plasma-link-hybrid.jpg" alt="Plasma Link Hybrid combining UT3 Link Gun, UT2004 New Link Gun barrel, and UT99 Pulse Gun stock" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/plasma-link-hybrid.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Plasma Link Hybrid (UT99 + UT2004 + UT3)" data-zoom-alt="Plasma Link Hybrid combining UT3 Link Gun receiver, UT2004 New Link Gun barrel, and UT99 Pulse Gun stock" aria-label="Inspect full size: Plasma Link Hybrid (UT99 + UT2004 + UT3)">
+              <img src="assets/img/showcases/plasma-link-hybrid.webp" srcset="assets/img/showcases/plasma-link-hybrid-640w.webp 640w, assets/img/showcases/plasma-link-hybrid-960w.webp 960w, assets/img/showcases/plasma-link-hybrid.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Plasma Link Hybrid combining UT3 Link Gun, UT2004 New Link Gun barrel, and UT99 Pulse Gun stock" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT99 + UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -392,8 +700,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/stinger-assault.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Stinger Assault Cannon (UT99 + UT2004 + UT3)" data-zoom-alt="Stinger Assault Cannon combining UT3 Stinger body, UT2004 Assault Rifle barrel, and UT99 Eightball stock" aria-label="Inspect full size: Stinger Assault Cannon (UT99 + UT2004 + UT3)">
-              <img src="assets/img/showcases/stinger-assault.jpg" alt="Stinger Assault Cannon combining UT3 Stinger, UT2004 Assault Rifle barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/stinger-assault.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Stinger Assault Cannon (UT99 + UT2004 + UT3)" data-zoom-alt="Stinger Assault Cannon combining UT3 Stinger body, UT2004 Assault Rifle barrel, and UT99 Eightball stock" aria-label="Inspect full size: Stinger Assault Cannon (UT99 + UT2004 + UT3)">
+              <img src="assets/img/showcases/stinger-assault.webp" srcset="assets/img/showcases/stinger-assault-640w.webp 640w, assets/img/showcases/stinger-assault-960w.webp 960w, assets/img/showcases/stinger-assault.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Stinger Assault Cannon combining UT3 Stinger, UT2004 Assault Rifle barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT99 + UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -406,8 +714,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/eightball-minigun.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Eightball Minigun (UT99 + UT2004 + UT3)" data-zoom-alt="Eightball Minigun combining UT3 Rocket Launcher chassis, UT2004 Minigun barrel, and UT99 Eightball stock" aria-label="Inspect full size: Eightball Minigun (UT99 + UT2004 + UT3)">
-              <img src="assets/img/showcases/eightball-minigun.jpg" alt="Eightball Minigun combining UT3 Rocket Launcher, UT2004 Minigun barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/showcases/eightball-minigun.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Eightball Minigun (UT99 + UT2004 + UT3)" data-zoom-alt="Eightball Minigun combining UT3 Rocket Launcher chassis, UT2004 Minigun barrel, and UT99 Eightball stock" aria-label="Inspect full size: Eightball Minigun (UT99 + UT2004 + UT3)">
+              <img src="assets/img/showcases/eightball-minigun.webp" srcset="assets/img/showcases/eightball-minigun-640w.webp 640w, assets/img/showcases/eightball-minigun-960w.webp 960w, assets/img/showcases/eightball-minigun.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Eightball Minigun combining UT3 Rocket Launcher, UT2004 Minigun barrel, and UT99 Eightball stock" width="1280" height="720" loading="lazy">
               <span class="pack-version">UT99 + UT2004 + UT3</span>
             </button>
             <div class="pack-body">
@@ -434,8 +742,8 @@
 
         <div class="packs-grid packs-grid-released">
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-ut99.jpg" data-zoom-w="960" data-zoom-h="540" data-zoom-title="Unreal Tournament (1999) Roster for UT2004 (v1.0)" data-zoom-alt="Unreal Tournament (1999) Roster promo art showing classic UT99 characters in UT2004">
-              <img src="assets/img/pack-ut99.jpg" alt="Unreal Tournament (1999) Roster promo art showing classic UT99 characters in UT2004" width="960" height="540" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-ut99.webp" data-zoom-w="960" data-zoom-h="540" data-zoom-title="Unreal Tournament (1999) Roster for UT2004 (v1.0)" data-zoom-alt="Unreal Tournament (1999) Roster promo art showing classic UT99 characters in UT2004">
+              <img src="assets/img/pack-ut99.webp" srcset="assets/img/pack-ut99-640w.webp 640w, assets/img/pack-ut99.webp 960w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Unreal Tournament (1999) Roster promo art showing classic UT99 characters in UT2004" width="960" height="540" loading="lazy">
               <span class="pack-version">v1.0</span>
             </button>
             <div class="pack-body">
@@ -457,8 +765,8 @@
             </div>
           </article>
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-ut3.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="UT3 Characters for UT2004 (Release 1.3)" data-zoom-alt="UT3 Characters for UT2004 showcase banner with five Unreal Tournament 3 factions" aria-label="Inspect full size: UT3 Characters for UT2004 (Release 1.3)">
-              <img src="assets/img/pack-ut3.jpg" alt="UT3 Characters for UT2004 showcase artwork featuring characters from five factions" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-ut3.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="UT3 Characters for UT2004 (Release 1.3)" data-zoom-alt="UT3 Characters for UT2004 showcase banner with five Unreal Tournament 3 factions" aria-label="Inspect full size: UT3 Characters for UT2004 (Release 1.3)">
+              <img src="assets/img/pack-ut3.webp" srcset="assets/img/pack-ut3-640w.webp 640w, assets/img/pack-ut3-960w.webp 960w, assets/img/pack-ut3.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="UT3 Characters for UT2004 showcase artwork featuring characters from five factions" width="1280" height="720" loading="lazy">
               <span class="pack-version">Release 1.3</span>
             </button>
             <div class="pack-body">
@@ -478,8 +786,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-uc2.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Unreal Championship 2 Character Pack (FinalRev 5.5.1)" data-zoom-alt="Unreal Championship 2 Character Pack showcase with Raiden, Malcolm, and Jackhammer" aria-label="Inspect full size: Unreal Championship 2 Character Pack (FinalRev 5.5.1)">
-              <img src="assets/img/pack-uc2.jpg" alt="Unreal Championship 2 Character Pack artwork showcasing UC2 champions ported to UT2004" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-uc2.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Unreal Championship 2 Character Pack (FinalRev 5.5.1)" data-zoom-alt="Unreal Championship 2 Character Pack showcase with Raiden, Malcolm, and Jackhammer" aria-label="Inspect full size: Unreal Championship 2 Character Pack (FinalRev 5.5.1)">
+              <img src="assets/img/pack-uc2.webp" srcset="assets/img/pack-uc2-640w.webp 640w, assets/img/pack-uc2-960w.webp 960w, assets/img/pack-uc2.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Unreal Championship 2 Character Pack artwork showcasing UC2 champions ported to UT2004" width="1280" height="720" loading="lazy">
               <span class="pack-version">FinalRev 5.5.1</span>
             </button>
             <div class="pack-body">
@@ -501,8 +809,8 @@
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-hebeny.jpg" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Hebeny (UC1 Memphis) for UT2004 (v1.0)" data-zoom-alt="Hebeny UC1 Memphis character in UT2004 showing front, side, and back views with gold and teal armor" aria-label="Inspect full size: Hebeny (UC1 Memphis) for UT2004 (v1.0)">
-              <img src="assets/img/pack-hebeny.jpg" alt="Hebeny UC1 Memphis character rendered in UT2004 with Unreal Championship gloss shaders" width="1280" height="720" loading="lazy">
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-hebeny.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Hebeny (UC1 Memphis) for UT2004 (v1.0)" data-zoom-alt="Hebeny UC1 Memphis character in UT2004 showing front, side, and back views with gold and teal armor" aria-label="Inspect full size: Hebeny (UC1 Memphis) for UT2004 (v1.0)">
+              <img src="assets/img/pack-hebeny.webp" srcset="assets/img/pack-hebeny-640w.webp 640w, assets/img/pack-hebeny-960w.webp 960w, assets/img/pack-hebeny.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Hebeny UC1 Memphis character rendered in UT2004 with Unreal Championship gloss shaders" width="1280" height="720" loading="lazy">
               <span class="pack-version">v1.0</span>
             </button>
             <div class="pack-body">
