@@ -1,0 +1,2175 @@
+{
+ "updated": "2026-12-06",
+ "packs": {
+  "ut99": {
+   "title": "Unreal Tournament (1999) Roster",
+   "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+  },
+  "ut3": {
+   "title": "UT3 Characters for UT2004",
+   "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+  },
+  "uc2": {
+   "title": "Unreal Championship 2 Character Pack",
+   "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+  },
+  "hebeny": {
+   "title": "Hebeny (UC1 Memphis)",
+   "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
+  },
+  "robots": {
+   "title": "UT99 Robots for UT3",
+   "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss"
+  },
+  "cathode": {
+   "title": "Cathode & Divisor for UT3",
+   "url": "https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3"
+  },
+  "crow": {
+   "title": "Mr. Crow & Harlequin for UT3",
+   "url": "https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3"
+  }
+ },
+ "decks": [
+  {
+   "id": "ut99",
+   "code": "U99",
+   "title": "Unreal Tournament (1999)",
+   "blurb": "The PC roster of the original Unreal Tournament, grouped by body and team skin set, plus the bonus-pack and console characters most players never saw.",
+   "groups": [
+    {
+     "title": "Male Commando: Commando",
+     "note": "",
+     "chars": [
+      {
+       "name": "Blake",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Gorn",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Nickolai",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Whitman",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Commando: Mercenary",
+     "note": "",
+     "chars": [
+      {
+       "name": "Boris",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Luthor",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Ramirez",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Graves",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Commando: Necris",
+     "note": "",
+     "chars": [
+      {
+       "name": "Kragoth",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Malakai",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Necrotic",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Grail",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Soldier: Marine",
+     "note": "",
+     "chars": [
+      {
+       "name": "Malcom",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Othello",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Riker",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Soldier: Metal Guard",
+     "note": "",
+     "chars": [
+      {
+       "name": "Drake",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Radkin",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Wraith",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Von",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Soldier: Raw Steel",
+     "note": "",
+     "chars": [
+      {
+       "name": "Arkon",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Bruce",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Kregore",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Manwell",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Slain",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Soldier: Soldier",
+     "note": "",
+     "chars": [
+      {
+       "name": "Brock",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Harlin",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Johnson",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Rankin",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Male Soldier: War Machine",
+     "note": "",
+     "chars": [
+      {
+       "name": "Vector",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Matrix",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Tensor",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Commando: Commando",
+     "note": "",
+     "chars": [
+      {
+       "name": "Ivana",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Nikita",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Anna",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Gromida",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Commando: Mercenary",
+     "note": "",
+     "chars": [
+      {
+       "name": "Kyla",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Mariana",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Jayce",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Tanya",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Commando: Necris",
+     "note": "",
+     "chars": [
+      {
+       "name": "Cryss",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Freylis",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Visse",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Malise",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Commando: Aphex",
+     "note": "",
+     "chars": [
+      {
+       "name": "Idina",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Portia",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Soldier: Soldier",
+     "note": "",
+     "chars": [
+      {
+       "name": "Lauren",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Rylisa",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Sara",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Shyann",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Soldier: Metal Guard",
+     "note": "",
+     "chars": [
+      {
+       "name": "Isis",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Risa",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Tasha",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Vixen",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Soldier: Venom",
+     "note": "",
+     "chars": [
+      {
+       "name": "Athena",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Cilia",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Sarena",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Tara",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Zanna",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Soldier: Marine",
+     "note": "",
+     "chars": [
+      {
+       "name": "Azure",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Aryss",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Annaka",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Olga",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Ryanna",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Female Soldier: War Machine",
+     "note": "",
+     "chars": [
+      {
+       "name": "Cathode",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Fury",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Lilith",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Boss",
+     "note": "The champion waiting at the top of the tournament ladder.",
+     "chars": [
+      {
+       "name": "Xan",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Skaarj Hybrid",
+     "note": "",
+     "chars": [
+      {
+       "name": "Berserker",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Dominator",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Guardian",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Baetal",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Pharoh",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Skrilax",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Firewall",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Disconnect",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Bonus Pack 1",
+     "note": "Official PC bonus characters.",
+     "chars": [
+      {
+       "name": "Priest",
+       "status": "bonus",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Ouboudah",
+       "status": "bonus",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "WarCow",
+       "status": "bonus",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "AtomicCow",
+       "status": "bonus",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Bonus Pack 4",
+     "note": "Official PC release of the skeletal console models.",
+     "chars": [
+      {
+       "name": "Xan Mark II",
+       "status": "bonus",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "WarBoss",
+       "status": "bonus",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Console only",
+     "note": "Characters that only appeared in the PlayStation 2 or Dreamcast versions.",
+     "chars": [
+      {
+       "name": "Damien",
+       "note": "PS2 challenge boss, on the Kane body.",
+       "status": "console",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Dominator (PS2)",
+       "note": "PS2 Skaarj boss, on its own body.",
+       "status": "console",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Throk",
+       "note": "PS2 select-screen Skaarj Hybrid.",
+       "status": "console",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Thunder",
+       "note": "PS2 select-screen Raw Steel fighter.",
+       "status": "console",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Rampage",
+       "note": "Dreamcast War Machine character with his own taunts.",
+       "status": "console",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "Found in the files",
+     "note": "Faces left in the game data but never playable.",
+     "chars": [
+      {
+       "name": "Ivan",
+       "note": "Unused Metal Guard face in the PC files.",
+       "status": "found",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "SuperFly",
+       "note": "Unused Arena Warrior face. Only its portrait survives.",
+       "status": "found",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Maime",
+       "note": "Unused PS2 Necris face. Portrait only.",
+       "status": "found",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unreal",
+   "code": "U98",
+   "title": "Unreal (1998)",
+   "blurb": "Player models from the first Unreal, as they were selectable in Unreal and UT99 multiplayer.",
+   "groups": [
+    {
+     "title": "Female 1",
+     "note": "",
+     "chars": [
+      {
+       "name": "Gina",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Drace",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Nikita (Unreal)",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Raquel",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Tamika",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    },
+    {
+     "title": "Female 2",
+     "note": "",
+     "chars": [
+      {
+       "name": "Dimitra",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Katryn",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Sonya",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    },
+    {
+     "title": "Male 1",
+     "note": "",
+     "chars": [
+      {
+       "name": "Carter",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Kurgan",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    },
+    {
+     "title": "Male 2",
+     "note": "",
+     "chars": [
+      {
+       "name": "Ash",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Ivan (Unreal)",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Kristoph",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    },
+    {
+     "title": "Male 3",
+     "note": "",
+     "chars": [
+      {
+       "name": "Bane",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Dante",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Dregor",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      },
+      {
+       "name": "Krige",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    },
+    {
+     "title": "Skaarj Trooper",
+     "note": "",
+     "chars": [
+      {
+       "name": "Skaarj Trooper",
+       "status": "shipped",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    },
+    {
+     "title": "Found in the files",
+     "note": "",
+     "chars": [
+      {
+       "name": "Nali (player)",
+       "note": "A Nali player model hidden in Unreal's files.",
+       "status": "found",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal (1998)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uc1",
+   "code": "UC1",
+   "title": "Unreal Championship (2002)",
+   "blurb": "The first Xbox Unreal game.",
+   "groups": [
+    {
+     "title": "Characters",
+     "note": "",
+     "chars": [
+      {
+       "name": "Hebeny",
+       "note": "The UC1 model with its original 2002 face art and gloss shader restored.",
+       "status": "shipped",
+       "packs": [
+        "hebeny"
+       ],
+       "game": "Unreal Championship"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uc2",
+   "code": "UC2",
+   "title": "Unreal Championship 2 (2005)",
+   "blurb": "The Xbox-only Liandri Conflict roster, three characters from the game who were never pickable fighters, and two cut characters found in the game files.",
+   "groups": [
+    {
+     "title": "Roster",
+     "note": "",
+     "chars": [
+      {
+       "name": "Malcolm",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Sapphire",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Arclite",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Gorge",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Jackhammer",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Corrosion",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Devastation",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Raptor",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Syzygy",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Anubis",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Apophis",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Darius",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Hyena",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Memphis",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Mirage",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Nepthys",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Ra",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Selket",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Sobek",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Brock",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Calypso",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Judas",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Lauren",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Lilith",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Garek",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Korig",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Kraag",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Szalor",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Torgr",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Raiden",
+       "status": "shipped",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      }
+     ]
+    },
+    {
+     "title": "Outside the roster",
+     "note": "In the shipped game, but not among the fighters you could pick.",
+     "chars": [
+      {
+       "name": "Merc Anubis",
+       "note": "The tutorial version of Anubis, in his mercenary gear. Not in the selectable roster.",
+       "status": "npc",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Security Bot (Liandri v1)",
+       "note": "A Liandri security bot with its own character class in the game files. Not a roster fighter.",
+       "status": "npc",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Necris Selket",
+       "note": "A Necris version of Selket with her own model and class in the game files. Not a roster fighter.",
+       "status": "npc",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      }
+     ]
+    },
+    {
+     "title": "Found in the files",
+     "note": "Cut characters whose models survive in the shipped game data.",
+     "chars": [
+      {
+       "name": "Ahket",
+       "note": "Cut character. Her head and its material are in the game files; the pack pairs them with a matching body.",
+       "status": "found",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      },
+      {
+       "name": "Nali Windstalker",
+       "note": "An unused Nali body and head in the game files, made playable.",
+       "status": "found",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      }
+     ]
+    },
+    {
+     "title": "urPackage variants",
+     "note": "Built from original UC2 parts.",
+     "chars": [
+      {
+       "name": "Anubis No Helm",
+       "note": "Anubis's armored body with his unhelmeted head.",
+       "status": "variant",
+       "packs": [
+        "uc2"
+       ],
+       "game": "Unreal Championship 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ut3",
+   "code": "UT3",
+   "title": "Unreal Tournament 3 (2007)",
+   "blurb": "All 76 multiplayer characters, by faction.",
+   "groups": [
+    {
+     "title": "Iron Guard",
+     "note": "Mercenary soldiers for hire.",
+     "chars": [
+      {
+       "name": "Lauren",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Barktooth",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Harlin",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Slain",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Ariel",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Blackjack",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Cain",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Johnson",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Karag",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Wraith",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Blain",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Drake",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Kregore",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Talan",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Avalon",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Desiree",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      }
+     ]
+    },
+    {
+     "title": "Ronin",
+     "note": "Reaper's crew.",
+     "chars": [
+      {
+       "name": "Reaper",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Bishop",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Othello",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Jester",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Kai",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Kana",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Arashi",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Kensai",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Rook",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Ushido",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Connor",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Harkin",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Hunter",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Cassidy",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Kira",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Metridia",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      }
+     ]
+    },
+    {
+     "title": "Krall",
+     "note": "Reptilian alien warriors.",
+     "chars": [
+      {
+       "name": "Cerberus",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Gnasher",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Scorn",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Scythe",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Lockjaw",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Scar",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Sharptooth",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Worg",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Claw",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Bargest",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Blackfang",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Hellhound",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      }
+     ]
+    },
+    {
+     "title": "Necris",
+     "note": "Soldiers brought back from death.",
+     "chars": [
+      {
+       "name": "Akasha",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Alanna",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Loque",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Damian",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Kragoth",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Malakai",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Grail",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Judas",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Nocturne",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Samael",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Harbinger",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Pagan",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Thannis",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Arachne",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Freylis",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Malise",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Raven",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Visse",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      }
+     ]
+    },
+    {
+     "title": "Liandri",
+     "note": "The Liandri corporation's combat robots.",
+     "chars": [
+      {
+       "name": "Aspect",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Cathode",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Enigma",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Matrix",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Nova",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Collossus",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Entropy",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Monarch",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "OSC",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Evolution",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Mihr",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Raptor",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Syntax",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      },
+      {
+       "name": "Torque",
+       "status": "shipped",
+       "packs": [
+        "ut3"
+       ],
+       "game": "Unreal Tournament 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crossover",
+   "code": "X09",
+   "title": "Classic UT3 ports (2009-2010)",
+   "blurb": "Characters from older Unreal games that urPackage brought into UT3.",
+   "groups": [
+    {
+     "title": "From Unreal Tournament (1999)",
+     "note": "",
+     "chars": [
+      {
+       "name": "Xan Mark I",
+       "status": "shipped",
+       "packs": [
+        "robots"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "Xan Mark II",
+       "status": "shipped",
+       "packs": [
+        "robots"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "name": "WarBoss",
+       "status": "shipped",
+       "packs": [
+        "robots"
+       ],
+       "game": "Unreal Tournament (1999)"
+      }
+     ]
+    },
+    {
+     "title": "From UT2004",
+     "note": "",
+     "chars": [
+      {
+       "name": "Cathode",
+       "packs": [
+        "cathode"
+       ],
+       "status": "shipped",
+       "game": "Unreal Tournament 2004"
+      },
+      {
+       "name": "Divisor",
+       "packs": [
+        "cathode"
+       ],
+       "status": "shipped",
+       "game": "Unreal Tournament 2004"
+      },
+      {
+       "name": "Mr. Crow",
+       "packs": [
+        "crow"
+       ],
+       "status": "shipped",
+       "game": "Unreal Tournament 2004"
+      },
+      {
+       "name": "Harlequin",
+       "packs": [
+        "crow"
+       ],
+       "status": "shipped",
+       "game": "Unreal Tournament 2004"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
