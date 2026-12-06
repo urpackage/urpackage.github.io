@@ -1226,6 +1226,10 @@ code {
   color: var(--text-muted);
 }
 
+.scope-panel p + p {
+  margin-top: 12px;
+}
+
 .proof-list {
   display: grid;
   gap: 14px;
