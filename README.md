@@ -7,6 +7,7 @@ Static GitHub Pages site for **urPackage™** (`https://urpackage.net/`, also se
 - **Classic UT3 releases (2009–2010):** Mr. Crow & Harlequin, Cathode & Divisor, UT99 Robots v1.1, Nova Terra, Jeanette
 - **Workshop WIPs** and community links (GitHub, Nexus Mods, ModDB, GameBanana, YouTube, Steam)
 - **Commissions** (`commissions.html`): services, rates, honest scope, proof links and contact for paid UT2004/UT3 work
+- **Download counter** in the hero: the combined download total across UTzone, GameBanana, ModDB, Nexus Mods and GitHub, read from `data/downloads.json`. A GitHub Action refreshes Nexus, GameBanana and GitHub daily (`scripts/update_downloads.py`); ModDB and UTzone block CI runners, so a separate daily browser run fills those. Add every new upload to the lists in `scripts/update_downloads.py`.
 - **Legal** (`legal.html`): fan content notice, "free, never for sale" policy, trademark and copyright lines, rights holder contact
 
 ## Local preview
