@@ -1,0 +1,3872 @@
+{
+ "updated": "2026-12-06",
+ "count": 227,
+ "statuses": {
+  "shipped": "Playable in the original release.",
+  "bonus": "Added in an official bonus pack.",
+  "console": "Only in a console version.",
+  "found": "Cut or unused; found in the game files.",
+  "variant": "An urPackage variant built from original parts."
+ },
+ "characters": [
+  {
+   "id": "ut99-blake",
+   "name": "Blake",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-blake",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Blake"
+  },
+  {
+   "id": "ut99-gorn",
+   "name": "Gorn",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-gorn",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gorn"
+  },
+  {
+   "id": "ut99-nickolai",
+   "name": "Nickolai",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-nickolai",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nickolai"
+  },
+  {
+   "id": "ut99-whitman",
+   "name": "Whitman",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-whitman",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Whitman"
+  },
+  {
+   "id": "ut99-boris",
+   "name": "Boris",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-boris",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Boris"
+  },
+  {
+   "id": "ut99-luthor",
+   "name": "Luthor",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-luthor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Luthor"
+  },
+  {
+   "id": "ut99-ramirez",
+   "name": "Ramirez",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-ramirez",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ramirez"
+  },
+  {
+   "id": "ut99-graves",
+   "name": "Graves",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-graves",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Graves"
+  },
+  {
+   "id": "ut99-kragoth",
+   "name": "Kragoth",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-kragoth",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kragoth"
+  },
+  {
+   "id": "ut99-malakai",
+   "name": "Malakai",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-malakai",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Malakai"
+  },
+  {
+   "id": "ut99-necrotic",
+   "name": "Necrotic",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-necrotic",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Necrotic"
+  },
+  {
+   "id": "ut99-grail",
+   "name": "Grail",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-grail",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Grail"
+  },
+  {
+   "id": "ut99-malcom",
+   "name": "Malcom",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-malcom",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Malcom"
+  },
+  {
+   "id": "ut99-othello",
+   "name": "Othello",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-othello",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Othello"
+  },
+  {
+   "id": "ut99-riker",
+   "name": "Riker",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-riker",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Riker"
+  },
+  {
+   "id": "ut99-drake",
+   "name": "Drake",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-drake",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Drake"
+  },
+  {
+   "id": "ut99-radkin",
+   "name": "Radkin",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-radkin",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Radkin"
+  },
+  {
+   "id": "ut99-wraith",
+   "name": "Wraith",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-wraith",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Wraith"
+  },
+  {
+   "id": "ut99-von",
+   "name": "Von",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-von",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Von"
+  },
+  {
+   "id": "ut99-arkon",
+   "name": "Arkon",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Raw Steel",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-arkon",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Arkon"
+  },
+  {
+   "id": "ut99-bruce",
+   "name": "Bruce",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Raw Steel",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-bruce",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Bruce"
+  },
+  {
+   "id": "ut99-kregore",
+   "name": "Kregore",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Raw Steel",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-kregore",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kregore"
+  },
+  {
+   "id": "ut99-manwell",
+   "name": "Manwell",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Raw Steel",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-manwell",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Manwell"
+  },
+  {
+   "id": "ut99-slain",
+   "name": "Slain",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Raw Steel",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-slain",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Slain"
+  },
+  {
+   "id": "ut99-brock",
+   "name": "Brock",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-brock",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Brock"
+  },
+  {
+   "id": "ut99-harlin",
+   "name": "Harlin",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-harlin",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Harlin"
+  },
+  {
+   "id": "ut99-johnson",
+   "name": "Johnson",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-johnson",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Johnson"
+  },
+  {
+   "id": "ut99-rankin",
+   "name": "Rankin",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-rankin",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Rankin"
+  },
+  {
+   "id": "ut99-vector",
+   "name": "Vector",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: War Machine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-vector",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Vector"
+  },
+  {
+   "id": "ut99-matrix",
+   "name": "Matrix",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: War Machine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-matrix",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Matrix"
+  },
+  {
+   "id": "ut99-tensor",
+   "name": "Tensor",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Male Soldier: War Machine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-tensor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tensor"
+  },
+  {
+   "id": "ut99-ivana",
+   "name": "Ivana",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-ivana",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ivana"
+  },
+  {
+   "id": "ut99-nikita",
+   "name": "Nikita",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-nikita",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nikita"
+  },
+  {
+   "id": "ut99-anna",
+   "name": "Anna",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-anna",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Anna"
+  },
+  {
+   "id": "ut99-gromida",
+   "name": "Gromida",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Commando",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-gromida",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gromida"
+  },
+  {
+   "id": "ut99-kyla",
+   "name": "Kyla",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-kyla",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kyla"
+  },
+  {
+   "id": "ut99-mariana",
+   "name": "Mariana",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-mariana",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Mariana"
+  },
+  {
+   "id": "ut99-jayce",
+   "name": "Jayce",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-jayce",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Jayce"
+  },
+  {
+   "id": "ut99-tanya",
+   "name": "Tanya",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Mercenary",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-tanya",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tanya"
+  },
+  {
+   "id": "ut99-cryss",
+   "name": "Cryss",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-cryss",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cryss"
+  },
+  {
+   "id": "ut99-freylis",
+   "name": "Freylis",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-freylis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Freylis"
+  },
+  {
+   "id": "ut99-visse",
+   "name": "Visse",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-visse",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Visse"
+  },
+  {
+   "id": "ut99-malise",
+   "name": "Malise",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-malise",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Malise"
+  },
+  {
+   "id": "ut99-idina",
+   "name": "Idina",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Aphex",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-idina",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Idina"
+  },
+  {
+   "id": "ut99-portia",
+   "name": "Portia",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Commando: Aphex",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-portia",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Portia"
+  },
+  {
+   "id": "ut99-lauren",
+   "name": "Lauren",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-lauren",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lauren"
+  },
+  {
+   "id": "ut99-rylisa",
+   "name": "Rylisa",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-rylisa",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Rylisa"
+  },
+  {
+   "id": "ut99-sara",
+   "name": "Sara",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-sara",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sara"
+  },
+  {
+   "id": "ut99-shyann",
+   "name": "Shyann",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Soldier",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-shyann",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Shyann"
+  },
+  {
+   "id": "ut99-isis",
+   "name": "Isis",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-isis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Isis"
+  },
+  {
+   "id": "ut99-risa",
+   "name": "Risa",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-risa",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Risa"
+  },
+  {
+   "id": "ut99-tasha",
+   "name": "Tasha",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-tasha",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tasha"
+  },
+  {
+   "id": "ut99-vixen",
+   "name": "Vixen",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Metal Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-vixen",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Vixen"
+  },
+  {
+   "id": "ut99-athena",
+   "name": "Athena",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Venom",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-athena",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Athena"
+  },
+  {
+   "id": "ut99-cilia",
+   "name": "Cilia",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Venom",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-cilia",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cilia"
+  },
+  {
+   "id": "ut99-sarena",
+   "name": "Sarena",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Venom",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-sarena",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sarena"
+  },
+  {
+   "id": "ut99-tara",
+   "name": "Tara",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Venom",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-tara",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tara"
+  },
+  {
+   "id": "ut99-zanna",
+   "name": "Zanna",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Venom",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-zanna",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Zanna"
+  },
+  {
+   "id": "ut99-azure",
+   "name": "Azure",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-azure",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Azure"
+  },
+  {
+   "id": "ut99-aryss",
+   "name": "Aryss",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-aryss",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Aryss"
+  },
+  {
+   "id": "ut99-annaka",
+   "name": "Annaka",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-annaka",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Annaka"
+  },
+  {
+   "id": "ut99-olga",
+   "name": "Olga",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-olga",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Olga"
+  },
+  {
+   "id": "ut99-ryanna",
+   "name": "Ryanna",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: Marine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-ryanna",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ryanna"
+  },
+  {
+   "id": "ut99-cathode",
+   "name": "Cathode",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: War Machine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-cathode",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cathode"
+  },
+  {
+   "id": "ut99-fury",
+   "name": "Fury",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: War Machine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-fury",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Fury"
+  },
+  {
+   "id": "ut99-lilith",
+   "name": "Lilith",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Female Soldier: War Machine",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-lilith",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lilith"
+  },
+  {
+   "id": "ut99-xan",
+   "name": "Xan",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Boss",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-xan",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Xan"
+  },
+  {
+   "id": "ut99-berserker",
+   "name": "Berserker",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-berserker",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Berserker"
+  },
+  {
+   "id": "ut99-dominator",
+   "name": "Dominator",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-dominator",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dominator"
+  },
+  {
+   "id": "ut99-guardian",
+   "name": "Guardian",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-guardian",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Guardian"
+  },
+  {
+   "id": "ut99-baetal",
+   "name": "Baetal",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-baetal",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Baetal"
+  },
+  {
+   "id": "ut99-pharoh",
+   "name": "Pharoh",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-pharoh",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Pharoh"
+  },
+  {
+   "id": "ut99-skrilax",
+   "name": "Skrilax",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-skrilax",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Skrilax"
+  },
+  {
+   "id": "ut99-firewall",
+   "name": "Firewall",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-firewall",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Firewall"
+  },
+  {
+   "id": "ut99-disconnect",
+   "name": "Disconnect",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Skaarj Hybrid",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-disconnect",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Disconnect"
+  },
+  {
+   "id": "ut99-priest",
+   "name": "Priest",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Bonus Pack 1",
+   "status": "bonus",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-priest",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Priest"
+  },
+  {
+   "id": "ut99-ouboudah",
+   "name": "Ouboudah",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Bonus Pack 1",
+   "status": "bonus",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-ouboudah",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ouboudah"
+  },
+  {
+   "id": "ut99-warcow",
+   "name": "WarCow",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Bonus Pack 1",
+   "status": "bonus",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-warcow",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=WarCow"
+  },
+  {
+   "id": "ut99-atomiccow",
+   "name": "AtomicCow",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Bonus Pack 1",
+   "status": "bonus",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-atomiccow",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=AtomicCow"
+  },
+  {
+   "id": "ut99-xan-mark-ii",
+   "name": "Xan Mark II",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Bonus Pack 4",
+   "status": "bonus",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-xan-mark-ii",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Xan+Mark+II"
+  },
+  {
+   "id": "ut99-warboss",
+   "name": "WarBoss",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Bonus Pack 4",
+   "status": "bonus",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-warboss",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=WarBoss"
+  },
+  {
+   "id": "ut99-damien",
+   "name": "Damien",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Console only",
+   "status": "console",
+   "note": "PS2 challenge boss, on the Kane body.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-damien",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Damien"
+  },
+  {
+   "id": "ut99-throk",
+   "name": "Throk",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Console only",
+   "status": "console",
+   "note": "PS2 select-screen Skaarj Hybrid.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-throk",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Throk"
+  },
+  {
+   "id": "ut99-thunder",
+   "name": "Thunder",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Console only",
+   "status": "console",
+   "note": "PS2 select-screen Raw Steel fighter.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-thunder",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Thunder"
+  },
+  {
+   "id": "ut99-rampage",
+   "name": "Rampage",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Console only",
+   "status": "console",
+   "note": "Dreamcast War Machine character with his own taunts.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-rampage",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Rampage"
+  },
+  {
+   "id": "ut99-ivan",
+   "name": "Ivan",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Found in the files",
+   "status": "found",
+   "note": "Unused Metal Guard face in the PC files.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-ivan",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ivan"
+  },
+  {
+   "id": "ut99-superfly",
+   "name": "SuperFly",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Found in the files",
+   "status": "found",
+   "note": "Unused Arena Warrior face. Only its portrait survives.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-superfly",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=SuperFly"
+  },
+  {
+   "id": "ut99-maime",
+   "name": "Maime",
+   "game": "Unreal Tournament (1999)",
+   "deck": "ut99",
+   "group": "Found in the files",
+   "status": "found",
+   "note": "Unused PS2 Necris face. Portrait only.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut99-maime",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Maime"
+  },
+  {
+   "id": "unreal-gina",
+   "name": "Gina",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-gina",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gina"
+  },
+  {
+   "id": "unreal-drace",
+   "name": "Drace",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-drace",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Drace"
+  },
+  {
+   "id": "unreal-nikita-unreal",
+   "name": "Nikita (Unreal)",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-nikita-unreal",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nikita"
+  },
+  {
+   "id": "unreal-raquel",
+   "name": "Raquel",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-raquel",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raquel"
+  },
+  {
+   "id": "unreal-tamika",
+   "name": "Tamika",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-tamika",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tamika"
+  },
+  {
+   "id": "unreal-dimitra",
+   "name": "Dimitra",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 2",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-dimitra",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dimitra"
+  },
+  {
+   "id": "unreal-katryn",
+   "name": "Katryn",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 2",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-katryn",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Katryn"
+  },
+  {
+   "id": "unreal-sonya",
+   "name": "Sonya",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Female 2",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-sonya",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sonya"
+  },
+  {
+   "id": "unreal-carter",
+   "name": "Carter",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-carter",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Carter"
+  },
+  {
+   "id": "unreal-kurgan",
+   "name": "Kurgan",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 1",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-kurgan",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kurgan"
+  },
+  {
+   "id": "unreal-ash",
+   "name": "Ash",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 2",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-ash",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ash"
+  },
+  {
+   "id": "unreal-ivan-unreal",
+   "name": "Ivan (Unreal)",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 2",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-ivan-unreal",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ivan"
+  },
+  {
+   "id": "unreal-kristoph",
+   "name": "Kristoph",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 2",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-kristoph",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kristoph"
+  },
+  {
+   "id": "unreal-bane",
+   "name": "Bane",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 3",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-bane",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Bane"
+  },
+  {
+   "id": "unreal-dante",
+   "name": "Dante",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 3",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-dante",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dante"
+  },
+  {
+   "id": "unreal-dregor",
+   "name": "Dregor",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 3",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-dregor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dregor"
+  },
+  {
+   "id": "unreal-krige",
+   "name": "Krige",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Male 3",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-krige",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Krige"
+  },
+  {
+   "id": "unreal-skaarj-trooper",
+   "name": "Skaarj Trooper",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Skaarj Trooper",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-skaarj-trooper",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Skaarj+Trooper"
+  },
+  {
+   "id": "unreal-nali-player",
+   "name": "Nali (player)",
+   "game": "Unreal (1998)",
+   "deck": "unreal",
+   "group": "Found in the files",
+   "status": "found",
+   "note": "A Nali player model hidden in Unreal's files.",
+   "ported_in": [
+    {
+     "title": "Unreal Tournament (1999) Roster",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#unreal-nali-player",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nali"
+  },
+  {
+   "id": "uc1-hebeny",
+   "name": "Hebeny",
+   "game": "Unreal Championship",
+   "deck": "uc1",
+   "group": "Characters",
+   "status": "shipped",
+   "note": "The UC1 model with its original 2002 face art and gloss shader restored.",
+   "ported_in": [
+    {
+     "title": "Hebeny (UC1 Memphis)",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc1-hebeny",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Hebeny"
+  },
+  {
+   "id": "uc2-malcolm",
+   "name": "Malcolm",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-malcolm",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Malcolm"
+  },
+  {
+   "id": "uc2-sapphire",
+   "name": "Sapphire",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-sapphire",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sapphire"
+  },
+  {
+   "id": "uc2-arclite",
+   "name": "Arclite",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-arclite",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Arclite"
+  },
+  {
+   "id": "uc2-gorge",
+   "name": "Gorge",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-gorge",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gorge"
+  },
+  {
+   "id": "uc2-jackhammer",
+   "name": "Jackhammer",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-jackhammer",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Jackhammer"
+  },
+  {
+   "id": "uc2-corrosion",
+   "name": "Corrosion",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-corrosion",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Corrosion"
+  },
+  {
+   "id": "uc2-devastation",
+   "name": "Devastation",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-devastation",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Devastation"
+  },
+  {
+   "id": "uc2-raptor",
+   "name": "Raptor",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-raptor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raptor"
+  },
+  {
+   "id": "uc2-liandri-bot-v1",
+   "name": "Liandri Bot v1",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-liandri-bot-v1",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Liandri+Bot+v1"
+  },
+  {
+   "id": "uc2-syzygy",
+   "name": "Syzygy",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-syzygy",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Syzygy"
+  },
+  {
+   "id": "uc2-anubis",
+   "name": "Anubis",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-anubis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Anubis"
+  },
+  {
+   "id": "uc2-merc-anubis",
+   "name": "Merc Anubis",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-merc-anubis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Merc+Anubis"
+  },
+  {
+   "id": "uc2-apophis",
+   "name": "Apophis",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-apophis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Apophis"
+  },
+  {
+   "id": "uc2-darius",
+   "name": "Darius",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-darius",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Darius"
+  },
+  {
+   "id": "uc2-hyena",
+   "name": "Hyena",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-hyena",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Hyena"
+  },
+  {
+   "id": "uc2-memphis",
+   "name": "Memphis",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-memphis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Memphis"
+  },
+  {
+   "id": "uc2-mirage",
+   "name": "Mirage",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-mirage",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Mirage"
+  },
+  {
+   "id": "uc2-nepthys",
+   "name": "Nepthys",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-nepthys",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nepthys"
+  },
+  {
+   "id": "uc2-ra",
+   "name": "Ra",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-ra",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ra"
+  },
+  {
+   "id": "uc2-selket",
+   "name": "Selket",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-selket",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Selket"
+  },
+  {
+   "id": "uc2-sobek",
+   "name": "Sobek",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-sobek",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sobek"
+  },
+  {
+   "id": "uc2-brock",
+   "name": "Brock",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-brock",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Brock"
+  },
+  {
+   "id": "uc2-calypso",
+   "name": "Calypso",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-calypso",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Calypso"
+  },
+  {
+   "id": "uc2-judas",
+   "name": "Judas",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-judas",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Judas"
+  },
+  {
+   "id": "uc2-lauren",
+   "name": "Lauren",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-lauren",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lauren"
+  },
+  {
+   "id": "uc2-lilith",
+   "name": "Lilith",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-lilith",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lilith"
+  },
+  {
+   "id": "uc2-necris-selket",
+   "name": "Necris Selket",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-necris-selket",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Necris+Selket"
+  },
+  {
+   "id": "uc2-garek",
+   "name": "Garek",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-garek",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Garek"
+  },
+  {
+   "id": "uc2-korig",
+   "name": "Korig",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-korig",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Korig"
+  },
+  {
+   "id": "uc2-kraag",
+   "name": "Kraag",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-kraag",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kraag"
+  },
+  {
+   "id": "uc2-szalor",
+   "name": "Szalor",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-szalor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Szalor"
+  },
+  {
+   "id": "uc2-torgr",
+   "name": "Torgr",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-torgr",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Torgr"
+  },
+  {
+   "id": "uc2-raiden",
+   "name": "Raiden",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Roster",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-raiden",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raiden"
+  },
+  {
+   "id": "uc2-ahket",
+   "name": "Ahket",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Found in the files",
+   "status": "found",
+   "note": "Cut character. Her head and its material are in the game files; the pack pairs them with a matching body.",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-ahket",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ahket"
+  },
+  {
+   "id": "uc2-nali-windstalker",
+   "name": "Nali Windstalker",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "Found in the files",
+   "status": "found",
+   "note": "An unused Nali body and head in the game files, made playable.",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-nali-windstalker",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nali+Windstalker"
+  },
+  {
+   "id": "uc2-anubis-no-helm",
+   "name": "Anubis No Helm",
+   "game": "Unreal Championship 2",
+   "deck": "uc2",
+   "group": "urPackage variants",
+   "status": "variant",
+   "note": "Anubis's armored body with his unhelmeted head.",
+   "ported_in": [
+    {
+     "title": "Unreal Championship 2 Character Pack",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#uc2-anubis-no-helm",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Anubis+No+Helm"
+  },
+  {
+   "id": "ut3-lauren",
+   "name": "Lauren",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-lauren",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lauren"
+  },
+  {
+   "id": "ut3-barktooth",
+   "name": "Barktooth",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-barktooth",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Barktooth"
+  },
+  {
+   "id": "ut3-harlin",
+   "name": "Harlin",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-harlin",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Harlin"
+  },
+  {
+   "id": "ut3-slain",
+   "name": "Slain",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-slain",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Slain"
+  },
+  {
+   "id": "ut3-ariel",
+   "name": "Ariel",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-ariel",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ariel"
+  },
+  {
+   "id": "ut3-blackjack",
+   "name": "Blackjack",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-blackjack",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Blackjack"
+  },
+  {
+   "id": "ut3-cain",
+   "name": "Cain",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-cain",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cain"
+  },
+  {
+   "id": "ut3-johnson",
+   "name": "Johnson",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-johnson",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Johnson"
+  },
+  {
+   "id": "ut3-karag",
+   "name": "Karag",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-karag",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Karag"
+  },
+  {
+   "id": "ut3-wraith",
+   "name": "Wraith",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-wraith",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Wraith"
+  },
+  {
+   "id": "ut3-blain",
+   "name": "Blain",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-blain",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Blain"
+  },
+  {
+   "id": "ut3-drake",
+   "name": "Drake",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-drake",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Drake"
+  },
+  {
+   "id": "ut3-kregore",
+   "name": "Kregore",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-kregore",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kregore"
+  },
+  {
+   "id": "ut3-talan",
+   "name": "Talan",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-talan",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Talan"
+  },
+  {
+   "id": "ut3-avalon",
+   "name": "Avalon",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-avalon",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Avalon"
+  },
+  {
+   "id": "ut3-desiree",
+   "name": "Desiree",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Iron Guard",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-desiree",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Desiree"
+  },
+  {
+   "id": "ut3-reaper",
+   "name": "Reaper",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-reaper",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Reaper"
+  },
+  {
+   "id": "ut3-bishop",
+   "name": "Bishop",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-bishop",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Bishop"
+  },
+  {
+   "id": "ut3-othello",
+   "name": "Othello",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-othello",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Othello"
+  },
+  {
+   "id": "ut3-jester",
+   "name": "Jester",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-jester",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Jester"
+  },
+  {
+   "id": "ut3-kai",
+   "name": "Kai",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-kai",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kai"
+  },
+  {
+   "id": "ut3-kana",
+   "name": "Kana",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-kana",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kana"
+  },
+  {
+   "id": "ut3-arashi",
+   "name": "Arashi",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-arashi",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Arashi"
+  },
+  {
+   "id": "ut3-kensai",
+   "name": "Kensai",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-kensai",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kensai"
+  },
+  {
+   "id": "ut3-rook",
+   "name": "Rook",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-rook",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Rook"
+  },
+  {
+   "id": "ut3-ushido",
+   "name": "Ushido",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-ushido",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ushido"
+  },
+  {
+   "id": "ut3-connor",
+   "name": "Connor",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-connor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Connor"
+  },
+  {
+   "id": "ut3-harkin",
+   "name": "Harkin",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-harkin",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Harkin"
+  },
+  {
+   "id": "ut3-hunter",
+   "name": "Hunter",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-hunter",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Hunter"
+  },
+  {
+   "id": "ut3-cassidy",
+   "name": "Cassidy",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-cassidy",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cassidy"
+  },
+  {
+   "id": "ut3-kira",
+   "name": "Kira",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-kira",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kira"
+  },
+  {
+   "id": "ut3-metridia",
+   "name": "Metridia",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Ronin",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-metridia",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Metridia"
+  },
+  {
+   "id": "ut3-cerberus",
+   "name": "Cerberus",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-cerberus",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cerberus"
+  },
+  {
+   "id": "ut3-gnasher",
+   "name": "Gnasher",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-gnasher",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gnasher"
+  },
+  {
+   "id": "ut3-scorn",
+   "name": "Scorn",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-scorn",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Scorn"
+  },
+  {
+   "id": "ut3-scythe",
+   "name": "Scythe",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-scythe",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Scythe"
+  },
+  {
+   "id": "ut3-lockjaw",
+   "name": "Lockjaw",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-lockjaw",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Lockjaw"
+  },
+  {
+   "id": "ut3-scar",
+   "name": "Scar",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-scar",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Scar"
+  },
+  {
+   "id": "ut3-sharptooth",
+   "name": "Sharptooth",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-sharptooth",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sharptooth"
+  },
+  {
+   "id": "ut3-worg",
+   "name": "Worg",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-worg",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Worg"
+  },
+  {
+   "id": "ut3-claw",
+   "name": "Claw",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-claw",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Claw"
+  },
+  {
+   "id": "ut3-bargest",
+   "name": "Bargest",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-bargest",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Bargest"
+  },
+  {
+   "id": "ut3-blackfang",
+   "name": "Blackfang",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-blackfang",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Blackfang"
+  },
+  {
+   "id": "ut3-hellhound",
+   "name": "Hellhound",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Krall",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-hellhound",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Hellhound"
+  },
+  {
+   "id": "ut3-akasha",
+   "name": "Akasha",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-akasha",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Akasha"
+  },
+  {
+   "id": "ut3-alanna",
+   "name": "Alanna",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-alanna",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Alanna"
+  },
+  {
+   "id": "ut3-loque",
+   "name": "Loque",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-loque",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Loque"
+  },
+  {
+   "id": "ut3-damian",
+   "name": "Damian",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-damian",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Damian"
+  },
+  {
+   "id": "ut3-kragoth",
+   "name": "Kragoth",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-kragoth",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kragoth"
+  },
+  {
+   "id": "ut3-malakai",
+   "name": "Malakai",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-malakai",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Malakai"
+  },
+  {
+   "id": "ut3-grail",
+   "name": "Grail",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-grail",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Grail"
+  },
+  {
+   "id": "ut3-judas",
+   "name": "Judas",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-judas",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Judas"
+  },
+  {
+   "id": "ut3-nocturne",
+   "name": "Nocturne",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-nocturne",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nocturne"
+  },
+  {
+   "id": "ut3-samael",
+   "name": "Samael",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-samael",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Samael"
+  },
+  {
+   "id": "ut3-harbinger",
+   "name": "Harbinger",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-harbinger",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Harbinger"
+  },
+  {
+   "id": "ut3-pagan",
+   "name": "Pagan",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-pagan",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Pagan"
+  },
+  {
+   "id": "ut3-thannis",
+   "name": "Thannis",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-thannis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Thannis"
+  },
+  {
+   "id": "ut3-arachne",
+   "name": "Arachne",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-arachne",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Arachne"
+  },
+  {
+   "id": "ut3-freylis",
+   "name": "Freylis",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-freylis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Freylis"
+  },
+  {
+   "id": "ut3-malise",
+   "name": "Malise",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-malise",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Malise"
+  },
+  {
+   "id": "ut3-raven",
+   "name": "Raven",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-raven",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raven"
+  },
+  {
+   "id": "ut3-visse",
+   "name": "Visse",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Necris",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-visse",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Visse"
+  },
+  {
+   "id": "ut3-aspect",
+   "name": "Aspect",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-aspect",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Aspect"
+  },
+  {
+   "id": "ut3-cathode",
+   "name": "Cathode",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-cathode",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cathode"
+  },
+  {
+   "id": "ut3-enigma",
+   "name": "Enigma",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-enigma",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Enigma"
+  },
+  {
+   "id": "ut3-matrix",
+   "name": "Matrix",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-matrix",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Matrix"
+  },
+  {
+   "id": "ut3-nova",
+   "name": "Nova",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-nova",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nova"
+  },
+  {
+   "id": "ut3-collossus",
+   "name": "Collossus",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-collossus",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Collossus"
+  },
+  {
+   "id": "ut3-entropy",
+   "name": "Entropy",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-entropy",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Entropy"
+  },
+  {
+   "id": "ut3-monarch",
+   "name": "Monarch",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-monarch",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Monarch"
+  },
+  {
+   "id": "ut3-osc",
+   "name": "OSC",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-osc",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=OSC"
+  },
+  {
+   "id": "ut3-evolution",
+   "name": "Evolution",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-evolution",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Evolution"
+  },
+  {
+   "id": "ut3-mihr",
+   "name": "Mihr",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-mihr",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Mihr"
+  },
+  {
+   "id": "ut3-raptor",
+   "name": "Raptor",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-raptor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Raptor"
+  },
+  {
+   "id": "ut3-syntax",
+   "name": "Syntax",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-syntax",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Syntax"
+  },
+  {
+   "id": "ut3-torque",
+   "name": "Torque",
+   "game": "Unreal Tournament 3",
+   "deck": "ut3",
+   "group": "Liandri",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT3 Characters for UT2004",
+     "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#ut3-torque",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Torque"
+  },
+  {
+   "id": "crossover-xan-mark-i",
+   "name": "Xan Mark I",
+   "game": "Unreal Tournament (1999)",
+   "deck": "crossover",
+   "group": "From Unreal Tournament (1999)",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT99 Robots for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-xan-mark-i",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Xan+Mark+I"
+  },
+  {
+   "id": "crossover-xan-mark-ii",
+   "name": "Xan Mark II",
+   "game": "Unreal Tournament (1999)",
+   "deck": "crossover",
+   "group": "From Unreal Tournament (1999)",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT99 Robots for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-xan-mark-ii",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Xan+Mark+II"
+  },
+  {
+   "id": "crossover-warboss",
+   "name": "WarBoss",
+   "game": "Unreal Tournament (1999)",
+   "deck": "crossover",
+   "group": "From Unreal Tournament (1999)",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "UT99 Robots for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-warboss",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=WarBoss"
+  },
+  {
+   "id": "crossover-cathode",
+   "name": "Cathode",
+   "game": "Unreal Tournament 2004",
+   "deck": "crossover",
+   "group": "From UT2004",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Cathode & Divisor for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-cathode",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Cathode"
+  },
+  {
+   "id": "crossover-divisor",
+   "name": "Divisor",
+   "game": "Unreal Tournament 2004",
+   "deck": "crossover",
+   "group": "From UT2004",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Cathode & Divisor for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-divisor",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Divisor"
+  },
+  {
+   "id": "crossover-mr-crow",
+   "name": "Mr. Crow",
+   "game": "Unreal Tournament 2004",
+   "deck": "crossover",
+   "group": "From UT2004",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Mr. Crow & Harlequin for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-mr-crow",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Mr.+Crow"
+  },
+  {
+   "id": "crossover-harlequin",
+   "name": "Harlequin",
+   "game": "Unreal Tournament 2004",
+   "deck": "crossover",
+   "group": "From UT2004",
+   "status": "shipped",
+   "note": "",
+   "ported_in": [
+    {
+     "title": "Mr. Crow & Harlequin for UT3",
+     "url": "https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#crossover-harlequin",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Harlequin"
+  }
+ ]
+}
