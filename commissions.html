@@ -19,11 +19,92 @@
   <meta name="theme-color" content="#090808">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  </head>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://urpackage.net/commissions.html#webpage",
+      "url": "https://urpackage.net/commissions.html",
+      "name": "urPackage Commissions: Unreal character ports and modding help",
+      "isPartOf": {
+        "@id": "https://urpackage.net/#site"
+      },
+      "mainEntity": {
+        "@id": "https://urpackage.net/commissions.html#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://urpackage.net/commissions.html#service",
+      "name": "Unreal character porting, rigging and modding help",
+      "serviceType": "Game modding (UT2004, UT3)",
+      "provider": {
+        "@id": "https://urpackage.net/#org",
+        "@type": "Organization",
+        "name": "urPackage",
+        "founder": {
+          "@id": "https://jf1shh.github.io/#person"
+        }
+      },
+      "areaServed": "Worldwide",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://urpackage.net/commissions.html",
+        "serviceEmail": "urpackage@gmail.com"
+      },
+      "description": "Character ports into UT2004 or UT3, rigging and rerigs, custom characters with step-by-step guides, and help with broken classic Unreal packages. Commissions pay for labor on files the client supplies and has the right to use; fan ports stay free.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Rates",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Mod diagnosis",
+            "description": "Flat rate. A written list of what is wrong with a broken character or package and how to fix it.",
+            "priceCurrency": "USD",
+            "seller": {
+              "@id": "https://urpackage.net/#org"
+            },
+            "price": "75"
+          },
+          {
+            "@type": "Offer",
+            "name": "First character plus a public guide",
+            "description": "Flat rate. One character into UT2004 or UT3, rigged, skinned, team colors and a character select entry, plus a public guide.",
+            "priceCurrency": "USD",
+            "seller": {
+              "@id": "https://urpackage.net/#org"
+            },
+            "price": "200"
+          },
+          {
+            "@type": "Offer",
+            "name": "Custom and larger work",
+            "description": "Hourly or by milestone. Character packs, mutators and legacy assets for Blender or UE5.",
+            "priceCurrency": "USD",
+            "seller": {
+              "@id": "https://urpackage.net/#org"
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "100",
+              "priceCurrency": "USD",
+              "unitCode": "HUR"
+            }
+          }
+        ]
+      },
+      "termsOfService": "https://urpackage.net/legal.html"
+    }
+  ]
+}
+  </script>
+</head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -52,7 +133,7 @@
         <a href="./#workshop">Workshop</a>
         <a href="commissions.html" aria-current="page">Commissions</a>
         <a href="./#links">Links</a>
-        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.10" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
+        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.11" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
       </nav>
     </div>
   </header>
@@ -231,7 +312,7 @@
           <div class="hud-panel proof-row">
             <div>
               <h3>Unrealizer</h3>
-              <p>My open-source classic Unreal converter and viewer &middot; v0.3.10</p>
+              <p>My open-source classic Unreal converter and viewer &middot; v0.3.11</p>
             </div>
             <div class="link-pills">
               <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer" target="_blank" rel="noopener noreferrer">GitHub</a>

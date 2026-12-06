@@ -1,0 +1,52 @@
+# urPackage™
+
+> urPackage is the Unreal modding label of Jared Fisher (jf1shh), active since 2009. It makes free character ports for Unreal Tournament 2004 and Unreal Tournament 3, and Unrealizer, a free, open-source (GPL-3.0-or-later) tool for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Fan ports are free and never for sale. Paid commissions cover labor on files the client supplies.
+
+This file is a plain summary of https://urpackage.net/ for AI tools and search. Everything here is also on the site. Versions were current on 2026-12-06.
+
+## Key facts
+
+- Name: urPackage™ ("your package", and a play on UPackage, Unreal Engine's package container). Earlier alias on the Epic UT3 forums: YourPackage.
+- Made by: Jared Fisher, also known as jf1shh (https://jf1shh.github.io/).
+- Released: 4 UT2004 character packs with 263 ported characters, 5 classic UT3 character ports (2009-2010), and Unrealizer v0.3.11.
+- Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 43,000 as of 2026-12-06. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
+- Not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher. Characters belong to their owners.
+
+## Unrealizer
+
+- [Unrealizer on GitHub](https://github.com/urpackage-org/Unrealizer): free app and CLI, Windows and Linux, v0.3.11. Exports glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004. Includes no game files; you use files from games you own.
+- Supports UE1 (Unreal Gold, UT99 PC/PS2/Dreamcast), UE2 (UC1, UT2003, UT2004, Unreal II, Unreal Championship 2), UE3 (UT3 PC/PS3/360, Gears of War 1-3 and Judgment on Xbox 360) and UE4/UE5 cooked .pak and IoStore archives.
+- Character & Weapon Mixer: combine parts from different characters or weapons; mixes save as small .recipe.json files that hold only package paths and part picks, so they can be shared without game files.
+- [Download v0.3.11](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.11), [User guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md), [Recipe gallery](https://github.com/urpackage-org/Unrealizer/discussions/1), [Walkthrough video](https://youtu.be/OVXuEYosCtg)
+
+## Released UT2004 packs (all free)
+
+- [Unreal Tournament (1999) Roster v1.0](https://www.nexusmods.com/unrealtournament2004/mods/2518): 150 UT99 characters for UT2004 from the PC, PlayStation 2, Dreamcast and Unreal 1 assets. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10) and [GameBanana](https://gamebanana.com/mods/749895).
+- [UT3 Characters for UT2004, Release 1.3](https://www.nexusmods.com/unrealtournament2004/mods/2513): all 76 UT3 multiplayer characters across 5 factions. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10).
+- [Unreal Championship 2 Character Pack, FinalRev 5.5.1](https://www.nexusmods.com/unrealtournament2004/mods/2472): 36 UC2 Xbox characters for UT2004. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean) and [GameBanana](https://gamebanana.com/mods/233179).
+- [Hebeny (UC1 Memphis) v1.0](https://www.nexusmods.com/unrealtournament2004/mods/2515): restores the 2002 Xbox Unreal Championship face art and gloss shader. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10) and [GameBanana](https://gamebanana.com/mods/749140).
+
+## Classic UT3 ports (2009-2010, re-posted unchanged in 2026)
+
+- [Mr. Crow & Harlequin](https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3) (full rerig of Mr. Crow)
+- [Cathode & Divisor](https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3)
+- [UT99 Robots v1.1](https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss)
+- [Nova Terra](https://www.moddb.com/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3)
+- [Jeanette](https://www.moddb.com/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3)
+
+## Commissions
+
+- [Commissions page](https://urpackage.net/commissions.html): character ports into UT2004 or UT3, rigging and rerigs, custom characters with guides, and help with broken packages.
+- Rates: $75 flat for a mod diagnosis; $200 flat for a first character plus a public guide; $100/hour or milestones for larger work. 50% up front, the rest on delivery, by PayPal.
+- Honest scope: no total conversion or large UnrealScript gameplay codebase shipped yet.
+- Commissions pay for labor on files the client supplies and has the right to use. urPackage does not sell other companies' characters.
+
+## Legal
+
+- [Legal and fan content notice](https://urpackage.net/legal.html): fan ports are free, personal non-commercial use, rights holder contact. Unrealizer is GPL-3.0-or-later ([LEGAL.md](https://github.com/urpackage-org/Unrealizer/blob/main/LEGAL.md)).
+
+## Contact and profiles
+
+- Email: urpackage@gmail.com
+- [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [Steam](https://steamcommunity.com/id/urpackage)
+- Jared Fisher's other work (AI tools and games): https://jf1shh.github.io/

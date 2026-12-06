@@ -1,0 +1,6 @@
+# urPackage Mod Hub. Search engines and AI assistants are welcome to read and cite this site.
+# A plain-text summary for AI tools lives at https://urpackage.net/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://urpackage.net/sitemap.xml
