@@ -7,6 +7,7 @@ Static GitHub Pages site for **urPackage™** (`https://urpackage.net/`, also se
 - **Classic UT3 releases (2009–2010):** Mr. Crow & Harlequin, Cathode & Divisor, UT99 Robots v1.1, Nova Terra, Jeanette
 - **Workshop WIPs** and community links (GitHub, Nexus Mods, ModDB, GameBanana, YouTube, Steam)
 - **Commissions** (`commissions.html`): services, rates, honest scope, proof links and contact for paid UT2004/UT3 work
+- **Legal** (`legal.html`): fan content notice, "free, never for sale" policy, trademark and copyright lines, rights holder contact
 
 ## Local preview
 
@@ -20,4 +21,4 @@ Then open `http://127.0.0.1:8765/`.
 
 - Site layout and scripts cover the **urPackage** mod catalog and link directly to off-site downloads and [Unrealizer](https://github.com/urpackage-org/Unrealizer).
 - Promotional banners and screenshots live in `assets/img/` as metadata-stripped web images derived from **urPackage** mod galleries and Unrealizer viewer captures.
-- This repository contains no game files.
+- This repository contains no game files. Site text, code and original renders © Jared Fisher; game characters shown belong to their owners (see `legal.html`).
