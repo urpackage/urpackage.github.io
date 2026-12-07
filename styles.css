@@ -1098,7 +1098,7 @@ code {
   }
 }
 
-@media (max-width: 920px) {
+@media (max-width: 1080px) {
   .nav-toggle {
     display: flex;
   }
@@ -1170,7 +1170,7 @@ code {
 .hire-contact { margin-top: 24px; }
 .hire-actions { margin-top: 18px; }
 .hire-contact a { color: var(--gold); }
-.footer-maker a { color: #C4B5FD; }
+.footer-maker a { color: var(--gold); }
 
 /* Released section: 2x2 pack grid and classic releases strip */
 .packs-grid-released {
@@ -1336,4 +1336,11 @@ code {
 .dl-updated {
   color: var(--text-dim);
   letter-spacing: 0.02em;
+}
+
+/* Compact nav between the hamburger breakpoint and full desktop width */
+@media (min-width: 1081px) and (max-width: 1360px) {
+  .site-nav { gap: 14px; }
+  .site-nav a { font-size: 0.8rem; letter-spacing: 0.02em; }
+  .site-nav .nav-cta { padding: 8px 12px; }
 }

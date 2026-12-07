@@ -56,3 +56,10 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 - Email: urpackage@gmail.com
 - [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [Steam](https://steamcommunity.com/id/urpackage)
 - Jared Fisher's other work (AI tools and games): https://jf1shh.github.io/
+
+## Who makes urPackage
+
+- urPackage is made by Jared Fisher (jf1shh). The "About" section of https://urpackage.net/#maker links to his portfolio.
+- [Jared Fisher's portfolio](https://jf1shh.github.io/): AI tools and games. Its [Modding section](https://jf1shh.github.io/#modding) summarizes urPackage and links back here.
+- [JUMP CUT](https://jf1shh.itch.io/jump-cut): stunt-driving game made solo in Unreal Engine 5.9 for the 2026 Epic AI MegaJam.
+- [GitHub (jf1shh)](https://github.com/jf1shh): personal repositories. urPackage code lives at https://github.com/urpackage-org.
