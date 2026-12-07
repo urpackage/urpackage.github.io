@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T18:00:28Z",
-  "total": 43309,
+  "updated_at": "2026-12-07T22:47:57Z",
+  "total": 43371,
   "sources": [
     {
       "id": "utzone",
@@ -125,14 +125,14 @@
           "key": "749895",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
-          "downloads": 12,
+          "downloads": 13,
           "url": "https://gamebanana.com/mods/749895"
         },
         {
           "key": "749140",
           "name": "Hebeny (UC1 Memphis) for UT2004",
           "project": "hebeny",
-          "downloads": 8,
+          "downloads": 9,
           "url": "https://gamebanana.com/mods/749140"
         },
         {
@@ -150,10 +150,10 @@
           "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-06T18:00:28Z",
+      "checked_at": "2026-12-07T22:47:57Z",
       "stale": false,
       "method": "auto",
-      "total": 6525
+      "total": 6527
     },
     {
       "id": "moddb",
@@ -278,21 +278,21 @@
           "key": "unrealtournament2004/2472",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 384,
+          "downloads": 388,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
         },
         {
           "key": "unrealtournament2004/2513",
           "name": "Unreal Tournament 3 Roster",
           "project": "ut3roster",
-          "downloads": 49,
+          "downloads": 50,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
         },
         {
           "key": "unrealtournament2004/2515",
           "name": "Hebeny (Unreal Championship 1 Memphis)",
           "project": "hebeny",
-          "downloads": 9,
+          "downloads": 11,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
         },
         {
@@ -306,7 +306,7 @@
           "key": "unrealtournament2004/2518",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
-          "downloads": 27,
+          "downloads": 29,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
         },
         {
@@ -345,10 +345,10 @@
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-06T18:00:28Z",
+      "checked_at": "2026-12-07T22:47:57Z",
       "stale": false,
       "method": "auto",
-      "total": 476
+      "total": 485
     },
     {
       "id": "github",
@@ -356,38 +356,38 @@
       "items": [
         {
           "key": "urpackage-org/Unrealizer",
-          "name": "Unrealizer releases (15 versions, binaries only)",
+          "name": "Unrealizer releases (20 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 283,
+          "downloads": 334,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
         }
       ],
-      "checked_at": "2026-12-06T18:00:28Z",
+      "checked_at": "2026-12-07T22:47:57Z",
       "stale": false,
       "method": "auto",
-      "total": 283
+      "total": 334
     }
   ],
   "projects": [
     {
       "id": "uc2",
       "name": "Unreal Championship 2 Roster (all builds)",
-      "total": 17620,
+      "total": 17624,
       "by_source": {
         "utzone": 6848,
         "gamebanana": 6505,
         "moddb": 3883,
-        "nexus": 384
+        "nexus": 388
       }
     },
     {
       "id": "ut3roster",
       "name": "Unreal Tournament 3 Roster (all builds)",
-      "total": 9090,
+      "total": 9091,
       "by_source": {
         "utzone": 8996,
         "moddb": 45,
-        "nexus": 49
+        "nexus": 50
       }
     },
     {
@@ -432,34 +432,34 @@
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 310,
+      "total": 361,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 283
+        "github": 334
       }
     },
     {
       "id": "ut99roster",
       "name": "Unreal Tournament (1999) Roster",
-      "total": 72,
+      "total": 75,
       "by_source": {
         "utzone": 1,
-        "gamebanana": 12,
+        "gamebanana": 13,
         "moddb": 32,
-        "nexus": 27
+        "nexus": 29
       }
     },
     {
       "id": "hebeny",
       "name": "Hebeny (UC1 Memphis)",
-      "total": 32,
+      "total": 35,
       "by_source": {
         "utzone": 1,
-        "gamebanana": 8,
+        "gamebanana": 9,
         "moddb": 14,
-        "nexus": 9
+        "nexus": 11
       }
     },
     {
