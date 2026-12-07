@@ -7,7 +7,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Key facts
 
 - Name: urPackage™ ("your package", and a play on UPackage, Unreal Engine's package container). Earlier alias on the Epic UT3 forums: YourPackage.
-- Made by: Jared Fisher, also known as jf1shh (https://jf1shh.github.io/).
+- Made by: Jared Fisher, also known as jf1shh (https://jaredfisher.dev/).
 - Released: 4 UT2004 character packs with 263 ported characters, 5 classic UT3 character ports (2009-2010), and Unrealizer v0.3.11.
 - Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 43,000 as of 2026-12-06. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
 - Not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher. Characters belong to their owners.
@@ -55,7 +55,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 
 - Email: urpackage@gmail.com
 - [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [Steam](https://steamcommunity.com/id/urpackage)
-- Jared Fisher's other work (AI tools and games): https://jf1shh.github.io/
+- Jared Fisher's other work (AI tools and games): https://jaredfisher.dev/
 
 ## History
 
@@ -67,6 +67,6 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 
 ## Jared Fisher's other work
 
-- [Portfolio](https://jf1shh.github.io/): AI tools and games. Its [Modding section](https://jf1shh.github.io/#modding) links back here.
+- [Portfolio](https://jaredfisher.dev/): AI tools and games. Its [Modding section](https://jaredfisher.dev/#modding) links back here.
 - [JUMP CUT](https://jf1shh.itch.io/jump-cut): solo stunt-driving game in Unreal Engine 5.9, 2026 Epic AI MegaJam.
 - [GitHub (jf1shh)](https://github.com/jf1shh): personal repositories. urPackage code is at https://github.com/urpackage-org.
