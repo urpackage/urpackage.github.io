@@ -1352,3 +1352,12 @@ code {
 @media (max-width: 760px) {
   .history-list li { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* Maker headshot (same photo used on every Jared Fisher surface) */
+.maker-id { display: flex; align-items: center; gap: 20px; }
+.maker-id .section-intro { margin: 0; }
+.maker-headshot { width: 96px; height: 96px; border-radius: 50%; border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(255, 182, 28, 0.15); flex: none; display: block; }
+@media (max-width: 560px) {
+  .maker-id { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .maker-headshot { width: 80px; height: 80px; }
+}
