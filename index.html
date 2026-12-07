@@ -66,9 +66,31 @@
         "jf1shh"
       ],
       "url": "https://jf1shh.github.io/",
+      "description": "Maker of urPackage, an Unreal modding label since 2009. Also builds AI tools and games as jf1shh; portfolio at https://jf1shh.github.io/.",
+      "mainEntityOfPage": "https://jf1shh.github.io/",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "ITT Technical Institute, Tempe"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "B.S. in Digital Entertainment & Game Design",
+          "dateCreated": "2009"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "A.A.S. in Information Technology, Multimedia",
+          "dateCreated": "2007"
+        }
+      ],
+      "knowsAbout": ["Character modeling", "Rigging", "Unreal Engine modding"],
       "sameAs": [
         "https://urpackage.net/",
         "https://github.com/jf1shh",
+        "https://jf1shh.itch.io/",
         "https://github.com/urpackage-org",
         "https://www.moddb.com/members/urpackage",
         "https://www.nexusmods.com/profile/urPackage",
@@ -378,6 +400,7 @@
         <a href="canon.html">Canon</a>
         <a href="commissions.html">Commissions</a>
         <a href="#links">Links</a>
+        <a href="#maker">History</a>
         <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.13" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
       </nav>
     </div>
@@ -404,7 +427,7 @@
         </h1>
 
         <p class="hero-lead">
-          Open-source asset tools and Unreal Tournament 2004 character packs built for Unreal players, modders, and 3D modelers.
+          Free Unreal Tournament character packs and an open-source asset tool. Since 2009.
         </p>
 
         <div class="hero-actions">
@@ -455,7 +478,7 @@
           <span class="section-tag">FLAGSHIP TOOL // UNREALIZER v0.3.13</span>
           <h2>Unrealizer: Made for the Unreal Community</h2>
           <p class="section-intro">
-            <strong>Unrealizer</strong> is a free, open-source app and CLI for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Point it at games you own and export to glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004.
+            Free, open-source app and CLI. View, convert and mix assets from Unreal games you own, UE1 to UE5. Export to glTF, FBX, PNG, WAV, STL/3MF or UT2004.
           </p>
         </div>
 
@@ -464,7 +487,7 @@
           <div class="mixer-copy">
             <h3>Character &amp; Weapon Mixer + Shareable Recipes</h3>
             <p>
-              Take a head from one character and arms from another, or combine weapon barrels, stocks, grips and projectiles in the 3D viewer. Mixes save as small <code>.recipe.json</code> files with package paths and part picks only, so you can share them without sharing game files. Mixed characters and weapons can also be installed into UT2004.
+              Swap heads, arms, barrels and stocks across games. Mixes save as small <code>.recipe.json</code> files you can share without game files, and install into UT2004.
             </p>
           </div>
           <div class="mixer-links">
@@ -515,19 +538,19 @@
             <dl class="engine-list">
               <div class="engine-row">
                 <dt>UE1</dt>
-                <dd>Unreal Gold, UT99 PC, UT99 PlayStation 2 (<code>.umd</code>, <code>.lin</code>, AICA audio), UT99 Dreamcast (<code>.pvr</code>, <code>.adx</code>, <code>.dat</code>), and pre-release builds (Unreal 0.98, Feb 1998 beta <code>v35</code> to <code>v42</code>, <code>v55</code>).</dd>
+                <dd>Unreal Gold, UT99 (PC, PS2, Dreamcast) and pre-release builds.</dd>
               </div>
               <div class="engine-row">
                 <dt>UE2</dt>
-                <dd>Unreal Championship 1, UT2003, UT2004, Unreal II (<code>.un2</code>, Golem <code>.gem</code>), Unreal Championship 2 (Xbox, with <code>v140</code> static meshes and default character and prop skins), plus pre-release builds (UTX build 763, Unreal II 2000 and E3A, UT2003 927, and Unreal Warfare).</dd>
+                <dd>Unreal Championship 1 and 2, UT2003, UT2004, Unreal II and pre-release builds.</dd>
               </div>
               <div class="engine-row">
                 <dt>UE3</dt>
-                <dd>Unreal Tournament 3 PC, PS3 (big-endian <code>.xxx</code>, RSX textures, <code>.msf</code> audio), Xbox 360 (LZX, tiled textures, <code>.xma</code> audio), Gears of War 1, 2, 3, and Judgment Xbox 360 (<code>.xxx</code>), and <code>--to ut2004</code> export.</dd>
+                <dd>UT3 (PC, PS3, Xbox 360) and Gears of War 1 to 3 and Judgment (Xbox 360).</dd>
               </div>
               <div class="engine-row">
                 <dt>UE4 / UE5</dt>
-                <dd>Cooked <code>.pak</code> (v1–v11) and IoStore (<code>.utoc</code>/<code>.ucas</code>) archives, AES and <code>.usmap</code> support, UT4 auto-detection, static and skeletal meshes, animations, PBR materials and batch textures, <code>.umap</code> scenes with World Partition cells, and UE5.4+ textures.</dd>
+                <dd>Cooked <code>.pak</code> and IoStore archives: meshes, animations, materials, textures and maps.</dd>
               </div>
             </dl>
           </article>
@@ -583,7 +606,7 @@
           <span class="section-tag">MIXER GALLERY // 10 SHAREABLE RECIPES</span>
           <h2>Cross-Engine Character &amp; Weapon Showcases</h2>
           <p class="section-intro">
-            Ten mixes of UT99, UT2004 and UT3 parts, rendered in Photo Mode. Each recipe holds only package paths and part picks. Rebuild one with <code>unrealizer mix</code> or browse on <a href="https://github.com/urpackage-org/Unrealizer/discussions/1" target="_blank" rel="noopener noreferrer">GitHub Discussions</a>.
+            Ten mixes of UT99, UT2004 and UT3 parts. Rebuild one with <code>unrealizer mix</code> or browse more on <a href="https://github.com/urpackage-org/Unrealizer/discussions/1" target="_blank" rel="noopener noreferrer">GitHub Discussions</a>.
           </p>
         </div>
 
@@ -595,7 +618,6 @@
             </button>
             <div class="pack-body">
               <h3>Corrupt Merc</h3>
-              <p>UT2004 <code>MercMaleA</code> torso and legs fitted with UT3 Corrupt Welding Robot head and arms.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/corrupt-merc.recipe.json" target="_blank" rel="noopener noreferrer">corrupt-merc.recipe.json</a>
               </div>
@@ -609,7 +631,6 @@
             </button>
             <div class="pack-body">
               <h3>Krall Juggernaut</h3>
-              <p>Heavy UT2004 <code>JuggMaleA</code> legs and arms fused with UT3 Krall Male armor and horned head.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/krall-jugg.recipe.json" target="_blank" rel="noopener noreferrer">krall-jugg.recipe.json</a>
               </div>
@@ -623,7 +644,6 @@
             </button>
             <div class="pack-body">
               <h3>IronGuard Merc</h3>
-              <p>UT2004 <code>MercMaleC</code> base matched with a UT3 IronGuard Male armored torso and mask.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/ironguard-merc.recipe.json" target="_blank" rel="noopener noreferrer">ironguard-merc.recipe.json</a>
               </div>
@@ -637,7 +657,6 @@
             </button>
             <div class="pack-body">
               <h3>Skaarj Corrupt Hybrid</h3>
-              <p>UT2004 <code>SkaarjUT2004</code> body paired with <code>BotA</code> cyber arms and a UT3 Corrupt head.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/skaarj-corrupt.recipe.json" target="_blank" rel="noopener noreferrer">skaarj-corrupt.recipe.json</a>
               </div>
@@ -651,7 +670,6 @@
             </button>
             <div class="pack-body">
               <h3>IronGuard Valkyrie</h3>
-              <p>UT2004 <code>EgyptFemaleA</code> armor and <code>NightFemaleA</code> legs combined with UT3 IronGuard Female head and gauntlets.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/iron-valkyrie.recipe.json" target="_blank" rel="noopener noreferrer">iron-valkyrie.recipe.json</a>
               </div>
@@ -665,7 +683,6 @@
             </button>
             <div class="pack-body">
               <h3>Tri-Era Shock Hybrid</h3>
-              <p>UT3 Shock Rifle receiver fitted with a UT2004 Link Gun energy muzzle and a UT99 Eightball stock.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/tri-era-shock.recipe.json" target="_blank" rel="noopener noreferrer">tri-era-shock.recipe.json</a>
               </div>
@@ -679,7 +696,6 @@
             </button>
             <div class="pack-body">
               <h3>Flak Leviathan</h3>
-              <p>UT3 Flak Cannon frame paired with a UT2004 Flak Cannon barrel and a UT99 Eightball stock.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/flak-leviathan.recipe.json" target="_blank" rel="noopener noreferrer">flak-leviathan.recipe.json</a>
               </div>
@@ -693,7 +709,6 @@
             </button>
             <div class="pack-body">
               <h3>Plasma Link Hybrid</h3>
-              <p>UT3 Link Gun receiver fused with a UT2004 New Link Gun barrel and a UT99 Pulse Gun stock.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/plasma-link-hybrid.recipe.json" target="_blank" rel="noopener noreferrer">plasma-link-hybrid.recipe.json</a>
               </div>
@@ -707,7 +722,6 @@
             </button>
             <div class="pack-body">
               <h3>Stinger Assault Cannon</h3>
-              <p>UT3 Stinger receiver upgraded with a UT2004 Assault Rifle barrel and a UT99 Eightball stock.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/stinger-assault.recipe.json" target="_blank" rel="noopener noreferrer">stinger-assault.recipe.json</a>
               </div>
@@ -721,7 +735,6 @@
             </button>
             <div class="pack-body">
               <h3>Eightball Minigun</h3>
-              <p>UT3 Rocket Launcher chassis armed with a UT2004 six-barrel Minigun and a UT99 Eightball stock.</p>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/recipes/examples/eightball-minigun.recipe.json" target="_blank" rel="noopener noreferrer">eightball-minigun.recipe.json</a>
               </div>
@@ -737,7 +750,7 @@
           <span class="section-tag">UT2004 RELEASES // SHIPPED MODS</span>
           <h2>Released Character Packs</h2>
           <p class="section-intro">
-            Downloadable UT2004 character packs with team skins, voice banks, custom gibs, and server-ready package layouts.
+            Free UT2004 character packs with team skins, voices and gibs.
           </p>
         </div>
 
@@ -750,11 +763,6 @@
             <div class="pack-body">
               <h3>Unreal Tournament (1999) Roster</h3>
               <p>150 playable UT99 characters rebuilt for UT2004 from the PC, PlayStation 2, Dreamcast and Unreal 1 assets.</p>
-              <ul class="pack-points">
-                <li>PS2 exclusives playable on PC for the first time</li>
-                <li>Team skins, classic voices and gibs</li>
-                <li>UTComp support for online play</li>
-              </ul>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2518" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
                 <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10" target="_blank" rel="noopener noreferrer">ModDB</a>
@@ -773,11 +781,6 @@
             <div class="pack-body">
               <h3>UT3 Characters for UT2004</h3>
               <p>All 76 Unreal Tournament 3 multiplayer characters across 5 factions rebuilt for UT2004.</p>
-              <ul class="pack-points">
-                <li>Normal-baked skins and full 4-color team shaders</li>
-                <li>UT3 faction voice banks and custom gib pieces</li>
-                <li>UTComp compatibility for online play</li>
-              </ul>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2513" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
                 <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10" target="_blank" rel="noopener noreferrer">ModDB</a>
@@ -794,11 +797,6 @@
             <div class="pack-body">
               <h3>Unreal Championship 2 Character Pack</h3>
               <p>36 Unreal Championship 2 Xbox characters converted for Unreal Tournament 2004.</p>
-              <ul class="pack-points">
-                <li>Team shaders, UC2 voice banks, and bot portraits</li>
-                <li>Custom Karma ragdolls and species setups</li>
-                <li>Server-safe package layout tested on OldUnreal</li>
-              </ul>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2472" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
                 <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean" target="_blank" rel="noopener noreferrer">ModDB</a>
@@ -817,11 +815,6 @@
             <div class="pack-body">
               <h3>Hebeny (UC1 Memphis)</h3>
               <p>Adds the 2002 Xbox Unreal Championship face art and gloss shader stock UT2004 left out for Hebeny.</p>
-              <ul class="pack-points">
-                <li>Genuine 2002 Xbox face texture and <code>TexEnvMap</code> gloss</li>
-                <li>4 team skins, 1.5x gibs, and Xbox SFX</li>
-                <li>Tested on OldUnreal 3374 with UTComp support</li>
-              </ul>
               <div class="link-pills">
                 <a class="pill-link pill-primary" href="https://www.nexusmods.com/unrealtournament2004/mods/2515" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
                 <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10" target="_blank" rel="noopener noreferrer">ModDB</a>
@@ -853,7 +846,7 @@
           <span class="section-tag">PORTFOLIO // WORK IN PROGRESS</span>
           <h2>In the Workshop (WIPs)</h2>
           <p class="section-intro">
-            Upcoming character ports and classic mod updates on the workbench.
+            On the workbench. Not released yet.
           </p>
         </div>
 
@@ -862,25 +855,25 @@
           <article class="hud-panel wip-card">
             <span class="wip-status">ACTIVE WIP</span>
             <h3>Unreal II Characters for UT2004</h3>
-            <p>Golem-engine character conversions from <em>Unreal II: The Awakening</em> rebuilt for Unreal Tournament 2004.</p>
+            <p>Unreal II: The Awakening characters for UT2004.</p>
           </article>
 
           <article class="hud-panel wip-card">
             <span class="wip-status">VERSION 2.0</span>
             <h3>UT99 Robots for UT3</h3>
-            <p>Remastered Xan Mk.I and classic Unreal Tournament 99 robot combatants updated for Unreal Tournament 3.</p>
+            <p>The 2009 Xan and WarBoss ports, remastered.</p>
           </article>
 
           <article class="hud-panel wip-card">
             <span class="wip-status">RESTORATION</span>
             <h3>urPackage UT2004 Restoration Pack</h3>
-            <p>Recovered classic <code>urPackage</code> releases fixed and repackaged for current OldUnreal UT2004 builds.</p>
+            <p>Classic urPackage releases fixed for current OldUnreal builds.</p>
           </article>
 
           <article class="hud-panel wip-card">
             <span class="wip-status">R&amp;D TESTS</span>
             <h3>Experimental Rigging Tests</h3>
-            <p>Pipeline tests pushing Unrealizer's skeletal retargeting and shader baking across older engine formats.</p>
+            <p>Unrealizer retargeting and shader baking tests.</p>
           </article>
         </div>
       </div>
@@ -892,7 +885,7 @@
           <span class="section-tag">COMMISSIONS // OPEN</span>
           <h2>Work with me</h2>
           <p class="section-intro">
-            Need an Unreal character ported, rigged or fixed? I've shipped character packs for UT99, UT2004 and UT3 since 2009, including 263 ported characters and a full rerig of Mr. Crow for UT3. I take small paid jobs and larger work by milestone.
+            Need an Unreal character ported, rigged or fixed? Small jobs at flat rates, bigger work by milestone.
           </p>
         </div>
 
@@ -929,7 +922,7 @@
           <span class="section-tag">CHANNELS // COMMUNITY</span>
           <h2>urPackage Profiles &amp; Mirrors</h2>
           <p class="section-intro">
-            Follow releases, watch trailers, or share Unrealizer mixes in community threads.
+            Releases, trailers and mirrors.
           </p>
         </div>
 
@@ -937,32 +930,71 @@
           <a class="hud-panel channel-card" href="https://github.com/urpackage" target="_blank" rel="noopener noreferrer">
             <span class="channel-kind">CODE &amp; RELEASES</span>
             <h3>GitHub</h3>
-            <p>Unrealizer v0.3.13 installers, source code, recipe checks, and Discussions.</p>
+            <p>Unrealizer source, releases and Discussions.</p>
           </a>
           <a class="hud-panel channel-card" href="https://www.nexusmods.com/profile/urPackage" target="_blank" rel="noopener noreferrer">
             <span class="channel-kind">MOD HOST</span>
             <h3>Nexus Mods</h3>
-            <p>Unrealizer mirror, UT (1999) Roster, UT3 Characters v1.3, UC2 FinalRev 5.5.1, Hebeny UC1 v1.0, and changelogs.</p>
+            <p>Every pack and Unrealizer.</p>
           </a>
           <a class="hud-panel channel-card" href="https://www.moddb.com/members/urpackage" target="_blank" rel="noopener noreferrer">
             <span class="channel-kind">ADDONS &amp; DEVLOGS</span>
             <h3>ModDB</h3>
-            <p>Unrealizer mirror, character packs, image galleries, and release news.</p>
+            <p>Packs, galleries and news, plus the classic UT3 ports.</p>
           </a>
           <a class="hud-panel channel-card" href="https://gamebanana.com/members/808304" target="_blank" rel="noopener noreferrer">
             <span class="channel-kind">MOD MIRROR</span>
             <h3>GameBanana</h3>
-            <p>Unrealizer tool page plus community mirrors for UC2 Character Pack and Hebeny.</p>
+            <p>Unrealizer and pack mirrors.</p>
           </a>
           <a class="hud-panel channel-card" href="https://www.youtube.com/@urPackage" target="_blank" rel="noopener noreferrer">
             <span class="channel-kind">TRAILERS &amp; GUIDES</span>
             <h3>YouTube</h3>
-            <p>Release trailers, tool walkthroughs, and side-by-side character comparisons.</p>
+            <p>Trailers and walkthroughs.</p>
           </a>
           <a class="hud-panel channel-card" href="https://steamcommunity.com/id/urpackage" target="_blank" rel="noopener noreferrer">
             <span class="channel-kind">PLAYER PROFILE</span>
             <h3>Steam</h3>
-            <p>In-game screenshots, mod links, and match invites.</p>
+            <p>Screenshots and match invites.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="maker">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">HISTORY // SINCE 2009</span>
+          <h2>Built by hand</h2>
+          <p class="section-intro">
+            urPackage is made by Jared Fisher (jf1shh). I studied game design and love character work: modeling, rigging and skinning. The early packs were all done by hand.
+          </p>
+        </div>
+
+        <ol class="history-list" aria-label="urPackage history">
+          <li><span class="tl-year">2005&ndash;2009</span><span>Game design degrees, ITT Technical Institute, Tempe: A.A.S. in IT, Multimedia (2007) and B.S. in Digital Entertainment &amp; Game Design (2009)</span></li>
+          <li><span class="tl-year">Mar 2009</span><span>Mr. Crow &amp; Harlequin for UT3, with a full rerig</span></li>
+          <li><span class="tl-year">Apr 2009</span><span>Cathode &amp; Divisor for UT3, with djposse-e</span></li>
+          <li><span class="tl-year">Aug 2009</span><span>Unreal Championship 2 Model Pack for UT2004, first beta</span></li>
+          <li><span class="tl-year">Oct 2009</span><span>UT99 Robots for UT3: Xan Mk I, Xan Mk II and WarBoss</span></li>
+          <li><span class="tl-year">2010</span><span>Gears of War Marcus &amp; Dom, Nova Terra and UT3 Characters for UT2004</span></li>
+          <li><span class="tl-year">2026</span><span>Back with the UT (1999) Roster, Unrealizer and the Unreal Canon</span></li>
+        </ol>
+
+        <div class="channels-grid maker-links">
+          <a class="hud-panel channel-card" href="https://jf1shh.github.io/#modding" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">PORTFOLIO</span>
+            <h3>jf1shh.github.io</h3>
+            <p>Jared's other work: AI tools and games.</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://jf1shh.itch.io/jump-cut" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">GAME // UE 5.9</span>
+            <h3>JUMP CUT</h3>
+            <p>Solo stunt-driving game for the 2026 Epic AI MegaJam.</p>
+          </a>
+          <a class="hud-panel channel-card" href="https://github.com/jf1shh" target="_blank" rel="noopener noreferrer">
+            <span class="channel-kind">CODE // PERSONAL</span>
+            <h3>GitHub (jf1shh)</h3>
+            <p>Personal repos. urPackage code is under urpackage-org.</p>
           </a>
         </div>
       </div>

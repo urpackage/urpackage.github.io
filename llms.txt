@@ -56,3 +56,17 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 - Email: urpackage@gmail.com
 - [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [Steam](https://steamcommunity.com/id/urpackage)
 - Jared Fisher's other work (AI tools and games): https://jf1shh.github.io/
+
+## History
+
+- urPackage is made by Jared Fisher (jf1shh). He studied game design and enjoys character modeling, rigging and skinning. The early packs were all done by hand.
+- 2005-2009: A.A.S. in IT, Multimedia (2007) and B.S. in Digital Entertainment & Game Design (2009), ITT Technical Institute, Tempe.
+- Mar 2009: Mr. Crow & Harlequin for UT3 (full rerig). Apr 2009: Cathode & Divisor (with djposse-e). Aug 2009: first Unreal Championship 2 Model Pack beta. Oct 2009: UT99 Robots for UT3.
+- 2010: Gears of War Marcus & Dom, Nova Terra, UT3 Characters for UT2004.
+- 2026: UT (1999) Roster, Unrealizer and the Unreal Canon.
+
+## Jared Fisher's other work
+
+- [Portfolio](https://jf1shh.github.io/): AI tools and games. Its [Modding section](https://jf1shh.github.io/#modding) links back here.
+- [JUMP CUT](https://jf1shh.itch.io/jump-cut): solo stunt-driving game in Unreal Engine 5.9, 2026 Epic AI MegaJam.
+- [GitHub (jf1shh)](https://github.com/jf1shh): personal repositories. urPackage code is at https://github.com/urpackage-org.
