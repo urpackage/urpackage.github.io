@@ -8,16 +8,16 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 
 - Name: urPackage™ ("your package", and a play on UPackage, Unreal Engine's package container). Earlier alias on the Epic UT3 forums: YourPackage.
 - Made by: Jared Fisher, also known as jf1shh (https://jaredfisher.dev/).
-- Released: 4 UT2004 character packs with 263 ported characters, 5 classic UT3 character ports (2009-2010), and Unrealizer v0.3.17.
+- Released: 4 UT2004 character packs with 263 ported characters, 5 classic UT3 character ports (2009-2010), and Unrealizer v0.3.18.
 - Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 43,000 as of 2026-12-06. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
 - Not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher. Characters belong to their owners.
 
 ## Unrealizer
 
-- [Unrealizer on GitHub](https://github.com/urpackage-org/Unrealizer): free app and CLI, Windows and Linux, v0.3.17. Exports glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004. Includes no game files; you use files from games you own.
+- [Unrealizer on GitHub](https://github.com/urpackage-org/Unrealizer): free app and CLI, Windows and Linux, v0.3.18. Exports glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004. Includes no game files; you use files from games you own.
 - Supports UE1 (Unreal Gold, UT99 PC/PS2/Dreamcast), UE2 (UC1, UT2003, UT2004, Unreal II, Unreal Championship 2), UE3 (UT3 PC/PS3/360, Gears of War 1-3 and Judgment on Xbox 360) and UE4/UE5 cooked .pak and IoStore archives.
 - Character & Weapon Mixer: combine parts from different characters or weapons; mixes save as small .recipe.json files that hold only package paths and part picks, so they can be shared without game files.
-- [Download v0.3.17](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.17), [User guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md), [Recipe gallery](https://github.com/urpackage-org/Unrealizer/discussions/1), [Walkthrough video](https://youtu.be/OVXuEYosCtg)
+- [Download v0.3.18](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.18), [User guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md), [Recipe gallery](https://github.com/urpackage-org/Unrealizer/discussions/1), [Walkthrough video](https://youtu.be/OVXuEYosCtg)
 
 ## Released UT2004 packs (all free)
 
