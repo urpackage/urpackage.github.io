@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T22:47:57Z",
-  "total": 43371,
+  "updated_at": "2026-12-08T21:19:55Z",
+  "total": 43480,
   "sources": [
     {
       "id": "utzone",
@@ -125,14 +125,14 @@
           "key": "749895",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
-          "downloads": 13,
+          "downloads": 18,
           "url": "https://gamebanana.com/mods/749895"
         },
         {
           "key": "749140",
           "name": "Hebeny (UC1 Memphis) for UT2004",
           "project": "hebeny",
-          "downloads": 9,
+          "downloads": 10,
           "url": "https://gamebanana.com/mods/749140"
         },
         {
@@ -150,10 +150,10 @@
           "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-07T22:47:57Z",
+      "checked_at": "2026-12-08T21:19:55Z",
       "stale": false,
       "method": "auto",
-      "total": 6527
+      "total": 6533
     },
     {
       "id": "moddb",
@@ -278,14 +278,14 @@
           "key": "unrealtournament2004/2472",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 388,
+          "downloads": 389,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
         },
         {
           "key": "unrealtournament2004/2513",
           "name": "Unreal Tournament 3 Roster",
           "project": "ut3roster",
-          "downloads": 50,
+          "downloads": 52,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
         },
         {
@@ -306,49 +306,49 @@
           "key": "unrealtournament2004/2518",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
-          "downloads": 29,
+          "downloads": 33,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
         },
         {
           "key": "unrealtournament3/154",
           "name": "UT99 Robots for UT3 (Xan Mark I - Xan Mark II - WarBoss)",
           "project": "robots",
-          "downloads": 2,
+          "downloads": 3,
           "url": "https://www.nexusmods.com/unrealtournament3/mods/154"
         },
         {
           "key": "unrealtournament3/155",
           "name": "Cathode and Divisor (UT2004) for UT3",
           "project": "cathode",
-          "downloads": 1,
+          "downloads": 2,
           "url": "https://www.nexusmods.com/unrealtournament3/mods/155"
         },
         {
           "key": "unrealtournament3/156",
           "name": "Mr. Crow and Harlequin (UT2004) for UT3",
           "project": "crow",
-          "downloads": 1,
+          "downloads": 2,
           "url": "https://www.nexusmods.com/unrealtournament3/mods/156"
         },
         {
           "key": "unrealtournament3/157",
           "name": "Jeanette (Vampire The Masquerade - Bloodlines) for UT3",
           "project": "jeanette",
-          "downloads": 1,
+          "downloads": 3,
           "url": "https://www.nexusmods.com/unrealtournament3/mods/157"
         },
         {
           "key": "unrealtournament3/158",
           "name": "Nova Terra (StarCraft II) for UT3",
           "project": "nova",
-          "downloads": 1,
+          "downloads": 3,
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-07T22:47:57Z",
+      "checked_at": "2026-12-08T21:19:55Z",
       "stale": false,
       "method": "auto",
-      "total": 485
+      "total": 499
     },
     {
       "id": "github",
@@ -356,58 +356,58 @@
       "items": [
         {
           "key": "urpackage-org/Unrealizer",
-          "name": "Unrealizer releases (20 versions, binaries only)",
+          "name": "Unrealizer releases (23 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 334,
+          "downloads": 423,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
         }
       ],
-      "checked_at": "2026-12-07T22:47:57Z",
+      "checked_at": "2026-12-08T21:19:55Z",
       "stale": false,
       "method": "auto",
-      "total": 334
+      "total": 423
     }
   ],
   "projects": [
     {
       "id": "uc2",
       "name": "Unreal Championship 2 Roster (all builds)",
-      "total": 17624,
+      "total": 17625,
       "by_source": {
         "utzone": 6848,
         "gamebanana": 6505,
         "moddb": 3883,
-        "nexus": 388
+        "nexus": 389
       }
     },
     {
       "id": "ut3roster",
       "name": "Unreal Tournament 3 Roster (all builds)",
-      "total": 9091,
+      "total": 9093,
       "by_source": {
         "utzone": 8996,
         "moddb": 45,
-        "nexus": 50
+        "nexus": 52
       }
     },
     {
       "id": "nova",
       "name": "Nova Terra (StarCraft II)",
-      "total": 6165,
+      "total": 6167,
       "by_source": {
         "utzone": 6161,
         "moddb": 3,
-        "nexus": 1
+        "nexus": 3
       }
     },
     {
       "id": "jeanette",
       "name": "Jeanette (VTMB) for UT3",
-      "total": 3720,
+      "total": 3722,
       "by_source": {
         "utzone": 3717,
         "moddb": 2,
-        "nexus": 1
+        "nexus": 3
       }
     },
     {
@@ -422,42 +422,42 @@
     {
       "id": "robots",
       "name": "UT99 Robots for UT3",
-      "total": 2972,
+      "total": 2973,
       "by_source": {
         "utzone": 2968,
         "moddb": 2,
-        "nexus": 2
+        "nexus": 3
       }
     },
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 361,
+      "total": 450,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 334
+        "github": 423
       }
     },
     {
       "id": "ut99roster",
       "name": "Unreal Tournament (1999) Roster",
-      "total": 75,
+      "total": 84,
       "by_source": {
         "utzone": 1,
-        "gamebanana": 13,
+        "gamebanana": 18,
         "moddb": 32,
-        "nexus": 29
+        "nexus": 33
       }
     },
     {
       "id": "hebeny",
       "name": "Hebeny (UC1 Memphis)",
-      "total": 35,
+      "total": 36,
       "by_source": {
         "utzone": 1,
-        "gamebanana": 9,
+        "gamebanana": 10,
         "moddb": 14,
         "nexus": 11
       }
@@ -465,21 +465,21 @@
     {
       "id": "crow",
       "name": "Mr. Crow & Harlequin for UT3",
-      "total": 4,
+      "total": 5,
       "by_source": {
         "utzone": 1,
         "moddb": 2,
-        "nexus": 1
+        "nexus": 2
       }
     },
     {
       "id": "cathode",
       "name": "Cathode & Divisor for UT3",
-      "total": 4,
+      "total": 5,
       "by_source": {
         "utzone": 1,
         "moddb": 2,
-        "nexus": 1
+        "nexus": 2
       }
     }
   ],
