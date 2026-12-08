@@ -46,6 +46,7 @@ NEXUS = [  # (game domain, mod id, project)
 ]
 
 MODDB = [  # (path, project)
+    ("/games/unreal-tournament-2004/addons/uc2-finalrev-552-lean", "uc2"),
     ("/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean", "uc2"),
     ("/games/unreal-tournament-2004/addons/uc2-finalrev-55", "uc2"),
     ("/games/unreal-tournament-2004/addons/uc2-finalrev5-0", "uc2"),
