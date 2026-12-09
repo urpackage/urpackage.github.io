@@ -5,6 +5,11 @@ const PROJECT = {
   "ut2004/uc2-roster/uc2_finalrev552.zip": "uc2",
   "ut2004/ut3-roster/UT3Chars_UT2004.2.zip": "ut3roster",
   "ut2004/ut99-roster/ut99chars_ut2004.zip": "ut99roster",
+  "ut2004/hebeny/UC1Hebeny_UT2004.zip": "hebeny",
+  "ut2004/gow-marcus-dom/urPackage_GoW-Marcus-Dom_UT2004_beta-v1.0.zip": "gow",
+  "ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip": "crow",
+  "ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip": "cathode",
+  "ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip": "robots",
 };
 const CORS = { "access-control-allow-origin": "*" };
 

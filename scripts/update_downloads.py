@@ -91,6 +91,11 @@ DIRECT_NAMES = {
     "uc2": "Unreal Championship 2 Roster (direct .zip)",
     "ut3roster": "Unreal Tournament 3 Roster (direct .zip)",
     "ut99roster": "Unreal Tournament (1999) Roster (direct .zip)",
+    "hebeny": "Hebeny (UC1 Memphis) (direct .zip)",
+    "crow": "Mr. Crow & Harlequin for UT3 (direct .zip)",
+    "cathode": "Cathode & Divisor for UT3 (direct .zip)",
+    "robots": "UT99 Robots for UT3 v1.1 (direct .zip)",
+    "gow": "Gears of War Marcus & Dom (direct .zip)",
 }
 
 

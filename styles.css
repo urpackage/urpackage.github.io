@@ -1190,6 +1190,10 @@ code {
   margin: 0 0 12px;
 }
 
+.classic-releases .classic-direct {
+  margin-top: 16px;
+}
+
 @media (max-width: 760px) {
   .packs-grid-released {
     grid-template-columns: 1fr;
