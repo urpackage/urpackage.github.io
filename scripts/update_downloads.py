@@ -83,6 +83,21 @@ GAMEBANANA = {749895: "ut99roster", 749140: "hebeny", 686114: "uc2", 233179: "uc
 
 GITHUB_REPO = "urpackage-org/Unrealizer"
 
+# Direct downloads from urPackage's own Cloudflare R2 storage. A small Worker on
+# downloads.urpackage.net counts one download per visitor, file and day (resumed
+# or split downloads count once) and publishes the totals here.
+DIRECT_STATS = "https://downloads.urpackage.net/stats.json"
+DIRECT_NAMES = {
+    "uc2": "Unreal Championship 2 Roster (direct .zip)",
+    "ut3roster": "Unreal Tournament 3 Roster (direct .zip)",
+    "ut99roster": "Unreal Tournament (1999) Roster (direct .zip)",
+    "hebeny": "Hebeny (UC1 Memphis) (direct .zip)",
+    "crow": "Mr. Crow & Harlequin for UT3 (direct .zip)",
+    "cathode": "Cathode & Divisor for UT3 (direct .zip)",
+    "robots": "UT99 Robots for UT3 v1.1 (direct .zip)",
+    "gow": "Gears of War Marcus & Dom (direct .zip)",
+}
+
 
 def fetch(url, data=None, headers=None, encoding="utf-8"):
     h = {"User-Agent": UA, "Accept-Language": "en"}
@@ -162,6 +177,18 @@ def get_github():
              "project": "unrealizer", "downloads": total, "url": f"https://github.com/{GITHUB_REPO}/releases"}]
 
 
+def get_direct():
+    res = json.loads(fetch(DIRECT_STATS))
+    out = []
+    for key, f in sorted(res["files"].items()):
+        p = f.get("project", "other")
+        out.append({"key": key, "name": DIRECT_NAMES.get(p, key.split("/")[-1]), "project": p,
+                    "downloads": int(f["downloads"]), "url": "https://downloads.urpackage.net/" + key})
+    if not out:
+        raise ValueError("no direct download files listed")
+    return out
+
+
 # UTzone (a "not a bot" check) and ModDB (403 to GitHub's runners) are not
 # scraped by the daily job. Their numbers are refreshed from a real browser:
 #   update_downloads.py --browser-json FILE
@@ -175,6 +202,7 @@ SOURCES = [
     ("moddb", "ModDB", get_moddb),
     ("nexus", "Nexus Mods", get_nexus),
     ("github", "GitHub Releases", get_github),
+    ("direct", "urpackage.net", get_direct),
 ]
 
 

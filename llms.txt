@@ -21,16 +21,16 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 
 ## Released UT2004 packs (all free)
 
-- [Unreal Tournament (1999) Roster v1.0](https://www.nexusmods.com/unrealtournament2004/mods/2518): 150 UT99 characters for UT2004 from the PC, PlayStation 2, Dreamcast and Unreal 1 assets. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10) and [GameBanana](https://gamebanana.com/mods/749895).
-- [UT3 Characters for UT2004, Release 1.3](https://www.nexusmods.com/unrealtournament2004/mods/2513): all 76 UT3 multiplayer characters across 5 factions. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10).
-- [Unreal Championship 2 Character Pack, FinalRev 5.5.2](https://www.nexusmods.com/unrealtournament2004/mods/2472): 36 UC2 Xbox characters for UT2004. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-552-lean) and [GameBanana](https://gamebanana.com/mods/233179).
-- [Hebeny (UC1 Memphis) v1.0](https://www.nexusmods.com/unrealtournament2004/mods/2515): restores the 2002 Xbox Unreal Championship face art and gloss shader. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10) and [GameBanana](https://gamebanana.com/mods/749140).
+- [Unreal Tournament (1999) Roster v1.0](https://www.nexusmods.com/unrealtournament2004/mods/2518): 150 UT99 characters for UT2004 from the PC, PlayStation 2, Dreamcast and Unreal 1 assets. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10) and [GameBanana](https://gamebanana.com/mods/749895). [Direct download](https://downloads.urpackage.net/ut2004/ut99-roster/ut99chars_ut2004.zip) (.zip, 230 MB).
+- [UT3 Characters for UT2004, Release 1.3](https://www.nexusmods.com/unrealtournament2004/mods/2513): all 76 UT3 multiplayer characters across 5 factions. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/ut3-characters-for-ut2004-v10). [Direct download](https://downloads.urpackage.net/ut2004/ut3-roster/UT3Chars_UT2004.2.zip) (.zip, 514 MB).
+- [Unreal Championship 2 Character Pack, FinalRev 5.5.2](https://www.nexusmods.com/unrealtournament2004/mods/2472): 36 UC2 Xbox characters for UT2004. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/uc2-finalrev-552-lean) and [GameBanana](https://gamebanana.com/mods/233179). [Direct download](https://downloads.urpackage.net/ut2004/uc2-roster/uc2_finalrev552.zip) (.zip, 298 MB).
+- [Hebeny (UC1 Memphis) v1.0](https://www.nexusmods.com/unrealtournament2004/mods/2515): restores the 2002 Xbox Unreal Championship face art and gloss shader. Also on [ModDB](https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10) and [GameBanana](https://gamebanana.com/mods/749140). [Direct download](https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_UT2004.zip) (.zip, 0.4 MB).
 
 ## Classic UT3 ports (2009-2010, re-posted unchanged in 2026)
 
-- [Mr. Crow & Harlequin](https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3) (full rerig of Mr. Crow)
-- [Cathode & Divisor](https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3)
-- [UT99 Robots v1.1](https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss)
+- [Mr. Crow & Harlequin](https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3) (full rerig of Mr. Crow). [Direct download](https://downloads.urpackage.net/ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip)
+- [Cathode & Divisor](https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3). [Direct download](https://downloads.urpackage.net/ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip)
+- [UT99 Robots v1.1](https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss). [Direct download](https://downloads.urpackage.net/ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip)
 - [Nova Terra](https://www.moddb.com/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3)
 - [Jeanette](https://www.moddb.com/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3)
 
@@ -62,7 +62,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 - urPackage is made by Jared Fisher (jf1shh). He studied game design and enjoys character modeling, rigging and skinning. The early packs were all done by hand.
 - 2005-2009: A.A.S. in IT, Multimedia (2007) and B.S. in Digital Entertainment & Game Design (2009), ITT Technical Institute, Tempe.
 - Mar 2009: Mr. Crow & Harlequin for UT3 (full rerig). Apr 2009: Cathode & Divisor (with djposse-e). Aug 2009: first Unreal Championship 2 Model Pack beta. Oct 2009: UT99 Robots for UT3.
-- 2010: Gears of War Marcus & Dom, Nova Terra, UT3 Characters for UT2004.
+- 2010: Gears of War Marcus & Dom ([direct download](https://downloads.urpackage.net/ut2004/gow-marcus-dom/urPackage_GoW-Marcus-Dom_UT2004_beta-v1.0.zip)), Nova Terra, UT3 Characters for UT2004.
 - 2026: UT (1999) Roster, Unrealizer and the Unreal Canon.
 
 ## Jared Fisher's other work
