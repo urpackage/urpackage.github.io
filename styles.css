@@ -916,12 +916,28 @@ code {
 /* WIPs */
 .wip-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
 .wip-card {
   padding: 22px;
+}
+
+.wip-card-featured {
+  grid-column: 1 / -1;
+  border-color: rgba(255, 182, 28, 0.55);
+  background: linear-gradient(135deg, rgba(255, 182, 28, 0.1), rgba(25, 16, 11, 0.94) 45%, rgba(14, 10, 9, 0.96));
+}
+
+.wip-card-featured .wip-status {
+  background: rgba(255, 182, 28, 0.22);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+
+.wip-card-featured h3 {
+  font-size: 1.45rem;
 }
 
 .wip-status {
