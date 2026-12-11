@@ -54,7 +54,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Contact and profiles
 
 - Email: urpackage@gmail.com
-- [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [Steam](https://steamcommunity.com/id/urpackage), [Epic Developer Community](https://dev.epicgames.com/community/profile/2zz21/jfishh)
+- [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [X](https://x.com/urPackage), [Bluesky](https://bsky.app/profile/urpackage.bsky.social), [Steam](https://steamcommunity.com/id/urpackage), [Epic Developer Community](https://dev.epicgames.com/community/profile/2zz21/jfishh)
 - Voluntary support (all mods stay free, never paywalled): [Patreon](https://www.patreon.com/c/urPackage), [Ko-fi](https://ko-fi.com/urpackage)
 - Jared Fisher's other work (AI tools and games): https://jaredfisher.dev/
 

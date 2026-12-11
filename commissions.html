@@ -417,6 +417,7 @@
         </p>
       </div>
       <div class="footer-links">
+        <a class="footer-kofi" href="https://ko-fi.com/urpackage" target="_blank" rel="noopener noreferrer">&#9749; Tip urPackage on Ko-fi</a>
         <a href="./">Mod Hub home</a>
         <a href="https://github.com/urpackage-org/Unrealizer" target="_blank" rel="noopener noreferrer">Unrealizer Repo</a>
         <a href="canon.html">Unreal Canon</a>
@@ -428,5 +429,18 @@
 
   <script src="app.js"></script>
   <!-- Cloudflare Web Analytics: cookieless page-view counts, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "06652f75071142ed9a838cef190c50d0"}'></script>
+  <!-- Ko-fi floating tip button (urPackage amber). Loads Ko-fi's script only on this page. -->
+  <script src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js" defer></script>
+  <script>
+    window.addEventListener('load', function () {
+      if (!window.kofiWidgetOverlay) return;
+      kofiWidgetOverlay.draw('urpackage', {
+        'type': 'floating-chat',
+        'floating-chat.donateButton.text': 'Tip',
+        'floating-chat.donateButton.background-color': '#ffb61c',
+        'floating-chat.donateButton.text-color': '#090808'
+      });
+    });
+  </script>
 </body>
 </html>
