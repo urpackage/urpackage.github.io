@@ -43,7 +43,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Commissions
 
 - [Commissions page](https://urpackage.net/commissions.html): character ports into UT2004, UT3 or UE5, rigging and rerigs including creatures, legacy Unreal rescue, custom characters with guides, and help with broken packages.
-- Rates: $75 flat for a mod diagnosis (credited toward the fix within 14 days); $200 flat for a first character plus a public guide; $150 per extra character; $500 flat for a full port; creature and non-humanoid rigs from $400; legacy Unreal rescue $150 for the first asset then $100/hour; $100/hour or milestones for larger work. 50% up front, the rest on delivery, by PayPal.
+- Rates: $75 flat for a mod diagnosis (credited toward the fix within 14 days); $200 flat for a first character plus a public guide; $150 per extra character; $500 flat for a full port; creature and non-humanoid rigs from $400; legacy Unreal rescue $150 for the first asset then $100/hour; $100/hour or milestones for larger work. 50% up front, the rest on delivery, by PayPal invoice.
 - Honest scope: no total conversion or large UnrealScript gameplay codebase shipped yet.
 - Commissions pay for labor on files the client supplies and has the right to use. urPackage does not sell other companies' characters.
 
