@@ -88,6 +88,9 @@
   const setShot = (index, moveFocus = false) => {
     activeIndex = (index + SHOTS.length) % SHOTS.length;
     const shot = SHOTS[activeIndex];
+    // 640w/960w copies sit next to each full-size shot; let phones pick the smaller one.
+    const base = shot.src.replace(/\.webp$/, "");
+    stageImg.srcset = `${base}-640w.webp 640w, ${base}-960w.webp 960w, ${shot.src} ${shot.width}w`;
     stageImg.src = shot.src;
     stageImg.width = shot.width;
     stageImg.height = shot.height;
