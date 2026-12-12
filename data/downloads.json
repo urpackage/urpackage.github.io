@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-12T02:25:47Z",
-  "total": 43714,
+  "total": 40386,
   "sources": [
     {
       "id": "utzone",
@@ -103,19 +103,12 @@
           "project": "jeanette",
           "downloads": 3717,
           "url": "https://www.utzone.de/forum/downloads.php?do=file&id=2663"
-        },
-        {
-          "key": "3473",
-          "name": "Gears of War Marcus & Dom for UT2004",
-          "project": "gow",
-          "downloads": 3313,
-          "url": "https://www.utzone.de/forum/downloads.php?do=file&id=3473"
         }
       ],
       "checked_at": "2026-12-06T18:05:00Z",
       "stale": false,
       "method": "browser",
-      "total": 32008
+      "total": 28695
     },
     {
       "id": "gamebanana",
@@ -256,19 +249,12 @@
           "project": "jeanette",
           "downloads": 2,
           "url": "https://www.moddb.com/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3"
-        },
-        {
-          "key": "/games/unreal-tournament-2004/addons/gears-of-war-marcus-dom-for-ut2004",
-          "name": "Gears of War Marcus & Dom for UT2004",
-          "project": "gow",
-          "downloads": 7,
-          "url": "https://www.moddb.com/games/unreal-tournament-2004/addons/gears-of-war-marcus-dom-for-ut2004"
         }
       ],
       "checked_at": "2026-12-06T18:05:00Z",
       "stale": false,
       "method": "browser",
-      "total": 4017
+      "total": 4010
     },
     {
       "id": "nexus",
@@ -372,13 +358,6 @@
       "label": "urpackage.net",
       "items": [
         {
-          "key": "ut2004/gow-marcus-dom/urPackage_GoW-Marcus-Dom_UT2004_beta-v1.0.zip",
-          "name": "Gears of War Marcus & Dom (direct .zip)",
-          "project": "gow",
-          "downloads": 8,
-          "url": "https://downloads.urpackage.net/ut2004/gow-marcus-dom/urPackage_GoW-Marcus-Dom_UT2004_beta-v1.0.zip"
-        },
-        {
           "key": "ut2004/hebeny/UC1Hebeny_UT2004.zip",
           "name": "Hebeny (UC1 Memphis) (direct .zip)",
           "project": "hebeny",
@@ -431,7 +410,7 @@
       "checked_at": "2026-12-12T02:25:47Z",
       "stale": false,
       "method": "auto",
-      "total": 89
+      "total": 81
     }
   ],
   "projects": [
@@ -476,16 +455,6 @@
         "utzone": 3717,
         "moddb": 2,
         "nexus": 3
-      }
-    },
-    {
-      "id": "gow",
-      "name": "Gears of War Marcus & Dom",
-      "total": 3328,
-      "by_source": {
-        "utzone": 3313,
-        "moddb": 7,
-        "direct": 8
       }
     },
     {

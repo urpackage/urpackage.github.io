@@ -15,7 +15,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Unrealizer
 
 - [Unrealizer on GitHub](https://github.com/urpackage-org/Unrealizer): free app and CLI, Windows and Linux, v0.3.21. Exports glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004. Includes no game files; you use files from games you own.
-- Supports UE1 (Unreal Gold, UT99 PC/PS2/Dreamcast), UE2 (UC1, UT2003, UT2004, Unreal II, Unreal Championship 2), UE3 (UT3 PC/PS3/360, Gears of War 1-3 and Judgment on Xbox 360) and UE4/UE5 cooked .pak and IoStore archives.
+- Supports UE1 (Unreal Gold, UT99 PC/PS2/Dreamcast), UE2 (UC1, UT2003, UT2004, Unreal II, Unreal Championship 2), UE3 (UT3 PC/PS3/360 and other UE3 Xbox 360 packages) and UE4/UE5 cooked .pak and IoStore archives.
 - Character & Weapon Mixer: combine parts from different characters or weapons; mixes save as small .recipe.json files that hold only package paths and part picks, so they can be shared without game files.
 - [Download v0.3.21](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.21), [User guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md), [Recipe gallery](https://github.com/urpackage-org/Unrealizer/discussions/1), [Walkthrough video](https://youtu.be/OVXuEYosCtg), [Epic Forums](https://forums.unrealengine.com/t/unrealizer-free-open-source-tool-to-bring-classic-ut-assets-into-ue5-as-gltf/2879313)
 
@@ -63,7 +63,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 - urPackage is made by Jared Fisher (jf1shh). He studied game design and enjoys character modeling, rigging and skinning. The early packs were all done by hand.
 - 2005-2009: A.A.S. in IT, Multimedia (2007) and B.S. in Digital Entertainment & Game Design (2009), ITT Technical Institute, Tempe.
 - Mar 2009: Mr. Crow & Harlequin for UT3 (full rerig). Apr 2009: Cathode & Divisor (with djposse-e). Aug 2009: first Unreal Championship 2 Model Pack beta. Oct 2009: UT99 Robots for UT3.
-- 2010: Gears of War Marcus & Dom ([direct download](https://downloads.urpackage.net/ut2004/gow-marcus-dom/urPackage_GoW-Marcus-Dom_UT2004_beta-v1.0.zip)), Nova Terra, UT3 Characters for UT2004.
+- 2010: Nova Terra, UT3 Characters for UT2004.
 - 2026: UT (1999) Roster, Unrealizer and the Unreal Canon.
 
 ## Jared Fisher's other work
