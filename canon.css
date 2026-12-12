@@ -319,3 +319,16 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   .cn-grid .cn-entry { padding: 12px 12px 10px; }
   .cn-grid .cn-entry-title { font-size: 1.02rem; }
 }
+
+/* Character renders (assets/img/canon, made with Unrealizer) */
+.cn-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  margin: 10px 0 4px;
+  object-fit: cover;
+  background: #0d0f16;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+}

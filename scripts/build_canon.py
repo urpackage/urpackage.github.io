@@ -5,6 +5,7 @@ Run from the repo root:  python3 scripts/build_canon.py
 
 Reads   canon/characters.json   decks > groups > characters (edit this by hand)
         canon/template.html
+        assets/img/canon/<id>.webp   optional render per character (600x800)
 Writes  canon.html        every character pre-rendered, so it reads without JS
         data/canon.json   flat index for scripts and AI tools
         canon.md          the whole index as one Markdown file (LLMs, grep)
@@ -63,11 +64,14 @@ def build() -> int:
                 seen.add(cid)
                 c["id"], c["n"] = cid, n
                 c["lore"] = LORE + quote_plus(re.sub(r"\s*\(.*?\)", "", c["name"]))
+                img = f"assets/img/canon/{cid}.webp"
+                c["img"] = img if (ROOT / img).is_file() else ""
                 flat.append({
                     "id": cid, "name": c["name"], "game": c.get("game", ""), "deck": d["id"],
                     "group": g["title"], "status": c["status"], "note": c.get("note", ""),
                     "ported_in": [{"title": packs[p]["title"], "url": packs[p]["url"]} for p in c["packs"]],
                     "url": f"{SITE}/canon.html#{cid}", "lore": c["lore"],
+                    "image": f"{SITE}/{c['img']}" if c["img"] else "",
                 })
 
     # ---- canon.html
@@ -92,11 +96,14 @@ def build() -> int:
                     for p in c["packs"])
                 note = f'<p class="cn-note">{esc(c["note"])}</p>' if c.get("note") else ""
                 game = esc(c.get("game", ""))
+                pic = (f'<img class="cn-portrait" src="{c["img"]}" alt="{esc(c["name"])}" '
+                       f'width="600" height="800" loading="lazy" decoding="async">') if c["img"] else ""
                 body.append(
                     f'<article class="cn-entry hud-panel" id="{c["id"]}" data-deck="{d["id"]}" data-eng="{c["status"]}">'
                     f'<header class="cn-entry-head"><span class="cn-entry-no">#{c["n"]:03d}</span>'
                     f'<span class="cn-eng cn-st-{c["status"]}" title="{esc(tip)}">{label}</span>'
                     f'<a class="cn-permalink" href="#{c["id"]}" aria-label="Link to {esc(c["name"])}">#</a></header>'
+                    f'{pic}'
                     f'<h4 class="cn-entry-title">{esc(c["name"])}</h4>'
                     f'<p class="cn-meta">{game}<span aria-hidden="true"> · </span>{esc(g["title"])}</p>'
                     f'{note}'
