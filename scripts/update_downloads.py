@@ -29,7 +29,6 @@ PROJECTS = {
     "cathode": "Cathode & Divisor for UT3",
     "nova": "Nova Terra (StarCraft II)",
     "jeanette": "Jeanette (VTMB) for UT3",
-    "gow": "Gears of War Marcus & Dom",
 }
 
 NEXUS = [  # (game domain, mod id, project)
@@ -61,7 +60,6 @@ MODDB = [  # (path, project)
     ("/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3", "cathode"),
     ("/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3", "nova"),
     ("/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3", "jeanette"),
-    ("/games/unreal-tournament-2004/addons/gears-of-war-marcus-dom-for-ut2004", "gow"),
 ]
 
 UTZONE = [  # (file id, project)
@@ -75,7 +73,6 @@ UTZONE = [  # (file id, project)
     (4731, "cathode"),
     (3612, "nova"), (3613, "nova"),
     (2663, "jeanette"),
-    (3473, "gow"),
 ]
 
 GAMEBANANA_MEMBER = 808304
@@ -95,8 +92,10 @@ DIRECT_NAMES = {
     "crow": "Mr. Crow & Harlequin for UT3 (direct .zip)",
     "cathode": "Cathode & Divisor for UT3 (direct .zip)",
     "robots": "UT99 Robots for UT3 v1.1 (direct .zip)",
-    "gow": "Gears of War Marcus & Dom (direct .zip)",
 }
+# Files still stored on R2 but no longer linked from the site. They stay out of
+# the public stats so the file list does not point at them.
+UNLISTED_DIRECT = {"gow"}
 
 
 def fetch(url, data=None, headers=None, encoding="utf-8"):
@@ -182,6 +181,8 @@ def get_direct():
     out = []
     for key, f in sorted(res["files"].items()):
         p = f.get("project", "other")
+        if p in UNLISTED_DIRECT:
+            continue
         out.append({"key": key, "name": DIRECT_NAMES.get(p, key.split("/")[-1]), "project": p,
                     "downloads": int(f["downloads"]), "url": "https://downloads.urpackage.net/" + key})
     if not out:
