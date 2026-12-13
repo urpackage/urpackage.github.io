@@ -1,0 +1,188 @@
+{
+  "source": "https://github.com/urpackage-org/mod-packs-issues",
+  "report": "https://github.com/urpackage-org/mod-packs-issues/issues/new/choose",
+  "updated": "2026-12-13T01:20:04Z",
+  "open_known_issues": 10,
+  "packs": [
+    {
+      "id": "uc2-roster",
+      "title": "Unreal Championship 2 Roster",
+      "version": "FinalRev 5.5.2",
+      "game": "UT2004",
+      "issues": []
+    },
+    {
+      "id": "ut3-roster",
+      "title": "UT3 Characters for UT2004",
+      "version": "v1.2",
+      "game": "UT2004",
+      "issues": []
+    },
+    {
+      "id": "ut99-roster",
+      "title": "Unreal Tournament (1999) Roster",
+      "version": "v1.0",
+      "game": "UT2004",
+      "issues": []
+    },
+    {
+      "id": "hebeny",
+      "title": "Hebeny (UC1 Memphis)",
+      "version": "v1.0",
+      "game": "UT2004",
+      "issues": []
+    },
+    {
+      "id": "mr-crow-harlequin",
+      "title": "Mr. Crow & Harlequin",
+      "version": "v1.2 (2009)",
+      "game": "UT3",
+      "issues": [
+        {
+          "number": 2,
+          "title": "Harlequin's red and blue team heads use Mr. Crow's face texture",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/2",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "cathode-divisor",
+      "title": "Cathode & Divisor",
+      "version": "v1.0 (2009)",
+      "game": "UT3",
+      "issues": [
+        {
+          "number": 1,
+          "title": "Cathode's in-game name reads \"Cathoda\"",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/1",
+          "status": [
+            "wontfix",
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "ut99-robots",
+      "title": "UT99 Robots",
+      "version": "v1.1 (2009)",
+      "game": "UT3",
+      "issues": []
+    },
+    {
+      "id": "nova-terra",
+      "title": "Nova Terra",
+      "version": "v1.0 (2010)",
+      "game": "UT3 + UT2004",
+      "issues": [
+        {
+          "number": 6,
+          "title": "Nova Terra's skin can look too bright in some lighting",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/6",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        },
+        {
+          "number": 7,
+          "title": "Nova Terra (UT3) has texture seams",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/7",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "jeanette",
+      "title": "Jeanette",
+      "version": "beta v1.1 (2009)",
+      "game": "UT3",
+      "issues": [
+        {
+          "number": 3,
+          "title": "Jeanette's skirt moves oddly",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/3",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        },
+        {
+          "number": 4,
+          "title": "Jeanette has texture seams and small rigging issues",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/4",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        },
+        {
+          "number": 5,
+          "title": "Jeanette's PS3 version was never tested on hardware",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/5",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "gow-marcus-dom",
+      "title": "Gears of War Marcus & Dom",
+      "version": "beta v1.0 (2010)",
+      "game": "UT2004",
+      "issues": [
+        {
+          "number": 8,
+          "title": "Marcus & Dom have no team skins",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/8",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        },
+        {
+          "number": 9,
+          "title": "Marcus & Dom's hair looks gray",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/9",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        },
+        {
+          "number": 10,
+          "title": "Marcus & Dom have minor skin-weight issues",
+          "url": "https://github.com/urpackage-org/mod-packs-issues/issues/10",
+          "status": [
+            "confirmed"
+          ],
+          "updated": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "uc2-music",
+      "title": "UC2 Music mutator",
+      "version": "",
+      "game": "UT2004",
+      "issues": []
+    },
+    {
+      "id": "uc2-death-effects",
+      "title": "UC2 death effects mutator",
+      "version": "",
+      "game": "UT2004",
+      "issues": []
+    }
+  ]
+}

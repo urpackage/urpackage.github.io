@@ -3,7 +3,7 @@
 Static GitHub Pages site for **urPackage™** (`https://urpackage.net/`, also served at `urpackage.github.io`), showcasing:
 
 - **[Unrealizer](https://github.com/urpackage-org/Unrealizer)** (`GPL-3.0-or-later`): Classic Unreal Engine converter, 3D viewer, and Character & Weapon Mixer
-- **Released UT2004 character packs:** Unreal Tournament (1999) Roster (v1.0), UT3 Characters for UT2004 (Release 1.3), Unreal Championship 2 Character Pack (FinalRev 5.5.2), and Hebeny (UC1 Memphis, v1.0)
+- **Released UT2004 character packs:** Unreal Tournament (1999) Roster (v1.0), UT3 Characters for UT2004 (v1.2), Unreal Championship 2 Character Pack (FinalRev 5.5.2), and Hebeny (UC1 Memphis, v1.0)
 - **Classic UT3 releases (2009–2010):** Mr. Crow & Harlequin, Cathode & Divisor, UT99 Robots v1.1, Nova Terra, Jeanette
 - **Workshop WIPs** and community links (GitHub, Nexus Mods, ModDB, GameBanana, YouTube, Steam)
 - **Commissions** (`commissions.html`): services, rates, honest scope, proof links and contact for paid UT2004/UT3 work
@@ -11,6 +11,7 @@ Static GitHub Pages site for **urPackage™** (`https://urpackage.net/`, also se
 - **For AI tools and search:** `llms.txt` (plain-text summary of the hub, packs, Unrealizer and commissions), `robots.txt` (all crawlers allowed), `sitemap.xml`, and schema.org JSON-LD on every page (Organization, Person, SoftwareApplication, released packs, commissions Service with rates). Update `llms.txt` and the JSON-LD when a pack, version or rate changes.
 - **Mobile and speed:** fonts are self-hosted in `assets/fonts/` (SIL OFL), images are WebP with 640w/960w sizes in `srcset`, and the hero has a portrait crop for phones.
 - **The Unreal Canon** (`canon.html`): searchable index of known and found Unreal characters, each linked to the urPackage pack that ports it and to the Liandri Archives. Edit `canon/characters.json` (or `canon/template.html`, `canon.css`, `canon.js`), then run `python3 scripts/build_canon.py`, which writes `canon.html`, `canon.md` and `data/canon.json`. Notes must be in our own words: never paste game bios, manuals, wiki text, Epic documentation or anything from game source, and keep technical how-to out of it.
+- **Known Issues** (`known-issues.html`): open issues labeled `known-issue` in [urpackage-org/mod-packs-issues](https://github.com/urpackage-org/mod-packs-issues), grouped by pack. Built by `scripts/build_known_issues.py` (`.github/workflows/known-issues.yml`, every 6 hours), which writes the page block and `data/known-issues.json`. Change pack names or versions in its `PACKS` list. To add a pack, add a `pack: …` label in the issues repo, the dropdown option in its bug form and the map in its `label-pack.yml`.
 - **Legal** (`legal.html`): fan content notice, "free, never for sale" policy, trademark and copyright lines, rights holder contact
 
 ## Local preview
