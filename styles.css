@@ -1394,3 +1394,116 @@ code {
   .maker-id { flex-direction: column; align-items: flex-start; gap: 14px; }
   .maker-headshot { width: 80px; height: 80px; }
 }
+
+/* Known issues page */
+.ki-alt {
+  margin: 14px 0 0;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+.ki-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ki-pack {
+  padding: 20px 22px;
+  scroll-margin-top: 96px;
+}
+
+.ki-pack:target {
+  border-color: var(--gold);
+}
+
+.ki-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ki-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.ki-count {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--gold);
+}
+
+.ki-count.ki-zero,
+.ki-meta,
+.ki-none {
+  color: var(--text-dim);
+}
+
+.ki-meta {
+  margin: 4px 0 12px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+}
+
+.ki-none {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.ki-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ki-list li + li {
+  margin-top: 8px;
+}
+
+.ki-list a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.94rem;
+}
+
+.ki-list a:hover {
+  color: var(--gold-light);
+}
+
+.ki-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--gold);
+}
+
+.ki-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border: 1px solid var(--border-dim);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.ki-tag.ki-fixed-in-next {
+  border-color: var(--hud-teal);
+  color: var(--hud-teal);
+}
+
+.ki-updated {
+  grid-column: 1 / -1;
+  margin: 6px 0 0;
+  color: var(--text-dim);
+  font-size: 0.84rem;
+}
+
+@media (max-width: 760px) {
+  .ki-grid {
+    grid-template-columns: 1fr;
+  }
+}

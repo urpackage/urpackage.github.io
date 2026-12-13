@@ -34,6 +34,11 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 - [Nova Terra](https://www.moddb.com/games/unreal-tournament-3/addons/nova-terra-starcraft-ii-for-ut3)
 - [Jeanette](https://www.moddb.com/games/unreal-tournament-3/addons/jeanette-vampire-the-masquerade-bloodlines-for-ut3)
 
+## Known issues and bug reports
+
+- [Known issues](https://urpackage.net/known-issues.html): open known bugs for every released pack, grouped by pack, rebuilt every 6 hours from GitHub. JSON: https://urpackage.net/data/known-issues.json
+- Report a pack bug: [urpackage-org/mod-packs-issues](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose) (bug form with pack, version and game patch). Unrealizer bugs go to [its own tracker](https://github.com/urpackage-org/Unrealizer/issues). No GitHub account: urpackage@gmail.com.
+
 ## The Unreal Canon (character index)
 
 - [The Unreal Canon](https://urpackage.net/canon.html): a searchable index of 228 known and found Unreal series characters, from Unreal (1998), UT99 (PC, PS2, Dreamcast, bonus packs), Unreal Championship, Unreal Championship 2 and UT3, plus the UT2004 characters urPackage ported to UT3. Each entry gives the game, team or body, a status (in game, bonus pack, console only, non-roster, found in the game files, or urPackage variant), the urPackage pack that ports it, and a lore link to the Liandri Archives. Permalinks: canon.html#<id>. Search by URL: https://urpackage.net/canon.html?q=xan
