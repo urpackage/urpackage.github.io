@@ -81,7 +81,7 @@
         <a href="commissions.html">Commissions</a>
         <a href="./#links">Links</a>
         <a href="./#maker">History</a>
-        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.21" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
+        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.26" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
       </nav>
     </div>
   </header>
@@ -132,6 +132,10 @@
           <button type="button" class="cn-chip" data-eng="found" aria-pressed="false">FOUND</button>
           <button type="button" class="cn-chip" data-eng="variant" aria-pressed="false">VARIANT</button>
         </div>
+        <div class="cn-shot-switch" role="group" aria-label="Default shot view">
+          <button type="button" class="cn-shot-btn" data-shot="face" aria-pressed="true">FACE</button>
+          <button type="button" class="cn-shot-btn" data-shot="body" aria-pressed="false">BODY</button>
+        </div>
         <p class="cn-readout" id="cn-readout" aria-live="polite">MATCHES <b id="cn-hits">{{COUNT}}</b>/{{COUNT}}</p>
       </div>
     </div>
@@ -159,6 +163,28 @@
       </div>
     </div>
   </main>
+
+  <dialog class="cn-lightbox" id="cn-lightbox" aria-labelledby="cn-lb-title">
+    <div class="cn-lb-inner">
+      <header class="cn-lb-head">
+        <div>
+          <h3 class="cn-lb-title" id="cn-lb-title"></h3>
+          <p class="cn-lb-meta" id="cn-lb-meta"></p>
+        </div>
+        <button type="button" class="cn-lb-close" id="cn-lb-close" aria-label="Close render preview">&times;</button>
+      </header>
+      <div class="cn-lb-grid">
+        <figure class="cn-lb-fig">
+          <img id="cn-lb-face" alt="" width="600" height="800">
+          <figcaption>FACE CLOSE-UP · UNREALIZER</figcaption>
+        </figure>
+        <figure class="cn-lb-fig">
+          <img id="cn-lb-body" alt="" width="600" height="800">
+          <figcaption>FULL BODY · UNREALIZER</figcaption>
+        </figure>
+      </div>
+    </div>
+  </dialog>
 
   <footer class="site-footer" id="site-footer">
     <div class="container footer-inner">

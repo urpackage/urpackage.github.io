@@ -27,12 +27,16 @@
     window.addEventListener("resize", measure);
   }
 
-  const entries = Array.from(document.querySelectorAll(".cn-entry")).map((el) => ({
-    el,
-    deck: el.dataset.deck,
-    engines: (el.dataset.eng || "").split(" "),
-    text: el.textContent.toLowerCase()
-      }));
+  const entries = Array.from(document.querySelectorAll(".cn-entry")).map((el) => {
+    const clone = el.cloneNode(true);
+    clone.querySelectorAll(".cn-media").forEach((n) => n.remove());
+    return {
+      el,
+      deck: el.dataset.deck,
+      engines: (el.dataset.eng || "").split(" "),
+      text: clone.textContent.toLowerCase(),
+    };
+  });
 
   let engine = "";
 
@@ -49,7 +53,7 @@
     if (!terms.length) return;
     const re = new RegExp("(" + terms.map(escapeRe).join("|") + ")", "gi");
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
-      acceptNode: (n) => (n.parentElement.closest(".cn-entry-head, .cn-entry-foot") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+      acceptNode: (n) => (n.parentElement.closest(".cn-entry-head, .cn-entry-foot, .cn-media") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
     });
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -163,6 +167,70 @@
   if (params.get("q")) {
     input.value = params.get("q");
     apply();
+  }
+
+  // Face / Full-body shot switching + side-by-side lightbox.
+  const setMediaShot = (media, shot) => {
+    const src = shot === "body" ? media.dataset.body : media.dataset.face;
+    if (!src) return;
+    media.dataset.shot = shot;
+    const img = media.querySelector(".cn-portrait");
+    if (img) {
+      img.src = src;
+      img.alt = `${media.dataset.name || ""} ${shot === "body" ? "full body" : "face close-up"}`.trim();
+    }
+    media.querySelectorAll(".cn-shot-tab").forEach((b) => {
+      b.setAttribute("aria-pressed", String(b.dataset.shot === shot));
+    });
+  };
+
+  const globalShotBtns = Array.from(document.querySelectorAll(".cn-shot-btn"));
+  globalShotBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const shot = btn.dataset.shot === "body" ? "body" : "face";
+      globalShotBtns.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      document.querySelectorAll(".cn-media").forEach((m) => setMediaShot(m, shot));
+    });
+  });
+
+  const lb = document.getElementById("cn-lightbox");
+  const lbTitle = document.getElementById("cn-lb-title");
+  const lbMeta = document.getElementById("cn-lb-meta");
+  const lbFace = document.getElementById("cn-lb-face");
+  const lbBody = document.getElementById("cn-lb-body");
+  const lbClose = document.getElementById("cn-lb-close");
+
+  document.addEventListener("click", (ev) => {
+    const tab = ev.target.closest(".cn-shot-tab");
+    if (tab) {
+      const media = tab.closest(".cn-media");
+      if (media) setMediaShot(media, tab.dataset.shot);
+      return;
+    }
+    const trigger = ev.target.closest(".cn-portrait-btn");
+    if (trigger && lb && typeof lb.showModal === "function") {
+      ev.preventDefault();
+      const media = trigger.closest(".cn-media");
+      if (!media) return;
+      if (lbTitle) lbTitle.textContent = media.dataset.name || "";
+      if (lbMeta) lbMeta.textContent = media.dataset.meta || "";
+      if (lbFace) {
+        lbFace.src = media.dataset.face || "";
+        lbFace.alt = `${media.dataset.name || ""} face close-up`.trim();
+      }
+      if (lbBody) {
+        lbBody.src = media.dataset.body || "";
+        lbBody.alt = `${media.dataset.name || ""} full body`.trim();
+      }
+      lb.showModal();
+    }
+  });
+
+  if (lb) {
+    if (lbClose) lbClose.addEventListener("click", () => lb.close());
+    lb.addEventListener("click", (ev) => {
+      if (ev.target === lb) lb.close();
+    });
   }
 
   // Type the boot log in once, unless the reader prefers less motion.
