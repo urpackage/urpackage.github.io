@@ -5,6 +5,8 @@ Run from the repo root:  python3 scripts/build_canon.py
 
 Reads   canon/characters.json   decks > groups > characters (edit this by hand)
         canon/template.html
+        assets/img/canon/<id>-face.webp  optional face close-up render (600x800)
+        assets/img/canon/<id>-body.webp  optional full-body render (600x800)
 Writes  canon.html        every character pre-rendered, so it reads without JS
         data/canon.json   flat index for scripts and AI tools
         canon.md          the whole index as one Markdown file (LLMs, grep)
@@ -63,11 +65,18 @@ def build() -> int:
                 seen.add(cid)
                 c["id"], c["n"] = cid, n
                 c["lore"] = LORE + quote_plus(re.sub(r"\s*\(.*?\)", "", c["name"]))
+                face_img = f"assets/img/canon/{cid}-face.webp"
+                body_img = f"assets/img/canon/{cid}-body.webp"
+                c["face_img"] = face_img if (ROOT / face_img).is_file() else ""
+                c["body_img"] = body_img if (ROOT / body_img).is_file() else ""
                 flat.append({
                     "id": cid, "name": c["name"], "game": c.get("game", ""), "deck": d["id"],
                     "group": g["title"], "status": c["status"], "note": c.get("note", ""),
                     "ported_in": [{"title": packs[p]["title"], "url": packs[p]["url"]} for p in c["packs"]],
                     "url": f"{SITE}/canon.html#{cid}", "lore": c["lore"],
+                    "image": f"{SITE}/{c['face_img']}" if c["face_img"] else (f"{SITE}/{c['body_img']}" if c["body_img"] else ""),
+                    "face_image": f"{SITE}/{c['face_img']}" if c["face_img"] else "",
+                    "body_image": f"{SITE}/{c['body_img']}" if c["body_img"] else "",
                 })
 
     # ---- canon.html
@@ -92,11 +101,28 @@ def build() -> int:
                     for p in c["packs"])
                 note = f'<p class="cn-note">{esc(c["note"])}</p>' if c.get("note") else ""
                 game = esc(c.get("game", ""))
+                pic = ""
+                if c["face_img"] and c["body_img"]:
+                    pic = (
+                        f'<div class="cn-media" data-shot="face" data-face="{c["face_img"]}" data-body="{c["body_img"]}" '
+                        f'data-name="{esc(c["name"])}" data-meta="{game} · {esc(g["title"])}">'
+                        f'<a class="cn-portrait-btn" href="{c["body_img"]}" aria-label="Inspect {esc(c["name"])} face and full body renders">'
+                        f'<img class="cn-portrait" src="{c["face_img"]}" alt="{esc(c["name"])} face close-up" width="600" height="800" loading="lazy" decoding="async">'
+                        f'</a>'
+                        f'<div class="cn-shot-tabs" role="group" aria-label="Shot view for {esc(c["name"])}">'
+                        f'<button type="button" class="cn-shot-tab" data-shot="face" aria-pressed="true">FACE</button>'
+                        f'<button type="button" class="cn-shot-tab" data-shot="body" aria-pressed="false">BODY</button>'
+                        f'</div></div>'
+                    )
+                elif c["face_img"] or c["body_img"]:
+                    only = c["face_img"] or c["body_img"]
+                    pic = f'<img class="cn-portrait" src="{only}" alt="{esc(c["name"])}" width="600" height="800" loading="lazy" decoding="async">'
                 body.append(
                     f'<article class="cn-entry hud-panel" id="{c["id"]}" data-deck="{d["id"]}" data-eng="{c["status"]}">'
                     f'<header class="cn-entry-head"><span class="cn-entry-no">#{c["n"]:03d}</span>'
                     f'<span class="cn-eng cn-st-{c["status"]}" title="{esc(tip)}">{label}</span>'
                     f'<a class="cn-permalink" href="#{c["id"]}" aria-label="Link to {esc(c["name"])}">#</a></header>'
+                    f'{pic}'
                     f'<h4 class="cn-entry-title">{esc(c["name"])}</h4>'
                     f'<p class="cn-meta">{game}<span aria-hidden="true"> · </span>{esc(g["title"])}</p>'
                     f'{note}'
