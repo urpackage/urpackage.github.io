@@ -18,7 +18,7 @@
 }
 .cn-hero-links a { color: var(--hud-teal); text-decoration: none; }
 .cn-hero-links a:hover { text-decoration: underline; }
-.hero-lead a { color: var(--gold-light); }
+.hero-lead a { color: var(--gold-hi-ink); }
 
 /* Boot readout */
 .cn-boot { padding: 0; overflow: hidden; }
@@ -30,7 +30,7 @@
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
-  color: var(--bg-obsidian);
+  color: #090808;
   background: linear-gradient(90deg, var(--gold), var(--gold-dark));
 }
 .cn-led {
@@ -59,7 +59,7 @@
   position: sticky;
   top: var(--cn-top, 72px);
   z-index: 40;
-  background: rgba(9, 8, 8, 0.92);
+  background: rgb(var(--c-obs) / 0.92);
   backdrop-filter: blur(8px);
   border-top: 1px solid var(--border-dim);
   border-bottom: 1px solid var(--border-dim);
@@ -78,14 +78,14 @@
   gap: 10px;
   padding: 0 12px;
   border: 1px solid var(--border-bright);
-  background: rgba(18, 14, 11, 0.96);
+  background: rgb(var(--c-panel) / 0.96);
   box-shadow: inset 0 0 18px rgba(255, 182, 28, 0.06);
 }
-.cn-search:focus-within { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(255, 182, 28, 0.25); }
+.cn-search:focus-within { border-color: var(--gold-ink); box-shadow: 0 0 0 2px rgba(255, 182, 28, 0.25); }
 .cn-prompt {
   font-family: var(--font-mono);
   font-weight: 700;
-  color: var(--gold);
+  color: var(--gold-ink);
   animation: cn-caret 1.1s steps(2, start) infinite;
 }
 @keyframes cn-caret { 50% { opacity: 0.35; } }
@@ -119,11 +119,11 @@
   border: 1px solid var(--border-dim);
   cursor: pointer;
 }
-.cn-chip:hover { color: var(--gold-light); border-color: var(--border-bright); }
+.cn-chip:hover { color: var(--gold-hi-ink); border-color: var(--border-bright); }
 .cn-chip[aria-pressed="true"] {
-  color: var(--bg-obsidian);
+  color: #090808;
   background: var(--gold);
-  border-color: var(--gold);
+  border-color: var(--gold-ink);
 }
 .cn-readout {
   margin: 0;
@@ -146,7 +146,7 @@
   font-family: var(--font-mono);
   font-size: 0.74rem;
   letter-spacing: 0.14em;
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 .cn-rail ol { list-style: none; margin: 8px 0 0; padding: 0; border-left: 1px solid var(--border-dim); }
 .cn-rail a {
@@ -160,7 +160,7 @@
   border-left: 2px solid transparent;
   margin-left: -1px;
 }
-.cn-rail a:hover, .cn-rail a.is-active { color: var(--text-main); border-left-color: var(--gold); background: rgba(255, 182, 28, 0.05); }
+.cn-rail a:hover, .cn-rail a.is-active { color: var(--text-main); border-left-color: var(--gold-ink); background: rgba(255, 182, 28, 0.05); }
 .cn-navname { font-size: 0.92rem; }
 .cn-navcount { font-family: var(--font-mono); font-size: 0.74rem; color: var(--hud-teal); }
 .cn-rail li.is-empty a { opacity: 0.35; }
@@ -183,7 +183,7 @@
   margin: 0 0 14px;
   font-family: var(--font-display);
   font-size: 1.25rem;
-  color: var(--gold-light);
+  color: var(--gold-hi-ink);
   letter-spacing: 0.02em;
 }
 .cn-group-intro { color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px; }
@@ -192,7 +192,7 @@
 
 .cn-entry { padding: 18px 22px 14px; margin-bottom: 18px; scroll-margin-top: calc(var(--cn-top, 72px) + var(--cn-bar, 66px) + 12px); }
 .cn-entry[hidden] { display: none; }
-.cn-entry:target { border-color: var(--hud-teal); box-shadow: 0 0 0 1px var(--hud-teal), 0 18px 42px rgba(0,0,0,0.45); }
+.cn-entry:target { border-color: var(--hud-teal); box-shadow: 0 0 0 1px var(--hud-teal), 0 18px 42px var(--panel-shadow); }
 .cn-entry-head {
   display: flex;
   flex-wrap: wrap;
@@ -203,7 +203,7 @@
   letter-spacing: 0.12em;
   color: var(--text-dim);
 }
-.cn-entry-no { color: var(--gold); margin-right: 4px; }
+.cn-entry-no { color: var(--gold-ink); margin-right: 4px; }
 .cn-eng {
   padding: 1px 7px;
   color: var(--hud-teal);
@@ -211,7 +211,7 @@
 }
 .cn-entry-head time { color: var(--text-dim); }
 .cn-permalink { margin-left: auto; color: var(--text-dim); text-decoration: none; font-size: 0.9rem; }
-.cn-permalink:hover { color: var(--gold); }
+.cn-permalink:hover { color: var(--gold-ink); }
 .cn-entry-title {
   margin: 8px 0 10px;
   font-family: var(--font-display);
@@ -222,9 +222,9 @@
 .cn-body p, .cn-body ul, .cn-body ol { margin: 0 0 12px; }
 .cn-body ul, .cn-body ol { padding-left: 1.2em; }
 .cn-body li { margin-bottom: 8px; }
-.cn-body li::marker { color: var(--gold); }
-.cn-body strong { color: var(--gold-light); }
-.cn-body h4 { font-family: var(--font-display); margin: 18px 0 8px; color: var(--gold); }
+.cn-body li::marker { color: var(--gold-ink); }
+.cn-body strong { color: var(--gold-hi-ink); }
+.cn-body h4 { font-family: var(--font-display); margin: 18px 0 8px; color: var(--gold-ink); }
 .cn-body a, .cn-deck-intro a { color: var(--hud-teal); }
 .cn-body code, .cn-deck-intro code {
   font-family: var(--font-mono);
@@ -239,7 +239,7 @@
 .cn-table { overflow-x: auto; margin: 0 0 14px; }
 .cn-table table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
 .cn-table th, .cn-table td { border: 1px solid var(--border-dim); padding: 7px 10px; text-align: left; vertical-align: top; }
-.cn-table th { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em; color: var(--gold); background: rgba(255, 182, 28, 0.06); }
+.cn-table th { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em; color: var(--gold-ink); background: rgba(255, 182, 28, 0.06); }
 .cn-entry-foot {
   margin-top: 8px;
   padding-top: 10px;
@@ -253,7 +253,7 @@
 mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1px; }
 .cn-empty {
   font-family: var(--font-mono);
-  color: var(--gold);
+  color: var(--gold-ink);
   padding: 28px;
   border: 1px dashed var(--border-bright);
 }
@@ -267,7 +267,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   .cn-rail { position: static; max-height: none; margin-bottom: 24px; }
   .cn-rail ol { display: flex; gap: 6px; overflow-x: auto; border-left: 0; padding-bottom: 6px; }
   .cn-rail a { grid-template-columns: auto auto auto; border: 1px solid var(--border-dim); white-space: nowrap; margin: 0; }
-  .cn-rail a:hover, .cn-rail a.is-active { border-color: var(--gold); }
+  .cn-rail a:hover, .cn-rail a.is-active { border-color: var(--gold-ink); }
 }
 @media (max-width: 760px) {
   .cn-hero { padding: 48px 0 32px; }
@@ -309,11 +309,11 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
 .cn-links dd { margin: 0; }
 .cn-links a { color: var(--hud-teal); text-decoration: none; }
 .cn-links a:hover { text-decoration: underline; }
-.cn-st-bonus { color: var(--gold-light); border-color: rgba(255, 222, 128, 0.45); }
+.cn-st-bonus { color: var(--gold-hi-ink); border-color: rgba(255, 222, 128, 0.45); }
 .cn-st-console { color: #9fb4ff; border-color: rgba(159, 180, 255, 0.45); }
-.cn-st-found { color: var(--bg-obsidian); background: var(--hud-teal); border-color: var(--hud-teal); }
+.cn-st-found { color: var(--on-teal); background: var(--hud-teal); border-color: var(--hud-teal); }
 .cn-st-npc { color: #e7a3ff; border-color: rgba(231, 163, 255, 0.45); }
-.cn-st-variant { color: var(--gold); border-color: var(--border-bright); }
+.cn-st-variant { color: var(--gold-ink); border-color: var(--border-bright); }
 @media (max-width: 760px) {
   .cn-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .cn-grid .cn-entry { padding: 12px 12px 10px; }
@@ -324,7 +324,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
 .cn-shot-switch {
   display: inline-flex;
   border: 1px solid var(--border-bright);
-  background: rgba(18, 14, 11, 0.96);
+  background: rgb(var(--c-panel) / 0.96);
 }
 .cn-shot-btn {
   font-family: var(--font-mono);
@@ -336,9 +336,9 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   border: 0;
   cursor: pointer;
 }
-.cn-shot-btn:hover { color: var(--gold-light); }
+.cn-shot-btn:hover { color: var(--gold-hi-ink); }
 .cn-shot-btn[aria-pressed="true"] {
-  color: var(--bg-obsidian);
+  color: #090808;
   background: var(--gold);
   font-weight: 700;
 }
@@ -368,12 +368,12 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   aspect-ratio: 3 / 4;
   object-fit: cover;
   background: #0d0f16;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgb(var(--c-ov) / 0.08);
   border-radius: 4px;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 .cn-portrait-btn:hover .cn-portrait {
-  border-color: var(--gold);
+  border-color: var(--gold-ink);
   transform: scale(1.015);
 }
 .cn-shot-tabs {
@@ -381,7 +381,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   top: 8px;
   left: 8px;
   display: inline-flex;
-  background: rgba(9, 8, 8, 0.84);
+  background: rgb(var(--c-obs) / 0.84);
   backdrop-filter: blur(4px);
   border: 1px solid rgba(255, 182, 28, 0.38);
   border-radius: 3px;
@@ -397,9 +397,9 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   color: var(--text-muted);
   cursor: pointer;
 }
-.cn-shot-tab:hover { color: var(--gold-light); }
+.cn-shot-tab:hover { color: var(--gold-hi-ink); }
 .cn-shot-tab[aria-pressed="true"] {
-  color: var(--bg-obsidian);
+  color: #090808;
   background: var(--gold);
   font-weight: 700;
 }
@@ -415,7 +415,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   box-shadow: 0 28px 80px rgba(0, 0, 0, 0.78);
 }
 .cn-lightbox::backdrop {
-  background: rgba(5, 5, 7, 0.84);
+  background: rgb(var(--c-deep) / 0.84);
   backdrop-filter: blur(4px);
 }
 .cn-lb-inner { padding: 18px 20px 20px; }
@@ -436,7 +436,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.45rem;
-  color: var(--gold-light);
+  color: var(--gold-hi-ink);
 }
 .cn-lb-meta {
   margin: 3px 0 0;
@@ -453,7 +453,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   color: var(--text-muted);
   cursor: pointer;
 }
-.cn-lb-close:hover { color: var(--gold); border-color: var(--gold); }
+.cn-lb-close:hover { color: var(--gold-ink); border-color: var(--gold-ink); }
 .cn-lb-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -467,7 +467,7 @@ mark.cn-hit { background: rgba(255, 182, 28, 0.32); color: inherit; padding: 0 1
   aspect-ratio: 3 / 4;
   object-fit: cover;
   background: #0d0f16;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgb(var(--c-ov) / 0.1);
   border-radius: 4px;
 }
 .cn-lb-fig figcaption {
