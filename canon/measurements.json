@@ -1,427 +1,612 @@
 {
  "ut99-blake": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-gorn": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-nickolai": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-whitman": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-boris": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-luthor": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-ramirez": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-graves": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-kragoth": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-malakai": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-necrotic": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-grail": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "ut99-malcom": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-othello": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-riker": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-drake": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-radkin": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-wraith": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-von": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-arkon": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-bruce": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-kregore": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-manwell": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-slain": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-brock": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-harlin": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-johnson": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-rankin": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-vector": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-matrix": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-tensor": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-ivana": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-nikita": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-anna": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-gromida": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-kyla": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-mariana": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-jayce": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-tanya": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-cryss": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-freylis": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-visse": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-malise": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-idina": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-portia": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "ut99-lauren": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-rylisa": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-sara": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-shyann": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-isis": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-risa": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-tasha": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-vixen": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-athena": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-cilia": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-sarena": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-tara": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-zanna": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-azure": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-aryss": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-annaka": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-olga": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-ryanna": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-cathode": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-fury": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-lilith": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "ut99-xan": {
   "triangles": 588,
-  "mesh": "UT99Chars_Boss.Boss"
+  "mesh": "UT99Chars_Boss.Boss",
+  "pc_triangles": 582,
+  "ps2_triangles": 1444
  },
  "ut99-berserker": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-dominator": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-guardian": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-baetal": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-pharoh": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-skrilax": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-firewall": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-disconnect": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-priest": {
   "triangles": 570,
-  "mesh": "UT99Chars_Nali.Nali"
+  "mesh": "UT99Chars_Nali.Nali",
+  "pc_triangles": 570
  },
  "ut99-ouboudah": {
   "triangles": 570,
-  "mesh": "UT99Chars_Nali.Nali"
+  "mesh": "UT99Chars_Nali.Nali",
+  "pc_triangles": 570
  },
  "ut99-warcow": {
   "triangles": 598,
-  "mesh": "UT99Chars_WarCow.WarCow"
+  "mesh": "UT99Chars_WarCow.WarCow",
+  "pc_triangles": 598
  },
  "ut99-atomiccow": {
   "triangles": 598,
-  "mesh": "UT99Chars_WarCow.WarCow"
+  "mesh": "UT99Chars_WarCow.WarCow",
+  "pc_triangles": 598
  },
  "ut99-xan-mark-ii": {
   "triangles": 1444,
-  "mesh": "UT99Chars_Xan.Xan"
+  "mesh": "UT99Chars_Xan.Xan",
+  "ps2_triangles": 1444
  },
  "ut99-warboss": {
   "triangles": 1530,
-  "mesh": "UT99Chars_WarBoss.WarBoss"
+  "mesh": "UT99Chars_WarBoss.WarBoss",
+  "ps2_triangles": 1530
  },
  "ut99-damien": {
   "triangles": 935,
-  "mesh": "UT99Chars_Kane.Kane"
+  "mesh": "UT99Chars_Kane.Kane",
+  "ps2_triangles": 935
  },
  "ut99-dominator-ps2": {
   "triangles": 2009,
-  "mesh": "UT99Chars_SkaarjBoss.SkaarjBoss"
+  "mesh": "UT99Chars_SkaarjBoss.SkaarjBoss",
+  "ps2_triangles": 2009
  },
  "ut99-throk": {
   "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "mesh": "UT99Chars_Skaarj.Skaarj",
+  "pc_triangles": 838,
+  "ps2_triangles": 1012
  },
  "ut99-thunder": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-rampage": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "ut99-ivan": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "unreal-gina": {
   "triangles": 556,
-  "mesh": "UT99Chars_FemaleOne.FemaleOne"
+  "mesh": "UT99Chars_FemaleOne.FemaleOne",
+  "pc_triangles": 556
  },
  "unreal-drace": {
   "triangles": 556,
-  "mesh": "UT99Chars_FemaleOne.FemaleOne"
+  "mesh": "UT99Chars_FemaleOne.FemaleOne",
+  "pc_triangles": 556
  },
  "unreal-nikita-unreal": {
   "triangles": 556,
-  "mesh": "UT99Chars_FemaleOne.FemaleOne"
+  "mesh": "UT99Chars_FemaleOne.FemaleOne",
+  "pc_triangles": 556
  },
  "unreal-raquel": {
   "triangles": 556,
-  "mesh": "UT99Chars_FemaleOne.FemaleOne"
+  "mesh": "UT99Chars_FemaleOne.FemaleOne",
+  "pc_triangles": 556
  },
  "unreal-tamika": {
   "triangles": 556,
-  "mesh": "UT99Chars_FemaleOne.FemaleOne"
+  "mesh": "UT99Chars_FemaleOne.FemaleOne",
+  "pc_triangles": 556
  },
  "unreal-dimitra": {
   "triangles": 532,
-  "mesh": "UT99Chars_FemaleTwo.FemaleTwo"
+  "mesh": "UT99Chars_FemaleTwo.FemaleTwo",
+  "pc_triangles": 532
  },
  "unreal-katryn": {
   "triangles": 532,
-  "mesh": "UT99Chars_FemaleTwo.FemaleTwo"
+  "mesh": "UT99Chars_FemaleTwo.FemaleTwo",
+  "pc_triangles": 532
  },
  "unreal-sonya": {
   "triangles": 532,
-  "mesh": "UT99Chars_FemaleTwo.FemaleTwo"
+  "mesh": "UT99Chars_FemaleTwo.FemaleTwo",
+  "pc_triangles": 532
  },
  "unreal-carter": {
   "triangles": 501,
-  "mesh": "UT99Chars_MaleOne.MaleOne"
+  "mesh": "UT99Chars_MaleOne.MaleOne",
+  "pc_triangles": 501
  },
  "unreal-kurgan": {
   "triangles": 501,
-  "mesh": "UT99Chars_MaleOne.MaleOne"
+  "mesh": "UT99Chars_MaleOne.MaleOne",
+  "pc_triangles": 501
  },
  "unreal-ash": {
   "triangles": 532,
-  "mesh": "UT99Chars_MaleTwo.MaleTwo"
+  "mesh": "UT99Chars_MaleTwo.MaleTwo",
+  "pc_triangles": 532
  },
  "unreal-ivan-unreal": {
   "triangles": 532,
-  "mesh": "UT99Chars_MaleTwo.MaleTwo"
+  "mesh": "UT99Chars_MaleTwo.MaleTwo",
+  "pc_triangles": 532
  },
  "unreal-kristoph": {
   "triangles": 532,
-  "mesh": "UT99Chars_MaleTwo.MaleTwo"
+  "mesh": "UT99Chars_MaleTwo.MaleTwo",
+  "pc_triangles": 532
  },
  "unreal-bane": {
   "triangles": 528,
-  "mesh": "UT99Chars_MaleThree.MaleThree"
+  "mesh": "UT99Chars_MaleThree.MaleThree",
+  "pc_triangles": 528
  },
  "unreal-dante": {
   "triangles": 528,
-  "mesh": "UT99Chars_MaleThree.MaleThree"
+  "mesh": "UT99Chars_MaleThree.MaleThree",
+  "pc_triangles": 528
  },
  "unreal-dregor": {
   "triangles": 528,
-  "mesh": "UT99Chars_MaleThree.MaleThree"
+  "mesh": "UT99Chars_MaleThree.MaleThree",
+  "pc_triangles": 528
  },
  "unreal-krige": {
   "triangles": 528,
-  "mesh": "UT99Chars_MaleThree.MaleThree"
+  "mesh": "UT99Chars_MaleThree.MaleThree",
+  "pc_triangles": 528
  },
  "unreal-skaarj-trooper": {
   "triangles": 440,
-  "mesh": "UT99Chars_SkaarjTrooper.SkaarjTrooper"
+  "mesh": "UT99Chars_SkaarjTrooper.SkaarjTrooper",
+  "pc_triangles": 440
  },
  "unreal-nali-player": {
   "triangles": 570,
-  "mesh": "UT99Chars_NaliPlayer.NaliPlayer"
+  "mesh": "UT99Chars_NaliPlayer.NaliPlayer",
+  "pc_triangles": 570
  },
  "uc1-hebeny": {
   "triangles": 2554,
@@ -877,15 +1062,19 @@
  },
  "crossover-xan-mark-i": {
   "triangles": 588,
-  "mesh": "UT99Chars_Boss.Boss"
+  "mesh": "UT99Chars_Boss.Boss",
+  "pc_triangles": 582,
+  "ps2_triangles": 1444
  },
  "crossover-xan-mark-ii": {
   "triangles": 1444,
-  "mesh": "UT99Chars_Xan.Xan"
+  "mesh": "UT99Chars_Xan.Xan",
+  "ps2_triangles": 1444
  },
  "crossover-warboss": {
   "triangles": 1530,
-  "mesh": "UT99Chars_WarBoss.WarBoss"
+  "mesh": "UT99Chars_WarBoss.WarBoss",
+  "ps2_triangles": 1530
  },
  "crossover-cathode": {
   "triangles": 2528,
@@ -905,342 +1094,457 @@
  },
  "preview-ravenretro": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-soldierv21": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-kregorebeta": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-manwellbeta": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-slainbeta": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-harlinbeta": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-malcombeta": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-othellobeta": {
   "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "mesh": "UT99Chars_Soldier.Soldier",
+  "pc_triangles": 595,
+  "ps2_triangles": 973
  },
  "preview-gothbeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-dacomabeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-blakeearlybeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-gornearlybeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-nickolaiearlybeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-borisbeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-luthorbeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-ramirezbeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-kragothbeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-malakaibeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-commandov21": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-blakebeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-gornbeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-nickolaibeta": {
   "triangles": 968,
-  "mesh": "UT99Chars_Commando.Commando"
+  "mesh": "UT99Chars_Commando.Commando",
+  "pc_triangles": 642,
+  "ps2_triangles": 968
  },
  "preview-annabeta": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-ivanabeta": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-gromidabeta": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-purplebabe": {
   "triangles": 993,
-  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier"
+  "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+  "pc_triangles": 599,
+  "ps2_triangles": 993
  },
  "preview-gothfem1": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-gothfem2": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-gothfem3": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-dacomafem": {
   "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+  "pc_triangles": 674,
+  "ps2_triangles": 972
  },
  "preview-skaarjwarriorps2": {
   "triangles": 1003,
-  "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj"
+  "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj",
+  "ps2_triangles": 1003
  },
  "preview-pitfighterps2": {
   "triangles": 1003,
-  "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj"
+  "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj",
+  "ps2_triangles": 1003
  },
  "preview-cyborgskaarjps2": {
   "triangles": 1003,
-  "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj"
+  "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj",
+  "ps2_triangles": 1003
  },
  "preview-femaleps2": {
   "triangles": 969,
-  "mesh": "UT99Chars_FemalePS2.FemalePS2"
+  "mesh": "UT99Chars_FemalePS2.FemalePS2",
+  "ps2_triangles": 969
  },
  "preview-warbossps2": {
   "triangles": 1530,
-  "mesh": "UT99Chars_WarBoss.WarBoss"
+  "mesh": "UT99Chars_WarBoss.WarBoss",
+  "ps2_triangles": 1530
  },
  "preview-brandon": {
   "triangles": 528,
-  "mesh": "UT99Chars_MaleThree.MaleThree"
+  "mesh": "UT99Chars_MaleThree.MaleThree",
+  "pc_triangles": 528
  },
  "preview-spacemarine": {
   "triangles": 826,
-  "mesh": "UT99Chars_SpaceMarine.SpaceMarine"
+  "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+  "pc_triangles": 826
  },
  "preview-spacemarinearctic": {
   "triangles": 826,
-  "mesh": "UT99Chars_SpaceMarine.SpaceMarine"
+  "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+  "pc_triangles": 826
  },
  "preview-spacemarinedesert": {
   "triangles": 826,
-  "mesh": "UT99Chars_SpaceMarine.SpaceMarine"
+  "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+  "pc_triangles": 826
  },
  "preview-spacemarinejungle": {
   "triangles": 826,
-  "mesh": "UT99Chars_SpaceMarine.SpaceMarine"
+  "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+  "pc_triangles": 826
  },
  "preview-womanalpha": {
   "triangles": 394,
-  "mesh": "UT99Chars_WomanAlpha.WomanAlpha"
+  "mesh": "UT99Chars_WomanAlpha.WomanAlpha",
+  "pc_triangles": 394
  },
  "preview-bigmanalpha": {
   "triangles": 454,
-  "mesh": "UT99Chars_BigManAlpha.BigManAlpha"
+  "mesh": "UT99Chars_BigManAlpha.BigManAlpha",
+  "pc_triangles": 454
  },
  "preview-skaarjalpha": {
   "triangles": 672,
-  "mesh": "UT99Chars_SkaarjAlpha.SkaarjAlpha"
+  "mesh": "UT99Chars_SkaarjAlpha.SkaarjAlpha",
+  "pc_triangles": 672
  },
  "ps2-krath": {
   "mesh": "UT99Chars_GothSoldier.GothSoldier",
-  "triangles": 1114
+  "triangles": 1114,
+  "ps2_triangles": 1114
  },
  "ps2-malakai": {
   "mesh": "UT99Chars_GothSoldier.GothSoldier",
-  "triangles": 1114
+  "triangles": 1114,
+  "ps2_triangles": 1114
  },
  "ps2-necroth": {
   "mesh": "UT99Chars_GothSoldier.GothSoldier",
-  "triangles": 1114
+  "triangles": 1114,
+  "ps2_triangles": 1114
  },
  "ps2-grail": {
   "mesh": "UT99Chars_GothSoldier.GothSoldier",
-  "triangles": 1114
+  "triangles": 1114,
+  "ps2_triangles": 1114
  },
  "ps2-boris": {
   "mesh": "UT99Chars_HvyCommando.HvyCommando",
-  "triangles": 1040
+  "triangles": 1040,
+  "ps2_triangles": 1040
  },
  "ps2-ramirez": {
   "mesh": "UT99Chars_HvyCommando.HvyCommando",
-  "triangles": 1040
+  "triangles": 1040,
+  "ps2_triangles": 1040
  },
  "ps2-slain": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-manwell": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-saul": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-bruce": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-arkon": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-rolph": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-arnold": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-lugar": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-cilia": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-tara": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-ada": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-nikita": {
   "mesh": "UT99Chars_FCommNew.FCommNew",
-  "triangles": 1023
+  "triangles": 1023,
+  "ps2_triangles": 1023
  },
  "ps2-anna": {
   "mesh": "UT99Chars_FCommNew.FCommNew",
-  "triangles": 1023
+  "triangles": 1023,
+  "ps2_triangles": 1023
  },
  "ps2-iyrash": {
   "mesh": "UT99Chars_FCommNew.FCommNew",
-  "triangles": 1023
+  "triangles": 1023,
+  "ps2_triangles": 1023
  },
  "ps2-vector": {
   "mesh": "UT99Chars_WarMachine.WarMachine",
-  "triangles": 1091
+  "triangles": 1091,
+  "ps2_triangles": 1091
  },
  "ps2-tensor": {
   "mesh": "UT99Chars_WarMachine.WarMachine",
-  "triangles": 1091
+  "triangles": 1091,
+  "ps2_triangles": 1091
  },
  "ps2-matrix": {
   "mesh": "UT99Chars_WarMachine.WarMachine",
-  "triangles": 1091
+  "triangles": 1091,
+  "ps2_triangles": 1091
  },
  "ps2-silicon": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-divisor": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-cathode": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-function": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-enigma": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-fuego": {
   "mesh": "UT99Chars_HvyCommando.HvyCommando",
-  "triangles": 1040
+  "triangles": 1040,
+  "ps2_triangles": 1040
  },
  "ps2-calameth": {
   "mesh": "UT99Chars_HvyCommando.HvyCommando",
-  "triangles": 1040
+  "triangles": 1040,
+  "ps2_triangles": 1040
  },
  "ps2-annaka": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-archon": {
   "mesh": "UT99Chars_HvyCommando.HvyCommando",
-  "triangles": 1040
+  "triangles": 1040,
+  "ps2_triangles": 1040
  },
  "ps2-raven": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-cadaver": {
   "mesh": "UT99Chars_GothSoldier.GothSoldier",
-  "triangles": 1114
+  "triangles": 1114,
+  "ps2_triangles": 1114
  },
  "ps2-darhl": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-gilfred": {
   "mesh": "UT99Chars_HvyCommando.HvyCommando",
-  "triangles": 1040
+  "triangles": 1040,
+  "ps2_triangles": 1040
  },
  "ps2-tajheri": {
   "mesh": "UT99Chars_FCommNew.FCommNew",
-  "triangles": 1023
+  "triangles": 1023,
+  "ps2_triangles": 1023
  },
  "ps2-arys": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-loque": {
   "mesh": "UT99Chars_GothSoldier.GothSoldier",
-  "triangles": 1114
+  "triangles": 1114,
+  "ps2_triangles": 1114
  },
  "ps2-botanika": {
   "mesh": "UT99Chars_RawSoldier.RawSoldier",
-  "triangles": 1187
+  "triangles": 1187,
+  "ps2_triangles": 1187
  },
  "ps2-dovienya": {
   "mesh": "UT99Chars_BigGirl.BigGirl",
-  "triangles": 969
+  "triangles": 969,
+  "ps2_triangles": 969
  },
  "ps2-silicon-ladder": {
   "mesh": "UT99Chars_WarMachine.WarMachine",
-  "triangles": 1091
+  "triangles": 1091,
+  "ps2_triangles": 1091
  }
 }

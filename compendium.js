@@ -126,8 +126,11 @@
     const facts = element('dl', '');
     const fact = (label, value) => facts.append(element('dt',label),element('dd',value));
     fact('Pack',row.pack);
-    if (!showIcon && row.triangles) fact('Triangles',row.triangles.toLocaleString());
-    if (!showIcon && row.rig !== 'Unverified') fact(row.kind === 'Canon' ? 'Original animation' : 'Animation',row.rig);
+    if (!showIcon && (row.pcTriangles || row.ps2Triangles)) {
+      if (row.pcTriangles) fact('PC triangles',row.pcTriangles.toLocaleString());
+      if (row.ps2Triangles) fact('PS2 triangles',row.ps2Triangles.toLocaleString());
+    } else if (!showIcon && row.triangles) fact('Triangles',row.triangles.toLocaleString());
+    if (!showIcon && row.rig !== 'Unverified') fact(row.kind === 'Canon' ? 'Original animation' : 'Animation',row.anim || row.rig);
     info.append(facts);
     const details = element('details','');
     details.append(element('summary','Source details'));

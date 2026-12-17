@@ -14,6 +14,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-blake",
    "name": "Blake",
    "game": "Unreal Tournament (1999)",
@@ -21,7 +23,7 @@
    "group": "Male Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -38,6 +40,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-gorn",
    "name": "Gorn",
    "game": "Unreal Tournament (1999)",
@@ -45,7 +49,7 @@
    "group": "Male Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -62,6 +66,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-nickolai",
    "name": "Nickolai",
    "game": "Unreal Tournament (1999)",
@@ -69,7 +75,7 @@
    "group": "Male Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -86,6 +92,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-whitman",
    "name": "Whitman",
    "game": "Unreal Tournament (1999)",
@@ -93,7 +101,7 @@
    "group": "Male Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -110,6 +118,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-boris",
    "name": "Boris",
    "game": "Unreal Tournament (1999)",
@@ -117,7 +127,7 @@
    "group": "Male Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -134,6 +144,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-luthor",
    "name": "Luthor",
    "game": "Unreal Tournament (1999)",
@@ -141,7 +153,7 @@
    "group": "Male Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -158,6 +170,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-ramirez",
    "name": "Ramirez",
    "game": "Unreal Tournament (1999)",
@@ -165,7 +179,7 @@
    "group": "Male Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -182,6 +196,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-graves",
    "name": "Graves",
    "game": "Unreal Tournament (1999)",
@@ -189,7 +205,7 @@
    "group": "Male Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -206,6 +222,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-kragoth",
    "name": "Kragoth",
    "game": "Unreal Tournament (1999)",
@@ -213,7 +231,7 @@
    "group": "Male Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -230,6 +248,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-malakai",
    "name": "Malakai",
    "game": "Unreal Tournament (1999)",
@@ -237,7 +257,7 @@
    "group": "Male Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -254,6 +274,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-necrotic",
    "name": "Necrotic",
    "game": "Unreal Tournament (1999)",
@@ -261,7 +283,7 @@
    "group": "Male Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -278,6 +300,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "ut99-grail",
    "name": "Grail",
    "game": "Unreal Tournament (1999)",
@@ -285,7 +309,7 @@
    "group": "Male Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -302,6 +326,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-malcom",
    "name": "Malcom",
    "game": "Unreal Tournament (1999)",
@@ -309,7 +335,7 @@
    "group": "Male Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -326,6 +352,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-othello",
    "name": "Othello",
    "game": "Unreal Tournament (1999)",
@@ -333,7 +361,7 @@
    "group": "Male Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -350,6 +378,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-riker",
    "name": "Riker",
    "game": "Unreal Tournament (1999)",
@@ -357,7 +387,7 @@
    "group": "Male Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -374,6 +404,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-drake",
    "name": "Drake",
    "game": "Unreal Tournament (1999)",
@@ -381,7 +413,7 @@
    "group": "Male Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -398,6 +430,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-radkin",
    "name": "Radkin",
    "game": "Unreal Tournament (1999)",
@@ -405,7 +439,7 @@
    "group": "Male Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -422,6 +456,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-wraith",
    "name": "Wraith",
    "game": "Unreal Tournament (1999)",
@@ -429,7 +465,7 @@
    "group": "Male Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -446,6 +482,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-von",
    "name": "Von",
    "game": "Unreal Tournament (1999)",
@@ -453,7 +491,7 @@
    "group": "Male Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -470,6 +508,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-arkon",
    "name": "Arkon",
    "game": "Unreal Tournament (1999)",
@@ -477,7 +517,7 @@
    "group": "Male Soldier: Raw Steel",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -494,6 +534,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-bruce",
    "name": "Bruce",
    "game": "Unreal Tournament (1999)",
@@ -501,7 +543,7 @@
    "group": "Male Soldier: Raw Steel",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -518,6 +560,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-kregore",
    "name": "Kregore",
    "game": "Unreal Tournament (1999)",
@@ -525,7 +569,7 @@
    "group": "Male Soldier: Raw Steel",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -542,6 +586,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-manwell",
    "name": "Manwell",
    "game": "Unreal Tournament (1999)",
@@ -549,7 +595,7 @@
    "group": "Male Soldier: Raw Steel",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -566,6 +612,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-slain",
    "name": "Slain",
    "game": "Unreal Tournament (1999)",
@@ -573,7 +621,7 @@
    "group": "Male Soldier: Raw Steel",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -590,6 +638,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-brock",
    "name": "Brock",
    "game": "Unreal Tournament (1999)",
@@ -597,7 +647,7 @@
    "group": "Male Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -614,6 +664,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-harlin",
    "name": "Harlin",
    "game": "Unreal Tournament (1999)",
@@ -621,7 +673,7 @@
    "group": "Male Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -638,6 +690,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-johnson",
    "name": "Johnson",
    "game": "Unreal Tournament (1999)",
@@ -645,7 +699,7 @@
    "group": "Male Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -662,6 +716,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-rankin",
    "name": "Rankin",
    "game": "Unreal Tournament (1999)",
@@ -669,7 +725,7 @@
    "group": "Male Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -686,6 +742,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-vector",
    "name": "Vector",
    "game": "Unreal Tournament (1999)",
@@ -693,7 +751,7 @@
    "group": "Male Soldier: War Machine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -710,6 +768,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-matrix",
    "name": "Matrix",
    "game": "Unreal Tournament (1999)",
@@ -717,7 +777,7 @@
    "group": "Male Soldier: War Machine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -734,6 +794,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-tensor",
    "name": "Tensor",
    "game": "Unreal Tournament (1999)",
@@ -741,7 +803,7 @@
    "group": "Male Soldier: War Machine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -758,6 +820,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-ivana",
    "name": "Ivana",
    "game": "Unreal Tournament (1999)",
@@ -765,7 +829,7 @@
    "group": "Female Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -782,6 +846,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-nikita",
    "name": "Nikita",
    "game": "Unreal Tournament (1999)",
@@ -789,7 +855,7 @@
    "group": "Female Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -806,6 +872,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-anna",
    "name": "Anna",
    "game": "Unreal Tournament (1999)",
@@ -813,7 +881,7 @@
    "group": "Female Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -830,6 +898,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-gromida",
    "name": "Gromida",
    "game": "Unreal Tournament (1999)",
@@ -837,7 +907,7 @@
    "group": "Female Commando: Commando",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -854,6 +924,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-kyla",
    "name": "Kyla",
    "game": "Unreal Tournament (1999)",
@@ -861,7 +933,7 @@
    "group": "Female Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -878,6 +950,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-mariana",
    "name": "Mariana",
    "game": "Unreal Tournament (1999)",
@@ -885,7 +959,7 @@
    "group": "Female Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -902,6 +976,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-jayce",
    "name": "Jayce",
    "game": "Unreal Tournament (1999)",
@@ -909,7 +985,7 @@
    "group": "Female Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -926,6 +1002,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-tanya",
    "name": "Tanya",
    "game": "Unreal Tournament (1999)",
@@ -933,7 +1011,7 @@
    "group": "Female Commando: Mercenary",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -950,6 +1028,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-cryss",
    "name": "Cryss",
    "game": "Unreal Tournament (1999)",
@@ -957,7 +1037,7 @@
    "group": "Female Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -974,6 +1054,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-freylis",
    "name": "Freylis",
    "game": "Unreal Tournament (1999)",
@@ -981,7 +1063,7 @@
    "group": "Female Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -998,6 +1080,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-visse",
    "name": "Visse",
    "game": "Unreal Tournament (1999)",
@@ -1005,7 +1089,7 @@
    "group": "Female Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1022,6 +1106,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-malise",
    "name": "Malise",
    "game": "Unreal Tournament (1999)",
@@ -1029,7 +1115,7 @@
    "group": "Female Commando: Necris",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1046,6 +1132,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-idina",
    "name": "Idina",
    "game": "Unreal Tournament (1999)",
@@ -1053,7 +1141,7 @@
    "group": "Female Commando: Aphex",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1070,6 +1158,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "ut99-portia",
    "name": "Portia",
    "game": "Unreal Tournament (1999)",
@@ -1077,7 +1167,7 @@
    "group": "Female Commando: Aphex",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1094,6 +1184,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-lauren",
    "name": "Lauren",
    "game": "Unreal Tournament (1999)",
@@ -1101,7 +1193,7 @@
    "group": "Female Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1118,6 +1210,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-rylisa",
    "name": "Rylisa",
    "game": "Unreal Tournament (1999)",
@@ -1125,7 +1219,7 @@
    "group": "Female Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1142,6 +1236,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-sara",
    "name": "Sara",
    "game": "Unreal Tournament (1999)",
@@ -1149,7 +1245,7 @@
    "group": "Female Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1166,6 +1262,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-shyann",
    "name": "Shyann",
    "game": "Unreal Tournament (1999)",
@@ -1173,7 +1271,7 @@
    "group": "Female Soldier: Soldier",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1190,6 +1288,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-isis",
    "name": "Isis",
    "game": "Unreal Tournament (1999)",
@@ -1197,7 +1297,7 @@
    "group": "Female Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1214,6 +1314,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-risa",
    "name": "Risa",
    "game": "Unreal Tournament (1999)",
@@ -1221,7 +1323,7 @@
    "group": "Female Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1238,6 +1340,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-tasha",
    "name": "Tasha",
    "game": "Unreal Tournament (1999)",
@@ -1245,7 +1349,7 @@
    "group": "Female Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1262,6 +1366,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-vixen",
    "name": "Vixen",
    "game": "Unreal Tournament (1999)",
@@ -1269,7 +1375,7 @@
    "group": "Female Soldier: Metal Guard",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1286,6 +1392,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-athena",
    "name": "Athena",
    "game": "Unreal Tournament (1999)",
@@ -1293,7 +1401,7 @@
    "group": "Female Soldier: Venom",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1310,6 +1418,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-cilia",
    "name": "Cilia",
    "game": "Unreal Tournament (1999)",
@@ -1317,7 +1427,7 @@
    "group": "Female Soldier: Venom",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1334,6 +1444,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-sarena",
    "name": "Sarena",
    "game": "Unreal Tournament (1999)",
@@ -1341,7 +1453,7 @@
    "group": "Female Soldier: Venom",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1358,6 +1470,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-tara",
    "name": "Tara",
    "game": "Unreal Tournament (1999)",
@@ -1365,7 +1479,7 @@
    "group": "Female Soldier: Venom",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1382,6 +1496,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-zanna",
    "name": "Zanna",
    "game": "Unreal Tournament (1999)",
@@ -1389,7 +1505,7 @@
    "group": "Female Soldier: Venom",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1406,6 +1522,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-azure",
    "name": "Azure",
    "game": "Unreal Tournament (1999)",
@@ -1413,7 +1531,7 @@
    "group": "Female Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1430,6 +1548,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-aryss",
    "name": "Aryss",
    "game": "Unreal Tournament (1999)",
@@ -1437,7 +1557,7 @@
    "group": "Female Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1454,6 +1574,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-annaka",
    "name": "Annaka",
    "game": "Unreal Tournament (1999)",
@@ -1461,7 +1583,7 @@
    "group": "Female Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1478,6 +1600,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-olga",
    "name": "Olga",
    "game": "Unreal Tournament (1999)",
@@ -1485,7 +1609,7 @@
    "group": "Female Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1502,6 +1626,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-ryanna",
    "name": "Ryanna",
    "game": "Unreal Tournament (1999)",
@@ -1509,7 +1635,7 @@
    "group": "Female Soldier: Marine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1526,6 +1652,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-cathode",
    "name": "Cathode",
    "game": "Unreal Tournament (1999)",
@@ -1533,7 +1661,7 @@
    "group": "Female Soldier: War Machine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1550,6 +1678,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-fury",
    "name": "Fury",
    "game": "Unreal Tournament (1999)",
@@ -1557,7 +1687,7 @@
    "group": "Female Soldier: War Machine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1574,6 +1704,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "ut99-lilith",
    "name": "Lilith",
    "game": "Unreal Tournament (1999)",
@@ -1581,7 +1713,7 @@
    "group": "Female Soldier: War Machine",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1598,6 +1730,8 @@
   {
    "triangles": 588,
    "mesh": "UT99Chars_Boss.Boss",
+   "pc_triangles": 582,
+   "ps2_triangles": 1444,
    "id": "ut99-xan",
    "name": "Xan",
    "game": "Unreal Tournament (1999)",
@@ -1605,7 +1739,7 @@
    "group": "Boss",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1622,6 +1756,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-berserker",
    "name": "Berserker",
    "game": "Unreal Tournament (1999)",
@@ -1629,7 +1765,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1646,6 +1782,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-dominator",
    "name": "Dominator",
    "game": "Unreal Tournament (1999)",
@@ -1653,7 +1791,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1670,6 +1808,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-guardian",
    "name": "Guardian",
    "game": "Unreal Tournament (1999)",
@@ -1677,7 +1817,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1694,6 +1834,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-baetal",
    "name": "Baetal",
    "game": "Unreal Tournament (1999)",
@@ -1701,7 +1843,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1718,6 +1860,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-pharoh",
    "name": "Pharoh",
    "game": "Unreal Tournament (1999)",
@@ -1725,7 +1869,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1742,6 +1886,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-skrilax",
    "name": "Skrilax",
    "game": "Unreal Tournament (1999)",
@@ -1749,7 +1895,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1766,6 +1912,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-firewall",
    "name": "Firewall",
    "game": "Unreal Tournament (1999)",
@@ -1773,7 +1921,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1790,6 +1938,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-disconnect",
    "name": "Disconnect",
    "game": "Unreal Tournament (1999)",
@@ -1797,7 +1947,7 @@
    "group": "Skaarj Hybrid",
    "status": "shipped",
    "note": "",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -1814,6 +1964,7 @@
   {
    "triangles": 570,
    "mesh": "UT99Chars_Nali.Nali",
+   "pc_triangles": 570,
    "id": "ut99-priest",
    "name": "Priest",
    "game": "Unreal Tournament (1999)",
@@ -1838,6 +1989,7 @@
   {
    "triangles": 570,
    "mesh": "UT99Chars_Nali.Nali",
+   "pc_triangles": 570,
    "id": "ut99-ouboudah",
    "name": "Ouboudah",
    "game": "Unreal Tournament (1999)",
@@ -1862,6 +2014,7 @@
   {
    "triangles": 598,
    "mesh": "UT99Chars_WarCow.WarCow",
+   "pc_triangles": 598,
    "id": "ut99-warcow",
    "name": "WarCow",
    "game": "Unreal Tournament (1999)",
@@ -1886,6 +2039,7 @@
   {
    "triangles": 598,
    "mesh": "UT99Chars_WarCow.WarCow",
+   "pc_triangles": 598,
    "id": "ut99-atomiccow",
    "name": "AtomicCow",
    "game": "Unreal Tournament (1999)",
@@ -1910,6 +2064,7 @@
   {
    "triangles": 1444,
    "mesh": "UT99Chars_Xan.Xan",
+   "ps2_triangles": 1444,
    "id": "ut99-xan-mark-ii",
    "name": "Xan Mark II",
    "game": "Unreal Tournament (1999)",
@@ -1934,6 +2089,7 @@
   {
    "triangles": 1530,
    "mesh": "UT99Chars_WarBoss.WarBoss",
+   "ps2_triangles": 1530,
    "id": "ut99-warboss",
    "name": "WarBoss",
    "game": "Unreal Tournament (1999)",
@@ -1958,6 +2114,7 @@
   {
    "triangles": 935,
    "mesh": "UT99Chars_Kane.Kane",
+   "ps2_triangles": 935,
    "id": "ut99-damien",
    "name": "Damien",
    "game": "Unreal Tournament (1999)",
@@ -1982,6 +2139,7 @@
   {
    "triangles": 2009,
    "mesh": "UT99Chars_SkaarjBoss.SkaarjBoss",
+   "ps2_triangles": 2009,
    "id": "ut99-dominator-ps2",
    "name": "Dominator (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2006,6 +2164,8 @@
   {
    "triangles": 1012,
    "mesh": "UT99Chars_Skaarj.Skaarj",
+   "pc_triangles": 838,
+   "ps2_triangles": 1012,
    "id": "ut99-throk",
    "name": "Throk",
    "game": "Unreal Tournament (1999)",
@@ -2030,6 +2190,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-thunder",
    "name": "Thunder",
    "game": "Unreal Tournament (1999)",
@@ -2054,6 +2216,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-rampage",
    "name": "Rampage",
    "game": "Unreal Tournament (1999)",
@@ -2061,7 +2225,7 @@
    "group": "Console only",
    "status": "console",
    "note": "Dreamcast War Machine character with his own taunts. PS2 DM-Flux uses the WarBoss class for the same name.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (Dreamcast)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -2078,6 +2242,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "ut99-ivan",
    "name": "Ivan",
    "game": "Unreal Tournament (1999)",
@@ -2085,7 +2251,7 @@
    "group": "Found in the files",
    "status": "found",
    "note": "Unused Metal Guard face in the PC files.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "ported_in": [
     {
      "title": "Unreal Tournament (1999) Roster",
@@ -2140,6 +2306,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-ada",
    "name": "Ada (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2164,6 +2331,7 @@
   {
    "triangles": 1023,
    "mesh": "UT99Chars_FCommNew.FCommNew",
+   "ps2_triangles": 1023,
    "id": "ps2-anna",
    "name": "Anna (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2188,6 +2356,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-annaka",
    "name": "Annaka (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2212,6 +2381,7 @@
   {
    "triangles": 1040,
    "mesh": "UT99Chars_HvyCommando.HvyCommando",
+   "ps2_triangles": 1040,
    "id": "ps2-archon",
    "name": "Archon (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2236,6 +2406,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-arkon",
    "name": "Arkon (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2260,6 +2431,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-arnold",
    "name": "Arnold (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2284,6 +2456,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-arys",
    "name": "Arys (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2308,6 +2481,7 @@
   {
    "triangles": 1040,
    "mesh": "UT99Chars_HvyCommando.HvyCommando",
+   "ps2_triangles": 1040,
    "id": "ps2-boris",
    "name": "Boris (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2332,6 +2506,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-botanika",
    "name": "Botanika (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2356,6 +2531,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-bruce",
    "name": "Bruce (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2380,6 +2556,7 @@
   {
    "triangles": 1114,
    "mesh": "UT99Chars_GothSoldier.GothSoldier",
+   "ps2_triangles": 1114,
    "id": "ps2-cadaver",
    "name": "Cadaver (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2404,6 +2581,7 @@
   {
    "triangles": 1040,
    "mesh": "UT99Chars_HvyCommando.HvyCommando",
+   "ps2_triangles": 1040,
    "id": "ps2-calameth",
    "name": "Calameth (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2428,6 +2606,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-cathode",
    "name": "Cathode (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2452,6 +2631,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-cilia",
    "name": "Cilia (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2476,6 +2656,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-darhl",
    "name": "Darhl (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2500,6 +2681,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-divisor",
    "name": "Divisor (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2524,6 +2706,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-dovienya",
    "name": "Dovienya (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2548,6 +2731,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-enigma",
    "name": "Enigma (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2572,6 +2756,7 @@
   {
    "triangles": 1040,
    "mesh": "UT99Chars_HvyCommando.HvyCommando",
+   "ps2_triangles": 1040,
    "id": "ps2-fuego",
    "name": "Fuego (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2596,6 +2781,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-function",
    "name": "Function (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2620,6 +2806,7 @@
   {
    "triangles": 1040,
    "mesh": "UT99Chars_HvyCommando.HvyCommando",
+   "ps2_triangles": 1040,
    "id": "ps2-gilfred",
    "name": "Gilfred (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2644,6 +2831,7 @@
   {
    "triangles": 1114,
    "mesh": "UT99Chars_GothSoldier.GothSoldier",
+   "ps2_triangles": 1114,
    "id": "ps2-grail",
    "name": "Grail (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2668,6 +2856,7 @@
   {
    "triangles": 1023,
    "mesh": "UT99Chars_FCommNew.FCommNew",
+   "ps2_triangles": 1023,
    "id": "ps2-iyrash",
    "name": "Iyrash (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2692,6 +2881,7 @@
   {
    "triangles": 1114,
    "mesh": "UT99Chars_GothSoldier.GothSoldier",
+   "ps2_triangles": 1114,
    "id": "ps2-krath",
    "name": "Krath (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2716,6 +2906,7 @@
   {
    "triangles": 1114,
    "mesh": "UT99Chars_GothSoldier.GothSoldier",
+   "ps2_triangles": 1114,
    "id": "ps2-loque",
    "name": "Loque (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2740,6 +2931,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-lugar",
    "name": "Lugar (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2764,6 +2956,7 @@
   {
    "triangles": 1114,
    "mesh": "UT99Chars_GothSoldier.GothSoldier",
+   "ps2_triangles": 1114,
    "id": "ps2-malakai",
    "name": "Malakai (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2788,6 +2981,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-manwell",
    "name": "Manwell (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2812,6 +3006,7 @@
   {
    "triangles": 1091,
    "mesh": "UT99Chars_WarMachine.WarMachine",
+   "ps2_triangles": 1091,
    "id": "ps2-matrix",
    "name": "Matrix (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2836,6 +3031,7 @@
   {
    "triangles": 1114,
    "mesh": "UT99Chars_GothSoldier.GothSoldier",
+   "ps2_triangles": 1114,
    "id": "ps2-necroth",
    "name": "Necroth (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2860,6 +3056,7 @@
   {
    "triangles": 1023,
    "mesh": "UT99Chars_FCommNew.FCommNew",
+   "ps2_triangles": 1023,
    "id": "ps2-nikita",
    "name": "Nikita (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2884,6 +3081,7 @@
   {
    "triangles": 1040,
    "mesh": "UT99Chars_HvyCommando.HvyCommando",
+   "ps2_triangles": 1040,
    "id": "ps2-ramirez",
    "name": "Ramirez (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2908,6 +3106,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-raven",
    "name": "Raven (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2932,6 +3131,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-rolph",
    "name": "Rolph (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2956,6 +3156,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-saul",
    "name": "Saul (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -2980,6 +3181,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-silicon",
    "name": "Silicon (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -3004,6 +3206,7 @@
   {
    "triangles": 1091,
    "mesh": "UT99Chars_WarMachine.WarMachine",
+   "ps2_triangles": 1091,
    "id": "ps2-silicon-ladder",
    "name": "Silicon (match list)",
    "game": "Unreal Tournament (1999)",
@@ -3024,6 +3227,7 @@
   {
    "triangles": 1187,
    "mesh": "UT99Chars_RawSoldier.RawSoldier",
+   "ps2_triangles": 1187,
    "id": "ps2-slain",
    "name": "Slain (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -3048,6 +3252,7 @@
   {
    "triangles": 1023,
    "mesh": "UT99Chars_FCommNew.FCommNew",
+   "ps2_triangles": 1023,
    "id": "ps2-tajheri",
    "name": "Tajheri (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -3072,6 +3277,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_BigGirl.BigGirl",
+   "ps2_triangles": 969,
    "id": "ps2-tara",
    "name": "Tara (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -3096,6 +3302,7 @@
   {
    "triangles": 1091,
    "mesh": "UT99Chars_WarMachine.WarMachine",
+   "ps2_triangles": 1091,
    "id": "ps2-tensor",
    "name": "Tensor (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -3120,6 +3327,7 @@
   {
    "triangles": 1091,
    "mesh": "UT99Chars_WarMachine.WarMachine",
+   "ps2_triangles": 1091,
    "id": "ps2-vector",
    "name": "Vector (PS2)",
    "game": "Unreal Tournament (1999)",
@@ -3144,6 +3352,7 @@
   {
    "triangles": 556,
    "mesh": "UT99Chars_FemaleOne.FemaleOne",
+   "pc_triangles": 556,
    "id": "unreal-gina",
    "name": "Gina",
    "game": "Unreal (1998)",
@@ -3168,6 +3377,7 @@
   {
    "triangles": 556,
    "mesh": "UT99Chars_FemaleOne.FemaleOne",
+   "pc_triangles": 556,
    "id": "unreal-drace",
    "name": "Drace",
    "game": "Unreal (1998)",
@@ -3192,6 +3402,7 @@
   {
    "triangles": 556,
    "mesh": "UT99Chars_FemaleOne.FemaleOne",
+   "pc_triangles": 556,
    "id": "unreal-nikita-unreal",
    "name": "Nikita (Unreal)",
    "game": "Unreal (1998)",
@@ -3216,6 +3427,7 @@
   {
    "triangles": 556,
    "mesh": "UT99Chars_FemaleOne.FemaleOne",
+   "pc_triangles": 556,
    "id": "unreal-raquel",
    "name": "Raquel",
    "game": "Unreal (1998)",
@@ -3240,6 +3452,7 @@
   {
    "triangles": 556,
    "mesh": "UT99Chars_FemaleOne.FemaleOne",
+   "pc_triangles": 556,
    "id": "unreal-tamika",
    "name": "Tamika",
    "game": "Unreal (1998)",
@@ -3264,6 +3477,7 @@
   {
    "triangles": 532,
    "mesh": "UT99Chars_FemaleTwo.FemaleTwo",
+   "pc_triangles": 532,
    "id": "unreal-dimitra",
    "name": "Dimitra",
    "game": "Unreal (1998)",
@@ -3288,6 +3502,7 @@
   {
    "triangles": 532,
    "mesh": "UT99Chars_FemaleTwo.FemaleTwo",
+   "pc_triangles": 532,
    "id": "unreal-katryn",
    "name": "Katryn",
    "game": "Unreal (1998)",
@@ -3312,6 +3527,7 @@
   {
    "triangles": 532,
    "mesh": "UT99Chars_FemaleTwo.FemaleTwo",
+   "pc_triangles": 532,
    "id": "unreal-sonya",
    "name": "Sonya",
    "game": "Unreal (1998)",
@@ -3336,6 +3552,7 @@
   {
    "triangles": 501,
    "mesh": "UT99Chars_MaleOne.MaleOne",
+   "pc_triangles": 501,
    "id": "unreal-carter",
    "name": "Carter",
    "game": "Unreal (1998)",
@@ -3360,6 +3577,7 @@
   {
    "triangles": 501,
    "mesh": "UT99Chars_MaleOne.MaleOne",
+   "pc_triangles": 501,
    "id": "unreal-kurgan",
    "name": "Kurgan",
    "game": "Unreal (1998)",
@@ -3384,6 +3602,7 @@
   {
    "triangles": 532,
    "mesh": "UT99Chars_MaleTwo.MaleTwo",
+   "pc_triangles": 532,
    "id": "unreal-ash",
    "name": "Ash",
    "game": "Unreal (1998)",
@@ -3408,6 +3627,7 @@
   {
    "triangles": 532,
    "mesh": "UT99Chars_MaleTwo.MaleTwo",
+   "pc_triangles": 532,
    "id": "unreal-ivan-unreal",
    "name": "Ivan (Unreal)",
    "game": "Unreal (1998)",
@@ -3432,6 +3652,7 @@
   {
    "triangles": 532,
    "mesh": "UT99Chars_MaleTwo.MaleTwo",
+   "pc_triangles": 532,
    "id": "unreal-kristoph",
    "name": "Kristoph",
    "game": "Unreal (1998)",
@@ -3456,6 +3677,7 @@
   {
    "triangles": 528,
    "mesh": "UT99Chars_MaleThree.MaleThree",
+   "pc_triangles": 528,
    "id": "unreal-bane",
    "name": "Bane",
    "game": "Unreal (1998)",
@@ -3480,6 +3702,7 @@
   {
    "triangles": 528,
    "mesh": "UT99Chars_MaleThree.MaleThree",
+   "pc_triangles": 528,
    "id": "unreal-dante",
    "name": "Dante",
    "game": "Unreal (1998)",
@@ -3504,6 +3727,7 @@
   {
    "triangles": 528,
    "mesh": "UT99Chars_MaleThree.MaleThree",
+   "pc_triangles": 528,
    "id": "unreal-dregor",
    "name": "Dregor",
    "game": "Unreal (1998)",
@@ -3528,6 +3752,7 @@
   {
    "triangles": 528,
    "mesh": "UT99Chars_MaleThree.MaleThree",
+   "pc_triangles": 528,
    "id": "unreal-krige",
    "name": "Krige",
    "game": "Unreal (1998)",
@@ -3552,6 +3777,7 @@
   {
    "triangles": 440,
    "mesh": "UT99Chars_SkaarjTrooper.SkaarjTrooper",
+   "pc_triangles": 440,
    "id": "unreal-skaarj-trooper",
    "name": "Skaarj Trooper",
    "game": "Unreal (1998)",
@@ -3576,6 +3802,7 @@
   {
    "triangles": 570,
    "mesh": "UT99Chars_NaliPlayer.NaliPlayer",
+   "pc_triangles": 570,
    "id": "unreal-nali-player",
    "name": "Nali (player)",
    "game": "Unreal (1998)",
@@ -6288,6 +6515,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-ravenretro",
    "name": "Raven (Retro)",
    "game": "Unreal Tournament (1999)",
@@ -6295,7 +6524,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "RavenRetro uses Soldier with RavenRetro_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-ravenretro",
@@ -6308,6 +6537,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-soldierv21",
    "name": "Soldier V21",
    "game": "Unreal Tournament (1999)",
@@ -6315,7 +6546,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "SoldierV21 uses Soldier with SoldierV21_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-soldierv21",
@@ -6328,6 +6559,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-kregorebeta",
    "name": "Kregore (eyepatch)",
    "game": "Unreal Tournament (1999)",
@@ -6335,7 +6568,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "KregoreBeta uses Soldier with KregoreBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-kregorebeta",
@@ -6348,6 +6581,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-manwellbeta",
    "name": "Manwell Beta",
    "game": "Unreal Tournament (1999)",
@@ -6355,7 +6590,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "ManwellBeta uses Soldier with ManwellBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-manwellbeta",
@@ -6368,6 +6603,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-slainbeta",
    "name": "Slain Beta",
    "game": "Unreal Tournament (1999)",
@@ -6375,7 +6612,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "SlainBeta uses Soldier with SlainBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-slainbeta",
@@ -6388,6 +6625,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-harlinbeta",
    "name": "Harlin Beta",
    "game": "Unreal Tournament (1999)",
@@ -6395,7 +6634,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "HarlinBeta uses Soldier with HarlinBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-harlinbeta",
@@ -6408,6 +6647,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-malcombeta",
    "name": "Malcom Beta",
    "game": "Unreal Tournament (1999)",
@@ -6415,7 +6656,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "MalcomBeta uses Soldier with MalcomBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-malcombeta",
@@ -6428,6 +6669,8 @@
   {
    "triangles": 973,
    "mesh": "UT99Chars_Soldier.Soldier",
+   "pc_triangles": 595,
+   "ps2_triangles": 973,
    "id": "preview-othellobeta",
    "name": "Othello Beta",
    "game": "Unreal Tournament (1999)",
@@ -6435,7 +6678,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "OthelloBeta uses Soldier with OthelloBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-othellobeta",
@@ -6448,6 +6691,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-gothbeta",
    "name": "Goth Beta",
    "game": "Unreal Tournament (1999)",
@@ -6455,7 +6700,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "GothBeta uses Commando with GothBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gothbeta",
@@ -6468,6 +6713,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-dacomabeta",
    "name": "Dacoma Beta",
    "game": "Unreal Tournament (1999)",
@@ -6475,7 +6722,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "DacomaBeta uses Commando with DacomaBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-dacomabeta",
@@ -6488,6 +6735,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-blakeearlybeta",
    "name": "Blake Early Beta",
    "game": "Unreal Tournament (1999)",
@@ -6495,7 +6744,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "BlakeEarlyBeta uses Commando with BlakeEarlyBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-blakeearlybeta",
@@ -6508,6 +6757,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-gornearlybeta",
    "name": "Gorn Early Beta",
    "game": "Unreal Tournament (1999)",
@@ -6515,7 +6766,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "GornEarlyBeta uses Commando with GornEarlyBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gornearlybeta",
@@ -6528,6 +6779,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-nickolaiearlybeta",
    "name": "Nickolai Early Beta",
    "game": "Unreal Tournament (1999)",
@@ -6535,7 +6788,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "NickolaiEarlyBeta uses Commando with NickolaiEarlyBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-nickolaiearlybeta",
@@ -6548,6 +6801,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-borisbeta",
    "name": "Boris Beta",
    "game": "Unreal Tournament (1999)",
@@ -6555,7 +6810,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "BorisBeta uses Commando with BorisBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-borisbeta",
@@ -6568,6 +6823,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-luthorbeta",
    "name": "Luthor Beta",
    "game": "Unreal Tournament (1999)",
@@ -6575,7 +6832,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "LuthorBeta uses Commando with LuthorBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-luthorbeta",
@@ -6588,6 +6845,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-ramirezbeta",
    "name": "Ramirez Beta",
    "game": "Unreal Tournament (1999)",
@@ -6595,7 +6854,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "RamirezBeta uses Commando with RamirezBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-ramirezbeta",
@@ -6608,6 +6867,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-kragothbeta",
    "name": "Kragoth Beta",
    "game": "Unreal Tournament (1999)",
@@ -6615,7 +6876,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "KragothBeta uses Commando with KragothBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-kragothbeta",
@@ -6628,6 +6889,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-malakaibeta",
    "name": "Malakai Beta",
    "game": "Unreal Tournament (1999)",
@@ -6635,7 +6898,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "MalakaiBeta uses Commando with MalakaiBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-malakaibeta",
@@ -6648,6 +6911,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-commandov21",
    "name": "Commando V21",
    "game": "Unreal Tournament (1999)",
@@ -6655,7 +6920,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "CommandoV21 uses Commando with CommandoV21_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-commandov21",
@@ -6668,6 +6933,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-blakebeta",
    "name": "Blake Beta",
    "game": "Unreal Tournament (1999)",
@@ -6675,7 +6942,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "BlakeBeta uses Commando with BlakeBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-blakebeta",
@@ -6688,6 +6955,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-gornbeta",
    "name": "Gorn Beta",
    "game": "Unreal Tournament (1999)",
@@ -6695,7 +6964,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "GornBeta uses Commando with GornBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gornbeta",
@@ -6708,6 +6977,8 @@
   {
    "triangles": 968,
    "mesh": "UT99Chars_Commando.Commando",
+   "pc_triangles": 642,
+   "ps2_triangles": 968,
    "id": "preview-nickolaibeta",
    "name": "Nickolai Beta",
    "game": "Unreal Tournament (1999)",
@@ -6715,7 +6986,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "NickolaiBeta uses Commando with NickolaiBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-nickolaibeta",
@@ -6728,6 +6999,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-annabeta",
    "name": "Anna Beta",
    "game": "Unreal Tournament (1999)",
@@ -6735,7 +7008,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "AnnaBeta uses FemaleCommando with AnnaBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-annabeta",
@@ -6748,6 +7021,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-ivanabeta",
    "name": "Ivana Beta",
    "game": "Unreal Tournament (1999)",
@@ -6755,7 +7030,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "IvanaBeta uses FemaleCommando with IvanaBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-ivanabeta",
@@ -6768,6 +7043,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-gromidabeta",
    "name": "Gromida Beta",
    "game": "Unreal Tournament (1999)",
@@ -6775,7 +7052,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "GromidaBeta uses FemaleCommando with GromidaBeta_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gromidabeta",
@@ -6788,6 +7065,8 @@
   {
    "triangles": 993,
    "mesh": "UT99Chars_FemaleSoldier.FemaleSoldier",
+   "pc_triangles": 599,
+   "ps2_triangles": 993,
    "id": "preview-purplebabe",
    "name": "Purple Babe",
    "game": "Unreal Tournament (1999)",
@@ -6795,7 +7074,7 @@
    "group": "Beta skins",
    "status": "prototype",
    "note": "PurpleBabe uses FemaleSoldier with PurpleBabe_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-purplebabe",
@@ -6808,6 +7087,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-gothfem1",
    "name": "Goth Fem1",
    "game": "Unreal Tournament (1999)",
@@ -6815,7 +7096,7 @@
    "group": "Unused skin sets",
    "status": "found",
    "note": "GothFem1 uses FemaleCommando with GothFem1_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gothfem1",
@@ -6828,6 +7109,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-gothfem2",
    "name": "Goth Fem2",
    "game": "Unreal Tournament (1999)",
@@ -6835,7 +7118,7 @@
    "group": "Unused skin sets",
    "status": "found",
    "note": "GothFem2 uses FemaleCommando with GothFem2_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gothfem2",
@@ -6848,6 +7131,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-gothfem3",
    "name": "Goth Fem3",
    "game": "Unreal Tournament (1999)",
@@ -6855,7 +7140,7 @@
    "group": "Unused skin sets",
    "status": "found",
    "note": "GothFem3 uses FemaleCommando with GothFem3_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-gothfem3",
@@ -6868,6 +7153,8 @@
   {
    "triangles": 972,
    "mesh": "UT99Chars_FemaleCommando.FemaleCommando",
+   "pc_triangles": 674,
+   "ps2_triangles": 972,
    "id": "preview-dacomafem",
    "name": "Dacoma Fem",
    "game": "Unreal Tournament (1999)",
@@ -6875,7 +7162,7 @@
    "group": "Unused skin sets",
    "status": "found",
    "note": "DacomaFem uses FemaleCommando with DacomaFem_Body.",
-   "original_animation": "Vertex",
+   "original_animation": "Vertex (PC) · Skeletal (PS2)",
    "pending": "UT99 Roster v1.1",
    "ported_in": [],
    "url": "https://urpackage.net/canon.html#preview-dacomafem",
@@ -6888,6 +7175,7 @@
   {
    "triangles": 1003,
    "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj",
+   "ps2_triangles": 1003,
    "id": "preview-skaarjwarriorps2",
    "name": "Skaarj Warrior PS2",
    "game": "Unreal Tournament (1999)",
@@ -6908,6 +7196,7 @@
   {
    "triangles": 1003,
    "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj",
+   "ps2_triangles": 1003,
    "id": "preview-pitfighterps2",
    "name": "Pit Fighter PS2",
    "game": "Unreal Tournament (1999)",
@@ -6928,6 +7217,7 @@
   {
    "triangles": 1003,
    "mesh": "UT99Chars_PS2Skaarj.PS2Skaarj",
+   "ps2_triangles": 1003,
    "id": "preview-cyborgskaarjps2",
    "name": "Cyborg Skaarj PS2",
    "game": "Unreal Tournament (1999)",
@@ -6948,6 +7238,7 @@
   {
    "triangles": 969,
    "mesh": "UT99Chars_FemalePS2.FemalePS2",
+   "ps2_triangles": 969,
    "id": "preview-femaleps2",
    "name": "Female PS2",
    "game": "Unreal Tournament (1999)",
@@ -6968,6 +7259,7 @@
   {
    "triangles": 1530,
    "mesh": "UT99Chars_WarBoss.WarBoss",
+   "ps2_triangles": 1530,
    "id": "preview-warbossps2",
    "name": "War Boss PS2",
    "game": "Unreal Tournament (1999)",
@@ -6988,6 +7280,7 @@
   {
    "triangles": 826,
    "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+   "pc_triangles": 826,
    "id": "preview-spacemarine",
    "name": "Space Marine",
    "game": "Return to Na Pali",
@@ -7008,6 +7301,7 @@
   {
    "triangles": 826,
    "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+   "pc_triangles": 826,
    "id": "preview-spacemarinearctic",
    "name": "Space Marine Arctic",
    "game": "Return to Na Pali",
@@ -7028,6 +7322,7 @@
   {
    "triangles": 826,
    "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+   "pc_triangles": 826,
    "id": "preview-spacemarinedesert",
    "name": "Space Marine Desert",
    "game": "Return to Na Pali",
@@ -7048,6 +7343,7 @@
   {
    "triangles": 826,
    "mesh": "UT99Chars_SpaceMarine.SpaceMarine",
+   "pc_triangles": 826,
    "id": "preview-spacemarinejungle",
    "name": "Space Marine Jungle",
    "game": "Return to Na Pali",
@@ -7068,6 +7364,7 @@
   {
    "triangles": 394,
    "mesh": "UT99Chars_WomanAlpha.WomanAlpha",
+   "pc_triangles": 394,
    "id": "preview-womanalpha",
    "name": "Woman Alpha",
    "game": "Unreal",
@@ -7088,6 +7385,7 @@
   {
    "triangles": 454,
    "mesh": "UT99Chars_BigManAlpha.BigManAlpha",
+   "pc_triangles": 454,
    "id": "preview-bigmanalpha",
    "name": "BigMan (alpha)",
    "game": "Unreal",
@@ -7108,6 +7406,7 @@
   {
    "triangles": 672,
    "mesh": "UT99Chars_SkaarjAlpha.SkaarjAlpha",
+   "pc_triangles": 672,
    "id": "preview-skaarjalpha",
    "name": "Skaarj Alpha",
    "game": "Unreal",
