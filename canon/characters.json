@@ -61,7 +61,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Commando: Mercenary",
@@ -99,7 +100,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Commando: Necris",
@@ -137,7 +139,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Soldier: Marine",
@@ -167,7 +170,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Soldier: Metal Guard",
@@ -205,7 +209,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Soldier: Raw Steel",
@@ -251,7 +256,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Soldier: Soldier",
@@ -289,7 +295,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male Soldier: War Machine",
@@ -319,7 +326,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Commando: Commando",
@@ -357,7 +365,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Commando: Mercenary",
@@ -395,7 +404,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Commando: Necris",
@@ -433,7 +443,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Commando: Aphex",
@@ -455,7 +466,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Soldier: Soldier",
@@ -493,7 +505,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Soldier: Metal Guard",
@@ -531,7 +544,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Soldier: Venom",
@@ -577,7 +591,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Soldier: Marine",
@@ -623,7 +638,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female Soldier: War Machine",
@@ -653,7 +669,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Boss",
@@ -667,7 +684,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Skaarj Hybrid",
@@ -737,7 +755,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Bonus Pack 1",
@@ -775,7 +794,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Bonus Pack 4",
@@ -797,7 +817,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Console only",
@@ -846,9 +867,11 @@
        "packs": [
         "ut99"
        ],
-       "game": "Unreal Tournament (1999)"
+       "game": "Unreal Tournament (1999)",
+       "anim": "Vertex (Dreamcast)"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Found in the files",
@@ -869,7 +892,8 @@
        "status": "found",
        "packs": [],
        "game": "Unreal Tournament (1999)",
-       "portrait_only": true
+       "portrait_only": true,
+       "anim": ""
       },
       {
        "name": "Maime",
@@ -877,9 +901,11 @@
        "status": "found",
        "packs": [],
        "game": "Unreal Tournament (1999)",
-       "portrait_only": true
+       "portrait_only": true,
+       "anim": ""
       }
-     ]
+     ],
+     "anim": "Vertex"
     }
    ]
   },
@@ -1312,7 +1338,8 @@
        ],
        "game": "Unreal Tournament (1999)"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     }
    ]
   },
@@ -1366,7 +1393,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Female 2",
@@ -1396,7 +1424,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male 1",
@@ -1418,7 +1447,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male 2",
@@ -1448,7 +1478,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Male 3",
@@ -1486,7 +1517,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Skaarj Trooper",
@@ -1500,7 +1532,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Found in the files",
@@ -1515,7 +1548,8 @@
        ],
        "game": "Unreal (1998)"
       }
-     ]
+     ],
+     "anim": "Vertex"
     }
    ]
   },
@@ -1538,7 +1572,8 @@
        ],
        "game": "Unreal Championship"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     }
    ]
   },
@@ -1792,7 +1827,8 @@
        ],
        "game": "Unreal Championship 2"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Outside the roster",
@@ -1825,7 +1861,8 @@
        ],
        "game": "Unreal Championship 2"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Found in the files",
@@ -1849,7 +1886,8 @@
        ],
        "game": "Unreal Championship 2"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     }
    ]
   },
@@ -1991,7 +2029,8 @@
        ],
        "game": "Unreal Tournament 3"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Ronin",
@@ -2125,7 +2164,8 @@
        ],
        "game": "Unreal Tournament 3"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Krall",
@@ -2227,7 +2267,8 @@
        ],
        "game": "Unreal Tournament 3"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Necris",
@@ -2377,7 +2418,8 @@
        ],
        "game": "Unreal Tournament 3"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "Liandri",
@@ -2495,7 +2537,8 @@
        ],
        "game": "Unreal Tournament 3"
       }
-     ]
+     ],
+     "anim": "Skeletal"
     }
    ]
   },
@@ -2743,7 +2786,8 @@
        "key": "purplebabe",
        "note": "PurpleBabe uses FemaleSoldier with PurpleBabe_Body."
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "Unused skin sets",
@@ -2785,7 +2829,8 @@
        "key": "dacomafem",
        "note": "DacomaFem uses FemaleCommando with DacomaFem_Body."
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "PlayStation 2 models",
@@ -2836,7 +2881,8 @@
        "key": "warbossps2",
        "note": "Rampage in the DM-Flux challenge. The WarBoss class assigns WarMachineBoss and WarBossSkin. Its roster also lists hkil and Tensor."
       }
-     ]
+     ],
+     "anim": "Skeletal"
     },
     {
      "title": "UMS Space Marines",
@@ -2878,7 +2924,8 @@
        "key": "spacemarinejungle",
        "note": "SpaceMarineJungle uses SpaceMarine with SpaceMarineJungle_Body."
       }
-     ]
+     ],
+     "anim": "Vertex"
     },
     {
      "title": "1997 alpha",
@@ -2911,7 +2958,8 @@
        "key": "skaarjalpha",
        "note": "SkaarjAlpha uses SkaarjAlpha with SkaarjAlpha_Body."
       }
-     ]
+     ],
+     "anim": "Vertex"
     }
    ]
   }

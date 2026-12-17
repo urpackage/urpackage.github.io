@@ -47,6 +47,14 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
+def tri_text(c: dict) -> str:
+    """PC and PS2 model counts where the original exists on that platform, else the shown model's count."""
+    parts = [f"{label} {c[key]:,}" for label, key in (("PC", "pc_triangles"), ("PS2", "ps2_triangles")) if c.get(key)]
+    if parts:
+        return " · ".join(parts) + " triangles"
+    return f'{c["triangles"]:,} triangles' if c.get("triangles") else ""
+
+
 def build() -> int:
     cfg = json.loads((ROOT / "canon" / "characters.json").read_text(encoding="utf-8"))
     measurements = json.loads((ROOT / "canon/measurements.json").read_text())
@@ -78,10 +86,16 @@ def build() -> int:
                     raise FileNotFoundError(portrait)
                 c["portrait"] = portrait
                 c.update(measurements.get(cid, {}))
+                c["anim"] = c.get("anim", g.get("anim", ""))
+                if c["anim"] == "Vertex" and c.get("pc_triangles") and c.get("ps2_triangles"):
+                    c["anim"] = "Vertex (PC) · Skeletal (PS2)"
                 flat.append({
                     "triangles": c.get("triangles"), "mesh": c.get("mesh"),
+                    **({"pc_triangles": c["pc_triangles"]} if c.get("pc_triangles") else {}),
+                    **({"ps2_triangles": c["ps2_triangles"]} if c.get("ps2_triangles") else {}),
                     "id": cid, "name": c["name"], "game": c.get("game", ""), "deck": d["id"],
                     "group": g["title"], "status": c["status"], "note": c.get("note", ""),
+                    "original_animation": c["anim"],
                     **({"reuse": c["reuse"]} if c.get("reuse") else {}),
                     **({"pending": c["pending"]} if c.get("pending") else {}),
                     "ported_in": [{"title": packs[p]["title"], "url": packs[p]["url"]} for p in c["packs"]],
@@ -119,7 +133,7 @@ def build() -> int:
                     pack_label, ported = "REUSES", esc(c["reuse"])
                 if c.get("portrait_only"):
                     pack_label, ported = "SOURCE", "Portrait only"
-                measure = (f'{c["triangles"]:,} triangles' if c.get("triangles") else "No verified mesh")
+                measure = tri_text(c) or "No verified mesh"
                 filters = c["status"] + (" pending" if c.get("pending") else "")
                 note = f'<p class="cn-note">{esc(c["note"])}</p>' if c.get("note") else ""
                 game = esc(c.get("game", ""))
@@ -159,6 +173,7 @@ def build() -> int:
                     f'<p class="cn-meta">{game}<span aria-hidden="true"> · </span>{esc(g["title"])}</p>'
                     f'<p class="cn-measure">{measure}</p>{note}'
                     f'<dl class="cn-links"><dt>{pack_label}</dt><dd>{ported}</dd>'
+                    + (f'<dt>ANIM</dt><dd title="How the original game animated this model">{esc(c["anim"])}</dd>' if c["anim"] else "") +
                     f'<dt>LORE</dt><dd><a href="{esc(c["lore"])}" target="_blank" rel="noopener noreferrer">Liandri Archives</a></dd></dl>'
                     f'</article>')
             body.append("</div></div>")
@@ -183,6 +198,10 @@ def build() -> int:
           f"> {len(flat)} known and found characters from the Unreal series, including pending additions. "
           f"Updated {updated}. Web version: {SITE}/canon.html\n",
           "Status: " + "; ".join(f"{v[0]} = {v[1]}" for v in STATUS.values()) + "\n",
+          "Animation: how the original game animated the model. Vertex = per-frame vertex animation "
+          "(Unreal, UT99 PC, Dreamcast and Bonus Pack 1). Skeletal = bones (UT99 PS2 and Bonus Pack 4, "
+          "Unreal Championship 1 and 2, UT3). Triangles: for UT99 and Unreal characters, PC = the original PC "
+          "model and PS2 = the PlayStation 2 model of the same body; other counts are for the model shown.\n",
           "Not affiliated with or endorsed by Epic Games. Characters belong to their owners. "
           "Lore links go to the Liandri Archives, a community wiki.\n"]
     for d in decks:
@@ -196,8 +215,10 @@ def build() -> int:
                     pack_note = f"Reuses {c['reuse']}"
                 if c.get("portrait_only"):
                     pack_note = f"[Original portrait]({SITE}/{c['portrait']})"
-                if c.get("triangles"):
-                    pack_note += f" · {c['triangles']:,} triangles"
+                if tri_text(c):
+                    pack_note += f" · {tri_text(c)}"
+                if c["anim"]:
+                    pack_note += f" · original animation: {c['anim']}"
                 extra = f" {c['note']}" if c.get("note") else ""
                 md.append(f"- **{c['name']}** ({STATUS[c['status']][0].lower()}).{extra} {pack_note}. "
                           f"[Entry]({SITE}/canon.html#{c['id']})")

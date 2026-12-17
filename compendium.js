@@ -126,8 +126,11 @@
     const facts = element('dl', '');
     const fact = (label, value) => facts.append(element('dt',label),element('dd',value));
     fact('Pack',row.pack);
-    if (!showIcon && row.triangles) fact('Triangles',row.triangles.toLocaleString());
-    if (!showIcon && row.rig !== 'Unverified') fact('Animation',row.rig);
+    if (!showIcon && (row.pcTriangles || row.ps2Triangles)) {
+      if (row.pcTriangles) fact('PC triangles',row.pcTriangles.toLocaleString());
+      if (row.ps2Triangles) fact('PS2 triangles',row.ps2Triangles.toLocaleString());
+    } else if (!showIcon && row.triangles) fact('Triangles',row.triangles.toLocaleString());
+    if (!showIcon && row.rig !== 'Unverified') fact(row.kind === 'Canon' ? 'Original animation' : 'Animation',row.anim || row.rig);
     info.append(facts);
     const details = element('details','');
     details.append(element('summary','Source details'));
@@ -174,8 +177,8 @@
       scope.value === 'research' ? 'Research includes non-character assets and unconfirmed leads.' :
       scope.value === 'vertex' ? 'Vertex animation · verified player classes from Unreal Gold and UT99.' :
       scope.value === 'playable' ? 'Playable in the original game or an official bonus or console release.' :
-      scope.value === 'rigged' ? 'Skeletal characters only. The rig label describes the rendered model.' :
-      'Skeletal characters and playable vertex models. Choose All research to see props, parts and unverified finds.';
+      scope.value === 'rigged' ? 'Skeletal characters only. Canon entries use the original game\'s animation, so UT99 PC and Unreal characters are not listed here.' :
+      'Canon characters, skeletal models and playable vertex models. Choose All research to see props, parts and unverified finds.';
     const matches = records.filter((r,i) => modes[scope.value](r) && (!group || ids.has(r.sourceRender || r.image)) &&
       words.every(w => strings[i].includes(w)) &&
       fields.every(k => !get(k).value || (k === 'tags' ? r.tags.includes(get(k).value) : r[k] === get(k).value)));
