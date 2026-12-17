@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:25:27Z",
-  "total": 40647,
+  "updated_at": "2026-12-17T15:47:04Z",
+  "total": 40666,
   "sources": [
     {
       "id": "utzone",
@@ -143,7 +143,7 @@
           "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-16T19:25:27Z",
+      "checked_at": "2026-12-17T15:47:04Z",
       "stale": false,
       "method": "auto",
       "total": 6605
@@ -264,7 +264,7 @@
           "key": "unrealtournament2004/2472",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 402,
+          "downloads": 403,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
         },
         {
@@ -331,10 +331,10 @@
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-16T19:25:27Z",
+      "checked_at": "2026-12-17T15:47:04Z",
       "stale": false,
       "method": "auto",
-      "total": 555
+      "total": 556
     },
     {
       "id": "github",
@@ -344,14 +344,14 @@
           "key": "urpackage-org/Unrealizer",
           "name": "Unrealizer releases (37 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 596,
+          "downloads": 612,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
         }
       ],
-      "checked_at": "2026-12-16T19:25:27Z",
+      "checked_at": "2026-12-17T15:47:04Z",
       "stale": false,
       "method": "auto",
-      "total": 596
+      "total": 612
     },
     {
       "id": "direct",
@@ -375,7 +375,7 @@
           "key": "ut2004/ut3-roster/UT3Chars_UT2004.2.zip",
           "name": "Unreal Tournament 3 Roster (direct .zip)",
           "project": "ut3roster",
-          "downloads": 25,
+          "downloads": 26,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/UT3Chars_UT2004.2.zip"
         },
         {
@@ -389,7 +389,7 @@
           "key": "ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip",
           "name": "Cathode & Divisor for UT3 (direct .zip)",
           "project": "cathode",
-          "downloads": 22,
+          "downloads": 23,
           "url": "https://downloads.urpackage.net/ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip"
         },
         {
@@ -407,34 +407,34 @@
           "url": "https://downloads.urpackage.net/ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip"
         }
       ],
-      "checked_at": "2026-12-16T19:25:27Z",
+      "checked_at": "2026-12-17T15:47:04Z",
       "stale": false,
       "method": "auto",
-      "total": 186
+      "total": 188
     }
   ],
   "projects": [
     {
       "id": "uc2",
       "name": "Unreal Championship 2 Roster (all builds)",
-      "total": 17742,
+      "total": 17743,
       "by_source": {
         "utzone": 6848,
         "gamebanana": 6565,
         "moddb": 3883,
-        "nexus": 402,
+        "nexus": 403,
         "direct": 44
       }
     },
     {
       "id": "ut3roster",
       "name": "Unreal Tournament 3 Roster (all builds)",
-      "total": 9143,
+      "total": 9144,
       "by_source": {
         "utzone": 8996,
         "moddb": 45,
         "nexus": 77,
-        "direct": 25
+        "direct": 26
       }
     },
     {
@@ -471,12 +471,12 @@
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 623,
+      "total": 639,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 596
+        "github": 612
       }
     },
     {
@@ -504,19 +504,19 @@
       }
     },
     {
-      "id": "crow",
-      "name": "Mr. Crow & Harlequin for UT3",
-      "total": 27,
+      "id": "cathode",
+      "name": "Cathode & Divisor for UT3",
+      "total": 28,
       "by_source": {
         "utzone": 1,
         "moddb": 2,
         "nexus": 2,
-        "direct": 22
+        "direct": 23
       }
     },
     {
-      "id": "cathode",
-      "name": "Cathode & Divisor for UT3",
+      "id": "crow",
+      "name": "Mr. Crow & Harlequin for UT3",
       "total": 27,
       "by_source": {
         "utzone": 1,
