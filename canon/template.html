@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://urpackage.net/canon.html">
   <meta property="og:site_name" content="urPackage">
   <meta property="og:title" content="The Unreal Canon: character index — urPackage">
-  <meta property="og:description" content="{{COUNT}} known and found Unreal characters, including cut and console-only ones, each ported by urPackage.">
+  <meta property="og:description" content="{{COUNT}} known and found Unreal characters, including cut characters and pending ports.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://urpackage.net/canon.html">
   <meta property="og:image" content="https://urpackage.net/assets/img/og-preview.jpg">
@@ -22,7 +22,7 @@
   <link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="canon.css">
+  <link rel="stylesheet" href="canon.css?v=304">
   <link rel="alternate" type="text/markdown" href="canon.md" title="The Unreal Canon character index as Markdown">
     <script type="application/ld+json">
 {
@@ -34,8 +34,8 @@
   "description": "A searchable index of known and found characters from the Unreal series, with where each one shipped and which urPackage pack ports it.",
   "isPartOf": { "@id": "https://urpackage.net/#site" },
   "publisher": { "@id": "https://urpackage.net/#org" },
-  "author": { "@id": "https://jf1shh.github.io/#person" },
-  "copyrightHolder": { "@id": "https://jf1shh.github.io/#person" },
+  "author": { "@type": "Organization", "name": "urPackage", "url": "https://urpackage.net/" },
+  "copyrightHolder": { "@type": "Organization", "name": "urPackage", "url": "https://urpackage.net/" },
   "dateModified": "{{UPDATED}}",
   "inLanguage": "en",
   "about": ["Unreal Tournament", "Unreal Championship", "Unreal Championship 2", "Unreal Tournament 3", "Video game characters", "Game modding"],
@@ -50,6 +50,8 @@
   }
 }
   </script>
+  <meta name="color-scheme" content="dark light">
+  <script src="theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -63,7 +65,7 @@
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand-link" href="./" aria-label="urPackage home">
-        <picture><source srcset="assets/img/urpackage-lockup.webp" type="image/webp"><img src="assets/img/urpackage-lockup.png" alt="urPackage" width="336" height="96"></picture>
+        <picture class="lockup-night"><source srcset="assets/img/urpackage-lockup.webp" type="image/webp"><img src="assets/img/urpackage-lockup.png" alt="urPackage" width="336" height="96"></picture><picture class="lockup-day"><source srcset="assets/img/urpackage-lockup-day.webp" type="image/webp"><img src="assets/img/urpackage-lockup-day.png" alt="urPackage" width="336" height="96" loading="lazy"></picture>
       </a>
 
       <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
@@ -80,9 +82,9 @@
         <a href="canon.html" aria-current="page">Canon</a>
         <a href="commissions.html">Commissions</a>
         <a href="./#links">Links</a>
-        <a href="./#maker">History</a>
         <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.32" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
       </nav>
+      <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch to day mode" title="Switch to day mode" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     </div>
   </header>
 
@@ -96,9 +98,11 @@
           </div>
           <h1 class="hero-title">The Unreal <span class="gold-accent">Canon</span></h1>
           <p class="hero-lead">
-            The Unreal characters I have brought back, from the original 1998 cast to all 76 UT3 fighters. That includes the ones most players never met: console exclusives, bonus-pack extras, and cut characters found still sitting in the game files. Each entry shows where the character shipped, the urPackage pack that ports it, and a link to its lore.
+            Browse released ports and the UT99 v1.1 preview. Each badge describes the original game. Triangle counts refer to the model shown here. Open a preview to zoom or rotate the body in 15° steps.
           </p>
           <p class="cn-hero-links">
+            <a href="compendium.html">Explore the character compendium →</a> <span aria-hidden="true">//</span>
+            <a href="ps2.html">PS2 map rosters</a> <span aria-hidden="true">//</span>
             <a href="canon.md">Plain Markdown</a> <span aria-hidden="true">//</span>
             <a href="data/canon.json">JSON index</a> <span aria-hidden="true">//</span>
             <a href="#notice">About this index</a>
@@ -125,12 +129,13 @@
         </form>
         <div class="cn-filters" role="group" aria-label="Filter by status">
           <button type="button" class="cn-chip" data-eng="" aria-pressed="true">ALL</button>
+          <button type="button" class="cn-chip" data-eng="pending" aria-pressed="false">PENDING</button>
           <button type="button" class="cn-chip" data-eng="shipped" aria-pressed="false">IN GAME</button>
           <button type="button" class="cn-chip" data-eng="bonus" aria-pressed="false">BONUS</button>
           <button type="button" class="cn-chip" data-eng="console" aria-pressed="false">CONSOLE</button>
           <button type="button" class="cn-chip" data-eng="npc" aria-pressed="false">NON-ROSTER</button>
           <button type="button" class="cn-chip" data-eng="found" aria-pressed="false">FOUND</button>
-          <button type="button" class="cn-chip" data-eng="variant" aria-pressed="false">VARIANT</button>
+          <button type="button" class="cn-chip" data-eng="prototype" aria-pressed="false">PRE-RELEASE</button>
         </div>
         <div class="cn-shot-switch" role="group" aria-label="Default shot view">
           <button type="button" class="cn-shot-btn" data-shot="face" aria-pressed="true">FACE</button>
@@ -190,9 +195,8 @@
     <div class="container footer-inner">
       <div>
         <p class="footer-brand"><strong>urPackage™</strong> — Classic Unreal Engine Tools &amp; Character Packs</p>
-        <p class="footer-note footer-maker">urPackage is made by <a href="https://jaredfisher.dev/" target="_blank" rel="noopener noreferrer">Jared Fisher</a> (jf1shh). Shipping Unreal mods since 2009.</p>
-        <p class="footer-note footer-tm">urPackage™ and the “up” badge are trademarks of Jared Fisher. Unreal and Unreal Tournament are trademarks of Epic Games, Inc. Other game names and characters belong to their owners. urPackage is not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher.</p>
-        <p class="footer-note footer-copy">© 2009–2026 Jared Fisher. Fan ports are free and never for sale. <a href="legal.html">Legal &amp; fan content notice</a></p>
+        <p class="footer-note footer-tm">Unreal and Unreal Tournament are trademarks of Epic Games, Inc. Other game names and characters belong to their owners. urPackage is not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher.</p>
+        <p class="footer-note footer-copy">© 2009–2026 urPackage. Fan ports are free and never for sale. <a href="legal.html">Legal &amp; fan content notice</a></p>
         <p class="footer-note">
           Commissions cover my own work and time. I don't sell or redistribute copyrighted game files; clients supply source assets from games they own.
         </p>
@@ -207,8 +211,8 @@
     </div>
   </footer>
 
-  <script src="app.js"></script>
-  <script src="canon.js"></script>
+  <script src="orbits.js"></script><script src="inspect.js"></script><script src="app.js"></script>
+  <script src="canon.js?v=304"></script>
   <!-- Cloudflare Web Analytics: cookieless page-view counts, no personal data --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "06652f75071142ed9a838cef190c50d0"}'></script>
 </body>
 </html>

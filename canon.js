@@ -28,13 +28,15 @@
   }
 
   const entries = Array.from(document.querySelectorAll(".cn-entry")).map((el) => {
-    const clone = el.cloneNode(true);
-    clone.querySelectorAll(".cn-media").forEach((n) => n.remove());
+    // Cloning a portrait can start a download even for off-screen entries.
+    const text = Array.from(el.children)
+      .filter(child => !child.classList.contains("cn-media"))
+      .map(child => child.textContent).join(" ").toLowerCase();
     return {
       el,
       deck: el.dataset.deck,
       engines: (el.dataset.eng || "").split(" "),
-      text: clone.textContent.toLowerCase(),
+      text,
     };
   });
 
@@ -177,6 +179,7 @@
     const img = media.querySelector(".cn-portrait");
     if (img) {
       img.src = src;
+      framePortrait(img,media.closest("article").id,shot);
       img.alt = `${media.dataset.name || ""} ${shot === "body" ? "full body" : "face close-up"}`.trim();
     }
     media.querySelectorAll(".cn-shot-tab").forEach((b) => {
@@ -184,6 +187,10 @@
     });
   };
 
+  document.querySelectorAll(".cn-media").forEach(media => {
+    const img = media.querySelector(".cn-portrait");
+    if (img) framePortrait(img,media.closest("article").id,media.dataset.shot);
+  });
   const globalShotBtns = Array.from(document.querySelectorAll(".cn-shot-btn"));
   globalShotBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -222,6 +229,9 @@
         lbBody.src = media.dataset.body || "";
         lbBody.alt = `${media.dataset.name || ""} full body`.trim();
       }
+      const id = media.closest("article").id;
+      if (lbFace) inspectRender(lbFace, id, "face");
+      if (lbBody) inspectRender(lbBody, id, "body");
       lb.showModal();
     }
   });

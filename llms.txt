@@ -1,13 +1,12 @@
 # urPackage™
 
-> urPackage is the Unreal modding label of Jared Fisher (jf1shh), active since 2009. It makes free character ports for Unreal Tournament 2004 and Unreal Tournament 3, and Unrealizer, a free, open-source (GPL-3.0-or-later) tool for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Fan ports are free and never for sale. Paid commissions cover labor on files the client supplies.
+> urPackage is an Unreal modding label, active since 2009. It makes free character ports for Unreal Tournament 2004 and Unreal Tournament 3, and Unrealizer, a free, open-source (GPL-3.0-or-later) tool for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Fan ports are free and never for sale. Paid commissions cover labor on files the client supplies.
 
 This file is a plain summary of https://urpackage.net/ for AI tools and search. Everything here is also on the site. Versions were current on 2026-12-08.
 
 ## Key facts
 
 - Name: urPackage™ ("your package", and a play on UPackage, Unreal Engine's package container). Earlier alias on the Epic UT3 forums: YourPackage.
-- Made by: Jared Fisher, also known as jf1shh (https://jaredfisher.dev/).
 - Released: 4 UT2004 character packs with 263 ported characters, 5 classic UT3 character ports (2009-2010), and Unrealizer v0.3.32.
 - Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 43,000 as of 2026-12-06. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
 - Not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher. Characters belong to their owners.
@@ -37,11 +36,13 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Known issues and bug reports
 
 - [Known issues](https://urpackage.net/known-issues.html): open known bugs for every released pack, grouped by pack, rebuilt every 6 hours from GitHub. JSON: https://urpackage.net/data/known-issues.json
-- Report a pack bug: [urpackage-org/mod-packs-issues](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose) (bug form with pack, version and game patch). Unrealizer bugs go to [its own tracker](https://github.com/urpackage-org/Unrealizer/issues). No GitHub account: urpackage@gmail.com.
+- Report a pack bug: [urpackage-org/mod-packs-issues](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose) (bug form with pack, version and game patch). Unrealizer bugs go to [its own tracker](https://github.com/urpackage-org/Unrealizer/issues).
 
 ## The Unreal Canon (character index)
 
-- [The Unreal Canon](https://urpackage.net/canon.html): a searchable index of 228 known and found Unreal series characters, from Unreal (1998), UT99 (PC, PS2, Dreamcast, bonus packs), Unreal Championship, Unreal Championship 2 and UT3, plus the UT2004 characters urPackage ported to UT3. Each entry gives the game, team or body, a status (in game, bonus pack, console only, non-roster, found in the game files, or urPackage variant), the urPackage pack that ports it, and a lore link to the Liandri Archives. Permalinks: canon.html#<id>. Search by URL: https://urpackage.net/canon.html?q=xan
+- [The Unreal Canon](https://urpackage.net/canon.html): a searchable index of 304 entries, including 42 pending UT99 v1.1 additions and two portrait-only records, from Unreal (1998), UT99 (PC, PS2, Dreamcast, bonus packs), Unreal Championship, Unreal Championship 2 and UT3. Each entry gives the game, team or body, a status (in game, bonus pack, console only, non-roster, found in the game files, or urPackage variant), the urPackage pack that ports it, and a lore link to the Liandri Archives. Permalinks: canon.html#<id>. Search by URL: https://urpackage.net/canon.html?q=xan
+- [PS2 map rosters](https://urpackage.net/ps2.html) with 54 maps from both regions.
+- [Character compendium](https://urpackage.net/compendium.html) with prototype models, class evidence, rig records and pack comparisons.
 - Whole index as one Markdown file: https://urpackage.net/canon.md. JSON: https://urpackage.net/data/canon.json
 - Notes are original; no game bios, manuals or wiki text are copied.
 
@@ -55,24 +56,3 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Legal
 
 - [Legal and fan content notice](https://urpackage.net/legal.html): fan ports are free, personal non-commercial use, rights holder contact. Unrealizer is GPL-3.0-or-later ([LEGAL.md](https://github.com/urpackage-org/Unrealizer/blob/main/LEGAL.md)).
-
-## Contact and profiles
-
-- Email: urpackage@gmail.com
-- [GitHub (urpackage-org)](https://github.com/urpackage-org), [Nexus Mods](https://www.nexusmods.com/profile/urPackage), [ModDB](https://www.moddb.com/members/urpackage), [GameBanana](https://gamebanana.com/members/808304), [YouTube](https://www.youtube.com/@urPackage), [X](https://x.com/urPackage), [Bluesky](https://bsky.app/profile/urpackage.bsky.social), [Discord server](https://discord.gg/uz86aNuJX6), [Steam](https://steamcommunity.com/id/urpackage), [Epic Developer Community](https://dev.epicgames.com/community/profile/2zz21/jfishh)
-- [Support page](https://urpackage.net/support.html). Voluntary support (all mods stay free, never paywalled): [Patreon](https://www.patreon.com/c/urPackage), [Ko-fi](https://ko-fi.com/urpackage)
-- Jared Fisher's other work (AI tools and games): https://jaredfisher.dev/
-
-## History
-
-- urPackage is made by Jared Fisher (jf1shh). He studied game design and enjoys character modeling, rigging and skinning. The early packs were all done by hand.
-- 2005-2009: A.A.S. in IT, Multimedia (2007) and B.S. in Digital Entertainment & Game Design (2009), ITT Technical Institute, Tempe.
-- Mar 2009: Mr. Crow & Harlequin for UT3 (full rerig). Apr 2009: Cathode & Divisor (with djposse-e). Aug 2009: first Unreal Championship 2 Model Pack beta. Oct 2009: UT99 Robots for UT3.
-- 2010: Nova Terra, UT3 Characters for UT2004.
-- 2026: UT (1999) Roster, Unrealizer and the Unreal Canon.
-
-## Jared Fisher's other work
-
-- [Portfolio](https://jaredfisher.dev/): AI tools and games. Its [Modding section](https://jaredfisher.dev/#modding) links back here.
-- [JUMP CUT](https://jf1shh.itch.io/jump-cut): solo stunt-driving game in Unreal Engine 5.9, 2026 Epic AI MegaJam.
-- [GitHub (jf1shh)](https://github.com/jf1shh): personal repositories. urPackage code is at https://github.com/urpackage-org.

@@ -29,12 +29,13 @@ SITE = "https://urpackage.net"
 LORE = "https://liandri.beyondunreal.com/Special:Search?search="
 
 STATUS = {
+    "prototype": ("PRE-RELEASE", "Documented in a prototype, alpha, beta or cancelled project."),
+    "ps2": ("PS2 BUILD", "Present in PlayStation 2 files. Playability varies."),
     "shipped": ("IN GAME", "Playable in the original release."),
     "bonus": ("BONUS PACK", "Added in an official bonus pack."),
     "console": ("CONSOLE ONLY", "Only in a console version."),
     "npc": ("NON-ROSTER", "In the game, but not a fighter you could pick."),
     "found": ("FOUND", "Cut or unused; found in the game files."),
-    "variant": ("VARIANT", "An urPackage variant built from original parts."),
 }
 
 
@@ -48,6 +49,7 @@ def esc(s: str) -> str:
 
 def build() -> int:
     cfg = json.loads((ROOT / "canon" / "characters.json").read_text(encoding="utf-8"))
+    measurements = json.loads((ROOT / "canon/measurements.json").read_text())
     packs, decks = cfg["packs"], cfg["decks"]
     updated = cfg["updated"]
     seen: set[str] = set()
@@ -60,6 +62,8 @@ def build() -> int:
                 n += 1
                 d["count"] += 1
                 cid = slug(f'{d["id"]}-{c["name"]}')
+                if c.get("key"):
+                    cid = slug(d["id"] + "-" + c["key"])
                 while cid in seen:
                     cid += "-2"
                 seen.add(cid)
@@ -69,12 +73,21 @@ def build() -> int:
                 body_img = f"assets/img/canon/{cid}-body.webp"
                 c["face_img"] = face_img if (ROOT / face_img).is_file() else ""
                 c["body_img"] = body_img if (ROOT / body_img).is_file() else ""
+                portrait = f"assets/img/portraits/{cid}.png" if c.get("portrait_only") or (cid.startswith("uc2-") and (ROOT / f"assets/img/portraits/{cid}.png").is_file()) else ""
+                if portrait and not (ROOT / portrait).is_file():
+                    raise FileNotFoundError(portrait)
+                c["portrait"] = portrait
+                c.update(measurements.get(cid, {}))
                 flat.append({
+                    "triangles": c.get("triangles"), "mesh": c.get("mesh"),
                     "id": cid, "name": c["name"], "game": c.get("game", ""), "deck": d["id"],
                     "group": g["title"], "status": c["status"], "note": c.get("note", ""),
+                    **({"reuse": c["reuse"]} if c.get("reuse") else {}),
+                    **({"pending": c["pending"]} if c.get("pending") else {}),
                     "ported_in": [{"title": packs[p]["title"], "url": packs[p]["url"]} for p in c["packs"]],
                     "url": f"{SITE}/canon.html#{cid}", "lore": c["lore"],
-                    "image": f"{SITE}/{c['face_img']}" if c["face_img"] else (f"{SITE}/{c['body_img']}" if c["body_img"] else ""),
+                    "portrait_image": f"{SITE}/{portrait}" if portrait else "",
+                    "image": f"{SITE}/{portrait}" if c.get("portrait_only") else f"{SITE}/{c['face_img']}" if c["face_img"] else (f"{SITE}/{c['body_img']}" if c["body_img"] else ""),
                     "face_image": f"{SITE}/{c['face_img']}" if c["face_img"] else "",
                     "body_image": f"{SITE}/{c['body_img']}" if c["body_img"] else "",
                 })
@@ -99,6 +112,15 @@ def build() -> int:
                 ported = " ".join(
                     f'<a href="{esc(packs[p]["url"])}" target="_blank" rel="noopener noreferrer">{esc(packs[p]["title"])}</a>'
                     for p in c["packs"])
+                pack_label = "PENDING" if c.get("pending") else "PORTED"
+                if c.get("pending"):
+                    ported = esc(c["pending"])
+                if c.get("reuse"):
+                    pack_label, ported = "REUSES", esc(c["reuse"])
+                if c.get("portrait_only"):
+                    pack_label, ported = "SOURCE", "Portrait only"
+                measure = (f'{c["triangles"]:,} triangles' if c.get("triangles") else "No verified mesh")
+                filters = c["status"] + (" pending" if c.get("pending") else "")
                 note = f'<p class="cn-note">{esc(c["note"])}</p>' if c.get("note") else ""
                 game = esc(c.get("game", ""))
                 pic = ""
@@ -117,16 +139,26 @@ def build() -> int:
                 elif c["face_img"] or c["body_img"]:
                     only = c["face_img"] or c["body_img"]
                     pic = f'<img class="cn-portrait" src="{only}" alt="{esc(c["name"])}" width="600" height="800" loading="lazy" decoding="async">'
+                elif c["portrait"]:
+                    pic = (f'<figure class="cn-original"><a href="{c["portrait"]}">'
+                           f'<img loading="lazy" decoding="async" width="64" height="64" src="{c["portrait"]}" alt="{esc(c["name"])} original portrait"></a>'
+                           '<figcaption>Original portrait · 64 × 64</figcaption></figure>')
+                    measure = ""
+                if c["body_img"]:
+                    pic += f'<a class="cn-compare" href="compendium.html?pair={c["id"]}&amp;shot=body">Compare +</a>'
+                if c["portrait"] and c["body_img"]:
+                    note += (f'<a class="cn-icon-source" href="{c["portrait"]}"><img src="{c["portrait"]}" '
+                             f'alt="{esc(c["name"])} Xbox portrait" width="64" height="64" loading="lazy" decoding="async">Original Xbox portrait</a>')
                 body.append(
-                    f'<article class="cn-entry hud-panel" id="{c["id"]}" data-deck="{d["id"]}" data-eng="{c["status"]}">'
+                    f'<article class="cn-entry hud-panel" id="{c["id"]}" data-deck="{d["id"]}" data-eng="{filters}">'
                     f'<header class="cn-entry-head"><span class="cn-entry-no">#{c["n"]:03d}</span>'
                     f'<span class="cn-eng cn-st-{c["status"]}" title="{esc(tip)}">{label}</span>'
                     f'<a class="cn-permalink" href="#{c["id"]}" aria-label="Link to {esc(c["name"])}">#</a></header>'
                     f'{pic}'
                     f'<h4 class="cn-entry-title">{esc(c["name"])}</h4>'
                     f'<p class="cn-meta">{game}<span aria-hidden="true"> · </span>{esc(g["title"])}</p>'
-                    f'{note}'
-                    f'<dl class="cn-links"><dt>PORTED</dt><dd>{ported}</dd>'
+                    f'<p class="cn-measure">{measure}</p>{note}'
+                    f'<dl class="cn-links"><dt>{pack_label}</dt><dd>{ported}</dd>'
                     f'<dt>LORE</dt><dd><a href="{esc(c["lore"])}" target="_blank" rel="noopener noreferrer">Liandri Archives</a></dd></dl>'
                     f'</article>')
             body.append("</div></div>")
@@ -148,7 +180,7 @@ def build() -> int:
 
     # ---- canon.md
     md = ["# urPackage Unreal Canon: character index\n",
-          f"> {len(flat)} known and found characters from the Unreal series, each one ported by urPackage. "
+          f"> {len(flat)} known and found characters from the Unreal series, including pending additions. "
           f"Updated {updated}. Web version: {SITE}/canon.html\n",
           "Status: " + "; ".join(f"{v[0]} = {v[1]}" for v in STATUS.values()) + "\n",
           "Not affiliated with or endorsed by Epic Games. Characters belong to their owners. "
@@ -159,8 +191,15 @@ def build() -> int:
             md.append(f"\n### {g['title']}\n" + (f"\n{g['note']}\n" if g["note"] else ""))
             for c in g["chars"]:
                 ported = ", ".join(f"[{packs[p]['title']}]({packs[p]['url']})" for p in c["packs"])
+                pack_note = f"Pending release in {c['pending']}" if c.get("pending") else f"Ported in {ported}"
+                if c.get("reuse"):
+                    pack_note = f"Reuses {c['reuse']}"
+                if c.get("portrait_only"):
+                    pack_note = f"[Original portrait]({SITE}/{c['portrait']})"
+                if c.get("triangles"):
+                    pack_note += f" · {c['triangles']:,} triangles"
                 extra = f" {c['note']}" if c.get("note") else ""
-                md.append(f"- **{c['name']}** ({STATUS[c['status']][0].lower()}).{extra} Ported in: {ported}. "
+                md.append(f"- **{c['name']}** ({STATUS[c['status']][0].lower()}).{extra} {pack_note}. "
                           f"[Entry]({SITE}/canon.html#{c['id']})")
     (ROOT / "canon.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"canon: {len(flat)} characters in {len(decks)} decks")

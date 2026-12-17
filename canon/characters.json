@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "packs": {
   "ut99": {
    "title": "Unreal Tournament (1999) Roster",
@@ -16,18 +16,6 @@
   "hebeny": {
    "title": "Hebeny (UC1 Memphis)",
    "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
-  },
-  "robots": {
-   "title": "UT99 Robots for UT3",
-   "url": "https://www.moddb.com/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss"
-  },
-  "cathode": {
-   "title": "Cathode & Divisor for UT3",
-   "url": "https://www.moddb.com/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3"
-  },
-  "crow": {
-   "title": "Mr. Crow & Harlequin for UT3",
-   "url": "https://www.moddb.com/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3"
   }
  },
  "decks": [
@@ -853,7 +841,7 @@
       },
       {
        "name": "Rampage",
-       "note": "Dreamcast War Machine character with his own taunts.",
+       "note": "Dreamcast War Machine character with his own taunts. PS2 DM-Flux uses the WarBoss class for the same name.",
        "status": "console",
        "packs": [
         "ut99"
@@ -877,17 +865,448 @@
       },
       {
        "name": "SuperFly",
-       "note": "Unused Arena Warrior face. Only its portrait survives.",
+       "note": "A portrait survives as Warr5SuperFly in tskmskins.",
        "status": "found",
+       "packs": [],
+       "game": "Unreal Tournament (1999)",
+       "portrait_only": true
+      },
+      {
+       "name": "Maime",
+       "note": "A portrait survives as goth5maime in FCommandoSkins.",
+       "status": "found",
+       "packs": [],
+       "game": "Unreal Tournament (1999)",
+       "portrait_only": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps2",
+   "title": "PlayStation 2 bot appearances",
+   "code": "PS2",
+   "blurb": "Team and match lists in the US and PAL versions of Unreal Tournament. Entries describe bot appearances. Triangle counts refer to the displayed ports.",
+   "groups": [
+    {
+     "title": "Team and match records",
+     "note": "The same name can have different faces and bodies. Open the PS2 map rosters to check individual slots.",
+     "chars": [
+      {
+       "key": "ada",
+       "name": "Ada (PS2)",
+       "note": "BigGirl · Venm skin with the Tara face. Venom.",
+       "status": "ps2",
        "packs": [
         "ut99"
        ],
        "game": "Unreal Tournament (1999)"
       },
       {
-       "name": "Maime",
-       "note": "Unused PS2 Necris face. Portrait only.",
-       "status": "found",
+       "key": "anna",
+       "name": "Anna (PS2)",
+       "note": "FCommNew · cmdo skin with the Anna face. Dark Phalanx.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "annaka",
+       "name": "Annaka (PS2)",
+       "note": "BigGirl · fbth skin with the Annaka face. DM-Coagulate, DM-Core, DM-Turbine.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "archon",
+       "name": "Archon (PS2)",
+       "note": "HvyCommando · cmdo skin with the Nickolai face. DM-Pressure.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "arkon",
+       "name": "Arkon (PS2)",
+       "note": "RawSoldier · RawS skin with the Arkon face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "arnold",
+       "name": "Arnold (PS2)",
+       "note": "RawSoldier · RawS skin with the Slain face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "arys",
+       "name": "Arys (PS2)",
+       "note": "BigGirl · army skin with the Rylisa face. DM-Brickyard, DM-Curse.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "boris",
+       "name": "Boris (PS2)",
+       "note": "HvyCommando · daco skin with the Boris face. Blood Reavers.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "botanika",
+       "name": "Botanika (PS2)",
+       "note": "RawSoldier · RawS skin with the Arkon face. DM-Liandri.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "bruce",
+       "name": "Bruce (PS2)",
+       "note": "RawSoldier · RawS skin with the Bruce face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "cadaver",
+       "name": "Cadaver (PS2)",
+       "note": "GothSoldier · goth skin with the Necrotic face. DM-Deck16.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "calameth",
+       "name": "Calameth (PS2)",
+       "note": "HvyCommando · daco skin with the Luthor face. DM-Hood, DM-Stalwart.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "cathode",
+       "name": "Cathode (PS2)",
+       "note": "BigGirl · fwar skin with the Cathode face. War Machine, DM-Zeto.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "cilia",
+       "name": "Cilia (PS2)",
+       "note": "BigGirl · Venm skin with the Cilia face. Venom.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "darhl",
+       "name": "Darhl (PS2)",
+       "note": "RawSoldier · RawS skin with the Manwell face. DM-Tempest.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "divisor",
+       "name": "Divisor (PS2)",
+       "note": "BigGirl · fwar skin with the Fury face. War Machine.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "dovienya",
+       "name": "Dovienya (PS2)",
+       "note": "BigGirl · fbth skin with the Ryanna face. DM-Liandri.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "enigma",
+       "name": "Enigma (PS2)",
+       "note": "BigGirl · fwar skin with the Fury face. War Machine.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "fuego",
+       "name": "Fuego (PS2)",
+       "note": "HvyCommando · daco skin with the Boris face. DM-KGalleon.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "function",
+       "name": "Function (PS2)",
+       "note": "BigGirl · fwar skin with the Lilith face. War Machine.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "gilfred",
+       "name": "Gilfred (PS2)",
+       "note": "HvyCommando · daco skin with the Graves face. DM-Tempest.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "grail",
+       "name": "Grail (PS2)",
+       "note": "GothSoldier · goth skin with the Grail face. Black Legion.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "iyrash",
+       "name": "Iyrash (PS2)",
+       "note": "FCommNew · cmdo skin with the Gromida face. Dark Phalanx.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "krath",
+       "name": "Krath (PS2)",
+       "note": "GothSoldier · goth skin with the Kragoth face. Black Legion, DM-CanyonFear, DM-Codex.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "loque",
+       "name": "Loque (PS2)",
+       "note": "GothSoldier · goth skin with the Malakai face. DM-Curse.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "lugar",
+       "name": "Lugar (PS2)",
+       "note": "RawSoldier · RawS skin with the Manwell face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "malakai",
+       "name": "Malakai (PS2)",
+       "note": "GothSoldier · goth skin with the Malakai face. Black Legion.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "manwell",
+       "name": "Manwell (PS2)",
+       "note": "RawSoldier · RawS skin with the Manwell face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "matrix",
+       "name": "Matrix (PS2)",
+       "note": "WarMachine · hkil skin with the Matrix face. War Machine, DM-Loathing, DM-Zeto.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "necroth",
+       "name": "Necroth (PS2)",
+       "note": "GothSoldier · goth skin with the Necrotic face. Black Legion.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "nikita",
+       "name": "Nikita (PS2)",
+       "note": "FCommNew · cmdo skin with the Nikita face. Dark Phalanx.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "ramirez",
+       "name": "Ramirez (PS2)",
+       "note": "HvyCommando · daco skin with the Ramirez face. Blood Reavers.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "raven",
+       "name": "Raven (PS2)",
+       "note": "RawSoldier · RawS skin with the Bruce face. DM-Pressure.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "rolph",
+       "name": "Rolph (PS2)",
+       "note": "RawSoldier · RawS skin with the Kregore face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "saul",
+       "name": "Saul (PS2)",
+       "note": "RawSoldier · RawS skin with the Kregore face. Raw Steel.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "silicon",
+       "name": "Silicon (PS2)",
+       "note": "War Machine team roster. The StrongFemSoldier class uses the BigGirl mesh, fwar skin and Lilith face.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "silicon-ladder",
+       "name": "Silicon (match list)",
+       "note": "DM-Zeto lists Silicon with Tensor’s War Machine appearance. DM-Core lists the same combination in slot four, beyond its three-bot count. The render reuses Tensor.",
+       "status": "ps2",
+       "packs": [],
+       "game": "Unreal Tournament (1999)",
+       "reuse": "Tensor PS2"
+      },
+      {
+       "key": "slain",
+       "name": "Slain (PS2)",
+       "note": "RawSoldier · RawS skin with the Slain face. Raw Steel, DM-Core, DM-Turbine, DM-Tutorial.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "tajheri",
+       "name": "Tajheri (PS2)",
+       "note": "FCommNew · daco skin with the Jayce face. DM-Tempest.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "tara",
+       "name": "Tara (PS2)",
+       "note": "BigGirl · Venm skin with the Tara face. Venom.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "tensor",
+       "name": "Tensor (PS2)",
+       "note": "WarMachine · hkil skin with the Tensor face. War Machine, DM-Core, DM-Zeto.",
+       "status": "ps2",
+       "packs": [
+        "ut99"
+       ],
+       "game": "Unreal Tournament (1999)"
+      },
+      {
+       "key": "vector",
+       "name": "Vector (PS2)",
+       "note": "WarMachine · hkil skin with the Vector face. War Machine, DM-Sorayama, DM-Loathing, DM-Zeto.",
+       "status": "ps2",
        "packs": [
         "ut99"
        ],
@@ -1425,21 +1844,6 @@
        "name": "Nali Windstalker",
        "note": "An unused Nali body and head in the game files, made playable.",
        "status": "found",
-       "packs": [
-        "uc2"
-       ],
-       "game": "Unreal Championship 2"
-      }
-     ]
-    },
-    {
-     "title": "urPackage variants",
-     "note": "Built from original UC2 parts.",
-     "chars": [
-      {
-       "name": "Anubis No Helm",
-       "note": "Anubis's armored body with his unhelmeted head.",
-       "status": "variant",
        "packs": [
         "uc2"
        ],
@@ -2096,76 +2500,416 @@
    ]
   },
   {
-   "id": "crossover",
-   "code": "X09",
-   "title": "Classic UT3 ports (2009-2010)",
-   "blurb": "Characters from older Unreal games that urPackage brought into UT3.",
+   "id": "preview",
+   "code": "1.1",
+   "title": "UT99 Roster v1.1 preview",
+   "blurb": "These 42 additions are in the local build. Release is pending. Each entry identifies the original source and the model used in the pack.",
    "groups": [
     {
-     "title": "From Unreal Tournament (1999)",
+     "title": "Beta skins",
      "note": "",
      "chars": [
       {
-       "name": "Xan Mark I",
-       "status": "shipped",
-       "packs": [
-        "robots"
-       ],
-       "game": "Unreal Tournament (1999)"
+       "name": "Raven (Retro)",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "ravenretro",
+       "note": "RavenRetro uses Soldier with RavenRetro_Body."
       },
       {
-       "name": "Xan Mark II",
-       "status": "shipped",
-       "packs": [
-        "robots"
-       ],
-       "game": "Unreal Tournament (1999)"
+       "name": "Soldier V21",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "soldierv21",
+       "note": "SoldierV21 uses Soldier with SoldierV21_Body."
       },
       {
-       "name": "WarBoss",
-       "status": "shipped",
-       "packs": [
-        "robots"
-       ],
-       "game": "Unreal Tournament (1999)"
+       "name": "Kregore (eyepatch)",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "kregorebeta",
+       "note": "KregoreBeta uses Soldier with KregoreBeta_Body."
+      },
+      {
+       "name": "Manwell Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "manwellbeta",
+       "note": "ManwellBeta uses Soldier with ManwellBeta_Body."
+      },
+      {
+       "name": "Slain Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "slainbeta",
+       "note": "SlainBeta uses Soldier with SlainBeta_Body."
+      },
+      {
+       "name": "Harlin Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "harlinbeta",
+       "note": "HarlinBeta uses Soldier with HarlinBeta_Body."
+      },
+      {
+       "name": "Malcom Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "malcombeta",
+       "note": "MalcomBeta uses Soldier with MalcomBeta_Body."
+      },
+      {
+       "name": "Othello Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "othellobeta",
+       "note": "OthelloBeta uses Soldier with OthelloBeta_Body."
+      },
+      {
+       "name": "Goth Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gothbeta",
+       "note": "GothBeta uses Commando with GothBeta_Body."
+      },
+      {
+       "name": "Dacoma Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "dacomabeta",
+       "note": "DacomaBeta uses Commando with DacomaBeta_Body."
+      },
+      {
+       "name": "Blake Early Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "blakeearlybeta",
+       "note": "BlakeEarlyBeta uses Commando with BlakeEarlyBeta_Body."
+      },
+      {
+       "name": "Gorn Early Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gornearlybeta",
+       "note": "GornEarlyBeta uses Commando with GornEarlyBeta_Body."
+      },
+      {
+       "name": "Nickolai Early Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "nickolaiearlybeta",
+       "note": "NickolaiEarlyBeta uses Commando with NickolaiEarlyBeta_Body."
+      },
+      {
+       "name": "Boris Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "borisbeta",
+       "note": "BorisBeta uses Commando with BorisBeta_Body."
+      },
+      {
+       "name": "Luthor Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "luthorbeta",
+       "note": "LuthorBeta uses Commando with LuthorBeta_Body."
+      },
+      {
+       "name": "Ramirez Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "ramirezbeta",
+       "note": "RamirezBeta uses Commando with RamirezBeta_Body."
+      },
+      {
+       "name": "Kragoth Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "kragothbeta",
+       "note": "KragothBeta uses Commando with KragothBeta_Body."
+      },
+      {
+       "name": "Malakai Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "malakaibeta",
+       "note": "MalakaiBeta uses Commando with MalakaiBeta_Body."
+      },
+      {
+       "name": "Commando V21",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "commandov21",
+       "note": "CommandoV21 uses Commando with CommandoV21_Body."
+      },
+      {
+       "name": "Blake Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "blakebeta",
+       "note": "BlakeBeta uses Commando with BlakeBeta_Body."
+      },
+      {
+       "name": "Gorn Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gornbeta",
+       "note": "GornBeta uses Commando with GornBeta_Body."
+      },
+      {
+       "name": "Nickolai Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "nickolaibeta",
+       "note": "NickolaiBeta uses Commando with NickolaiBeta_Body."
+      },
+      {
+       "name": "Anna Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "annabeta",
+       "note": "AnnaBeta uses FemaleCommando with AnnaBeta_Body."
+      },
+      {
+       "name": "Ivana Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "ivanabeta",
+       "note": "IvanaBeta uses FemaleCommando with IvanaBeta_Body."
+      },
+      {
+       "name": "Gromida Beta",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gromidabeta",
+       "note": "GromidaBeta uses FemaleCommando with GromidaBeta_Body."
+      },
+      {
+       "name": "Purple Babe",
+       "game": "Unreal Tournament (1999)",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "purplebabe",
+       "note": "PurpleBabe uses FemaleSoldier with PurpleBabe_Body."
       }
      ]
     },
     {
-     "title": "From UT2004",
+     "title": "Unused skin sets",
      "note": "",
      "chars": [
       {
-       "name": "Cathode",
-       "packs": [
-        "cathode"
-       ],
-       "status": "shipped",
-       "game": "Unreal Tournament 2004"
+       "name": "Goth Fem1",
+       "game": "Unreal Tournament (1999)",
+       "status": "found",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gothfem1",
+       "note": "GothFem1 uses FemaleCommando with GothFem1_Body."
       },
       {
-       "name": "Divisor",
-       "packs": [
-        "cathode"
-       ],
-       "status": "shipped",
-       "game": "Unreal Tournament 2004"
+       "name": "Goth Fem2",
+       "game": "Unreal Tournament (1999)",
+       "status": "found",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gothfem2",
+       "note": "GothFem2 uses FemaleCommando with GothFem2_Body."
       },
       {
-       "name": "Mr. Crow",
-       "packs": [
-        "crow"
-       ],
-       "status": "shipped",
-       "game": "Unreal Tournament 2004"
+       "name": "Goth Fem3",
+       "game": "Unreal Tournament (1999)",
+       "status": "found",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "gothfem3",
+       "note": "GothFem3 uses FemaleCommando with GothFem3_Body."
       },
       {
-       "name": "Harlequin",
-       "packs": [
-        "crow"
-       ],
-       "status": "shipped",
-       "game": "Unreal Tournament 2004"
+       "name": "Dacoma Fem",
+       "game": "Unreal Tournament (1999)",
+       "status": "found",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "dacomafem",
+       "note": "DacomaFem uses FemaleCommando with DacomaFem_Body."
+      }
+     ]
+    },
+    {
+     "title": "PlayStation 2 models",
+     "note": "",
+     "chars": [
+      {
+       "name": "Skaarj Warrior PS2",
+       "game": "Unreal Tournament (1999)",
+       "status": "ps2",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "skaarjwarriorps2",
+       "note": "SkaarjWarriorPS2 uses PS2Skaarj with SkaarjWarriorPS2_Body."
+      },
+      {
+       "name": "Pit Fighter PS2",
+       "game": "Unreal Tournament (1999)",
+       "status": "ps2",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "pitfighterps2",
+       "note": "PitFighterPS2 uses PS2Skaarj with PitFighterPS2_Body."
+      },
+      {
+       "name": "Cyborg Skaarj PS2",
+       "game": "Unreal Tournament (1999)",
+       "status": "ps2",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "cyborgskaarjps2",
+       "note": "CyborgSkaarjPS2 uses PS2Skaarj with CyborgSkaarjPS2_Body."
+      },
+      {
+       "name": "Female PS2",
+       "game": "Unreal Tournament (1999)",
+       "status": "ps2",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "femaleps2",
+       "note": "FemalePS2 uses FemalePS2 with FemalePS2_Body."
+      },
+      {
+       "name": "War Boss PS2",
+       "game": "Unreal Tournament (1999)",
+       "status": "ps2",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "warbossps2",
+       "note": "Rampage in the DM-Flux challenge. The WarBoss class assigns WarMachineBoss and WarBossSkin. Its roster also lists hkil and Tensor."
+      }
+     ]
+    },
+    {
+     "title": "UMS Space Marines",
+     "note": "",
+     "chars": [
+      {
+       "name": "Space Marine",
+       "game": "Return to Na Pali",
+       "status": "npc",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "spacemarine",
+       "note": "SpaceMarine uses SpaceMarine with SpaceMarine_Body."
+      },
+      {
+       "name": "Space Marine Arctic",
+       "game": "Return to Na Pali",
+       "status": "npc",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "spacemarinearctic",
+       "note": "SpaceMarineArctic uses SpaceMarine with SpaceMarineArctic_Body."
+      },
+      {
+       "name": "Space Marine Desert",
+       "game": "Return to Na Pali",
+       "status": "npc",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "spacemarinedesert",
+       "note": "SpaceMarineDesert uses SpaceMarine with SpaceMarineDesert_Body."
+      },
+      {
+       "name": "Space Marine Jungle",
+       "game": "Return to Na Pali",
+       "status": "npc",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "spacemarinejungle",
+       "note": "SpaceMarineJungle uses SpaceMarine with SpaceMarineJungle_Body."
+      }
+     ]
+    },
+    {
+     "title": "1997 alpha",
+     "note": "",
+     "chars": [
+      {
+       "name": "Woman Alpha",
+       "game": "Unreal",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "womanalpha",
+       "note": "WomanAlpha uses WomanAlpha with WomanAlpha_Body."
+      },
+      {
+       "name": "BigMan (alpha)",
+       "game": "Unreal",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "bigmanalpha",
+       "note": "BigManAlpha uses BigManAlpha with BigManAlpha_Body."
+      },
+      {
+       "name": "Skaarj Alpha",
+       "game": "Unreal",
+       "status": "prototype",
+       "packs": [],
+       "pending": "UT99 Roster v1.1",
+       "key": "skaarjalpha",
+       "note": "SkaarjAlpha uses SkaarjAlpha with SkaarjAlpha_Body."
       }
      ]
     }

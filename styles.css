@@ -1428,7 +1428,7 @@ code {
   .history-list li { grid-template-columns: 1fr; gap: 2px; }
 }
 
-/* Maker headshot (same photo used on every Jared Fisher surface) */
+/* Maker headshot (same photo used on every urPackage surface) */
 .maker-id { display: flex; align-items: center; gap: 20px; }
 .maker-id .section-intro { margin: 0; }
 .maker-headshot { width: 96px; height: 96px; border-radius: 50%; border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(255, 182, 28, 0.15); flex: none; display: block; }

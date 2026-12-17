@@ -3,7 +3,7 @@
 
 Reads:
   canon/characters.json
-  /home/jaredf/Documents/Unrealizer/mod-pack-renders/*/manifest.json
+  RENDER_ROOT/*/manifest.json
 
 Writes:
   work/canon-renders/<id>-{face,body}.png     (NAS-backed raw renders)
@@ -25,12 +25,13 @@ import socket
 import subprocess
 import sys
 import time
+import tempfile
 from pathlib import Path
 from PIL import Image
 
 
 def _load_brand_mod():
-    p = Path("/home/jaredf/Projects/urpackage-automation/bin/upk-brand-rebuild")
+    p = Path(os.environ["UPK_BRAND_REBUILD"])
     loader = importlib.machinery.SourceFileLoader("upk_brand_rebuild", str(p))
     spec = importlib.util.spec_from_loader(loader.name, loader)
     mod = importlib.util.module_from_spec(spec)
@@ -38,23 +39,15 @@ def _load_brand_mod():
     return mod
 
 ROOT = Path(__file__).resolve().parent.parent
-UNREALIZER_BIN = Path("/home/jaredf/Projects/Unrealizer/target/release/unrealizer")
-VIEWER_BIN = Path("/home/jaredf/Projects/Unrealizer/target/release/unrealizer-viewer")
-LOGO_LOCKUP = Path("/home/jaredf/Projects/brand-assets/urpackage/logos/logo_lockup_transparent.png")
-RENDER_ROOT = Path("/home/jaredf/Documents/Unrealizer/mod-pack-renders")
-UT2004_DIR = Path("/home/jaredf/.local/share/Steam/steamapps/common/Unreal Tournament 2004")
-
+# Set CANON_RENDER_ROOT and UT2004_DIR to the local manifests and game install.
+# CANON_PACKAGE_DIRS is an optional OS-separated list of extra package roots.
+UNREALIZER_BIN = Path(os.getenv("UNREALIZER_BIN") or shutil.which("unrealizer") or "unrealizer")
+VIEWER_BIN = Path(os.getenv("VIEWER_BIN") or shutil.which("unrealizer-viewer") or "unrealizer-viewer")
+RENDER_ROOT = Path(os.getenv("CANON_RENDER_ROOT", "mod-pack-renders"))
+UT2004_DIR = Path(os.getenv("UT2004_DIR", "UT2004"))
 PKG_SEARCH_DIRS = [
-    UT2004_DIR / "Animations",
-    UT2004_DIR / "Textures",
-    UT2004_DIR / "System",
-    UT2004_DIR / "StaticMeshes",
-    Path("/home/jaredf/Projects/UT3 Characters for UT2004/work/07_release/relzip/Animations"),
-    Path("/home/jaredf/Projects/UT3 Characters for UT2004/work/07_release/relzip/Textures"),
-    Path("/home/jaredf/Projects/UT3 Characters for UT2004/work/07_release/relzip/System"),
-    Path("/home/jaredf/Projects/UC2 Characters for UT2004/work/05_package/install/System"),
-    Path("/home/jaredf/Projects/UC2 Characters for UT2004/work/05_package/install/Textures"),
-    Path("/home/jaredf/Projects/UC1 Characters for UT2004/work/build/phase1"),
+    *(UT2004_DIR / name for name in ("Animations", "Textures", "System", "StaticMeshes")),
+    *(Path(d) for d in os.getenv("CANON_PACKAGE_DIRS", "").split(os.pathsep) if d),
 ]
 
 MANIFESTS = {
@@ -235,7 +228,7 @@ def build_canon_plan() -> list[dict]:
                         slug(c["name"].replace("'", "")),
                         slug(base.replace("'", "")),
                     }
-                    for src in DECK_TO_SRCS[d["id"]]:
+                    for src in DECK_TO_SRCS.get(d["id"], []):
                         for i, nm, s, r in by_src[src]:
                             s_clean = re.sub(r"-(ut3|uc2|ut99|ps2|dc|u1)$", "", s)
                             if s in cands or s_clean in cands:
@@ -265,8 +258,8 @@ class ViewerSession:
         self.viewer: subprocess.Popen | None = None
         self.addr = ""
         self.token = ""
-        self.cfg_dir = Path(f"/tmp/canon-viewer-cfg-{os.getpid()}")
-        self.bridge_file = Path(f"/tmp/canon-bridge-{os.getpid()}.json")
+        self.cfg_dir = Path(tempfile.gettempdir()) / f"canon-viewer-cfg-{os.getpid()}"
+        self.bridge_file = Path(tempfile.gettempdir()) / f"canon-bridge-{os.getpid()}.json"
 
     def __enter__(self) -> "ViewerSession":
         shutil.rmtree(self.cfg_dir, ignore_errors=True)
@@ -370,7 +363,7 @@ def render_character(
     if anim and anim != "bind_pose":
         sess.cmd({"op": "animation", "animation": anim, "playing": False, "frame": frame})
 
-    scratch = Path("/tmp/canon-gltf") / cid
+    scratch = Path(tempfile.gettempdir()) / "canon-gltf" / cid
     shutil.rmtree(scratch, ignore_errors=True)
     scratch.mkdir(parents=True, exist_ok=True)
     try:
@@ -493,9 +486,9 @@ def main() -> int:
     cfg = brand.load_config()
 
     # Stage large NAS UC2 texture pack locally in /tmp if UC2 characters are in this batch
-    uc2_cache = Path("/tmp/canon-uc2-cache")
+    uc2_cache = Path(tempfile.gettempdir()) / "canon-uc2-cache"
     if any(item["deck"] == "uc2" for item in work):
-        uc2_tex_src = Path("/home/jaredf/Projects/UC2 Characters for UT2004/work/05_package/install/Textures/T_CharacterSkins.utx")
+        uc2_tex_src = Path(os.getenv("UC2_SKIN_PACKAGE", str(UT2004_DIR / "Textures" / "T_CharacterSkins.utx")))
         if uc2_tex_src.exists():
             uc2_cache.mkdir(parents=True, exist_ok=True)
             cached = uc2_cache / uc2_tex_src.name

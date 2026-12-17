@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character compendium • Unreal Canon • urPackage</title>
+<meta name="description" content="Compare Unreal character models, prototype builds, script references and urPackage roster records.">
+<link rel="canonical" href="https://urpackage.net/compendium.html">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="canon.css?v=304">
+<link rel="stylesheet" href="compendium.css">
+  <meta name="color-scheme" content="dark light">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="hud-bg" aria-hidden="true">
+    <div class="hud-hex"></div>
+    <div class="hud-sweep"></div>
+    <div class="hud-scanlines"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="./" aria-label="urPackage home">
+        <picture class="lockup-night"><source srcset="assets/img/urpackage-lockup.webp" type="image/webp"><img src="assets/img/urpackage-lockup.png" alt="urPackage" width="336" height="96"></picture><picture class="lockup-day"><source srcset="assets/img/urpackage-lockup-day.webp" type="image/webp"><img src="assets/img/urpackage-lockup-day.png" alt="urPackage" width="336" height="96" loading="lazy"></picture>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="./#unrealizer">Unrealizer</a>
+        <a href="./#showcases">Recipe Gallery</a>
+        <a href="./#packs">Released Packs</a>
+        <a href="./#workshop">Workshop</a>
+        <a href="canon.html" aria-current="page">Canon</a>
+        <a href="commissions.html">Commissions</a>
+        <a href="./#links">Links</a>
+        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.32" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
+      </nav>
+      <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch to day mode" title="Switch to day mode" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </div>
+  </header>
+
+
+<main id="main-content" class="container archive">
+ <div class="hud-kicker"><a href="canon.html">← UNREAL CANON</a> // ARCHIVE</div>
+ <h1 class="hero-title">Character <span class="gold-accent">compendium</span></h1>
+ <p class="intro">Explore official Unreal games and development builds, including guests, cut characters and unused skins. Pack records are for comparison only.</p>
+ <div class="paths"><a href="ps2.html">PS2 map rosters ↗</a><a href="?pair=ps2-silicon,ps2-silicon-ladder">Silicon variants ↗</a><a href="?scope=xbox">Xbox builds ↗</a><a href="?scope=xbox&amp;pair=uc2-7bea5c15dd50ad1a,console-3dad91020666f357&amp;shot=body">Iron Spirit changes ↗</a><a href="?scope=portraits">Original portraits ↗</a><a href="?pair=ut99-kregore,preview-kregorebeta&amp;shot=body">Compare Kregore ↗</a><a href="canon.html?engine=pending">UT99 v1.1 preview ↗</a> <button data-find="u2-alpha411" data-kind="Script">Alpha 411 scripts</button> <button data-find="1995 monster demo">1995 demo</button> <button data-find="Female2" data-kind="Model">Female2 comparison</button></div>
+ <details><summary>How to read these records</summary>
+ <p>Characters shows skeletal characters and playable vertex models. Rigged only hides the vertex models. Playable in source uses original roster evidence. The ported version can have a different rig. Research includes props, detached parts, script references and unverified models.</p>
+ <p>A single character can have several models, skins, scripts and rig records. File evidence proves an asset exists. It does not establish that players could select it. Some exports are props, costume parts or temporary models. A script image shows its assigned mesh, which can be a placeholder.</p>
+ <p>“In pack files” means a local player definition exists. “Pack mesh” means a package and mesh match a player definition, without confirming the skin. “Stock reuse” means an existing UT2004 appearance was reused. Deferred additions are outside the current roster. Unverified records have no confirmed status for that exact version.</p>
+ <p>Mesh comparisons use exported position and index buffers. Vertex order and triangulation can affect the result. Texture comparisons use decoded RGBA pixels. Missing textures and invisible materials can make a render look incomplete. Rig evidence comes from skeletal exports and joint weights. Weighted anatomy is a screening tool and may miss unusual characters.</p>
+ </details>
+ <aside id="compare" hidden class="hud-panel"></aside>
+ <section class="controls hud-panel" aria-label="Search the compendium">
+  <label>Show<select id="scope"><option value="characters">Characters</option><option value="rigged">Rigged only</option><option value="playable">Playable in source</option><option value="vertex">Playable vertex models</option><option value="xbox">Championship Xbox research</option><option value="portraits">Portraits only</option><option value="research">All research</option></select></label>
+  <label>Search<input type="search" id="query" placeholder="Name, build, package, class…" autocomplete="off"></label>
+  <label>Record<select id="kind"><option value="">All records</option></select></label>
+  <label>Game evidence<select id="game"><option value="">All evidence</option></select></label>
+  <label>Pack status<select id="pack"><option value="">All statuses</option></select></label>
+  <label>Compare<select id="tags"><option value="">All findings</option></select></label>
+  <button id="reset">Reset</button>
+ </section>
+ <p id="scopeNote"></p>
+ <div class="bar" id="results"><strong id="count" aria-live="polite"></strong><div><button id="face" aria-pressed="true">Face</button><button id="body" aria-pressed="false">Body</button></div></div>
+ <noscript>The interactive archive needs JavaScript. <a href="canon.html">Read the static roster</a>.</noscript>
+ <section class="cards" id="cards" aria-label="Records"></section>
+ <div class="pager"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
+</main>
+<dialog id="zoom"><button id="close">Close ×</button><img alt=""><p></p></dialog>
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand"><strong>urPackage™</strong> — Classic Unreal Engine Tools &amp; Character Packs</p>
+        <p class="footer-note footer-tm">Unreal and Unreal Tournament are trademarks of Epic Games, Inc. Other game names and characters belong to their owners. urPackage is not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher.</p>
+        <p class="footer-note footer-copy">© 2009–2026 urPackage. Fan ports are free and never for sale. <a href="legal.html">Legal &amp; fan content notice</a></p>
+        <p class="footer-note">
+          Commissions cover my own work and time. I don't sell or redistribute copyrighted game files; clients supply source assets from games they own.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="./">Mod Hub home</a>
+        <a href="https://github.com/urpackage-org/Unrealizer" target="_blank" rel="noopener noreferrer">Unrealizer Repo</a>
+        <a href="canon.html">Unreal Canon</a>
+        <a href="legal.html">Legal</a>
+        <a href="https://github.com/urpackage-org/Unrealizer/blob/main/LEGAL.md" target="_blank" rel="noopener noreferrer">Unrealizer LEGAL.md</a>
+      </div>
+    </div>
+  </footer>
+<script src="orbits.js"></script><script src="inspect.js"></script><script src="app.js"></script>
+<script src="data/compendium.js"></script><script src="compendium.js"></script></body></html>
