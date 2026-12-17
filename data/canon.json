@@ -2159,9 +2159,9 @@
    "url": "https://urpackage.net/canon.html#ut99-dominator-ps2",
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dominator",
    "portrait_image": "",
-   "image": "",
-   "face_image": "",
-   "body_image": ""
+   "image": "https://urpackage.net/assets/img/canon/ut99-dominator-ps2-face.webp",
+   "face_image": "https://urpackage.net/assets/img/canon/ut99-dominator-ps2-face.webp",
+   "body_image": "https://urpackage.net/assets/img/canon/ut99-dominator-ps2-body.webp"
   },
   {
    "triangles": 1012,
@@ -3422,9 +3422,9 @@
    "url": "https://urpackage.net/canon.html#unreal-nikita-unreal",
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Nikita",
    "portrait_image": "",
-   "image": "",
-   "face_image": "",
-   "body_image": ""
+   "image": "https://urpackage.net/assets/img/canon/unreal-nikita-unreal-face.webp",
+   "face_image": "https://urpackage.net/assets/img/canon/unreal-nikita-unreal-face.webp",
+   "body_image": "https://urpackage.net/assets/img/canon/unreal-nikita-unreal-body.webp"
   },
   {
    "triangles": 556,
@@ -3647,9 +3647,9 @@
    "url": "https://urpackage.net/canon.html#unreal-ivan-unreal",
    "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ivan",
    "portrait_image": "",
-   "image": "",
-   "face_image": "",
-   "body_image": ""
+   "image": "https://urpackage.net/assets/img/canon/unreal-ivan-unreal-face.webp",
+   "face_image": "https://urpackage.net/assets/img/canon/unreal-ivan-unreal-face.webp",
+   "body_image": "https://urpackage.net/assets/img/canon/unreal-ivan-unreal-body.webp"
   },
   {
    "triangles": 532,
