@@ -472,12 +472,14 @@
  "ut99-xan-mark-ii": {
   "triangles": 1444,
   "mesh": "UT99Chars_Xan.Xan",
-  "ps2_triangles": 1444
+  "ps2_triangles": 1444,
+  "pc_triangles": 998
  },
  "ut99-warboss": {
   "triangles": 1530,
   "mesh": "UT99Chars_WarBoss.WarBoss",
-  "ps2_triangles": 1530
+  "ps2_triangles": 1530,
+  "pc_triangles": 932
  },
  "ut99-damien": {
   "triangles": 935,

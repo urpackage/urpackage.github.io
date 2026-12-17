@@ -2064,6 +2064,7 @@
   {
    "triangles": 1444,
    "mesh": "UT99Chars_Xan.Xan",
+   "pc_triangles": 998,
    "ps2_triangles": 1444,
    "id": "ut99-xan-mark-ii",
    "name": "Xan Mark II",
@@ -2089,6 +2090,7 @@
   {
    "triangles": 1530,
    "mesh": "UT99Chars_WarBoss.WarBoss",
+   "pc_triangles": 932,
    "ps2_triangles": 1530,
    "id": "ut99-warboss",
    "name": "WarBoss",

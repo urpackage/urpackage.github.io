@@ -161,8 +161,8 @@ Official PC bonus characters.
 
 Official PC release of the skeletal console models.
 
-- **Xan Mark II** (bonus pack). Ported in [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518) · PS2 1,444 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#ut99-xan-mark-ii)
-- **WarBoss** (bonus pack). Ported in [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518) · PS2 1,530 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#ut99-warboss)
+- **Xan Mark II** (bonus pack). Ported in [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518) · PC 998 · PS2 1,444 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#ut99-xan-mark-ii)
+- **WarBoss** (bonus pack). Ported in [Unreal Tournament (1999) Roster](https://www.nexusmods.com/unrealtournament2004/mods/2518) · PC 932 · PS2 1,530 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#ut99-warboss)
 
 ### Console only
 
