@@ -328,8 +328,8 @@
   "mesh": "UT99Chars_Kane.Kane"
  },
  "ut99-dominator-ps2": {
-  "triangles": 1012,
-  "mesh": "UT99Chars_Skaarj.Skaarj"
+  "triangles": 2009,
+  "mesh": "UT99Chars_SkaarjBoss.SkaarjBoss"
  },
  "ut99-throk": {
   "triangles": 1012,
@@ -356,8 +356,8 @@
   "mesh": "UT99Chars_FemaleOne.FemaleOne"
  },
  "unreal-nikita-unreal": {
-  "triangles": 972,
-  "mesh": "UT99Chars_FemaleCommando.FemaleCommando"
+  "triangles": 556,
+  "mesh": "UT99Chars_FemaleOne.FemaleOne"
  },
  "unreal-raquel": {
   "triangles": 556,
@@ -392,8 +392,8 @@
   "mesh": "UT99Chars_MaleTwo.MaleTwo"
  },
  "unreal-ivan-unreal": {
-  "triangles": 973,
-  "mesh": "UT99Chars_Soldier.Soldier"
+  "triangles": 532,
+  "mesh": "UT99Chars_MaleTwo.MaleTwo"
  },
  "unreal-kristoph": {
   "triangles": 532,

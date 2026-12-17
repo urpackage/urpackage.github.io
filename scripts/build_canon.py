@@ -78,10 +78,12 @@ def build() -> int:
                     raise FileNotFoundError(portrait)
                 c["portrait"] = portrait
                 c.update(measurements.get(cid, {}))
+                c["anim"] = c.get("anim", g.get("anim", ""))
                 flat.append({
                     "triangles": c.get("triangles"), "mesh": c.get("mesh"),
                     "id": cid, "name": c["name"], "game": c.get("game", ""), "deck": d["id"],
                     "group": g["title"], "status": c["status"], "note": c.get("note", ""),
+                    "original_animation": c["anim"],
                     **({"reuse": c["reuse"]} if c.get("reuse") else {}),
                     **({"pending": c["pending"]} if c.get("pending") else {}),
                     "ported_in": [{"title": packs[p]["title"], "url": packs[p]["url"]} for p in c["packs"]],
@@ -159,6 +161,7 @@ def build() -> int:
                     f'<p class="cn-meta">{game}<span aria-hidden="true"> · </span>{esc(g["title"])}</p>'
                     f'<p class="cn-measure">{measure}</p>{note}'
                     f'<dl class="cn-links"><dt>{pack_label}</dt><dd>{ported}</dd>'
+                    + (f'<dt>ANIM</dt><dd title="How the original game animated this model">{esc(c["anim"])}</dd>' if c["anim"] else "") +
                     f'<dt>LORE</dt><dd><a href="{esc(c["lore"])}" target="_blank" rel="noopener noreferrer">Liandri Archives</a></dd></dl>'
                     f'</article>')
             body.append("</div></div>")
@@ -183,6 +186,10 @@ def build() -> int:
           f"> {len(flat)} known and found characters from the Unreal series, including pending additions. "
           f"Updated {updated}. Web version: {SITE}/canon.html\n",
           "Status: " + "; ".join(f"{v[0]} = {v[1]}" for v in STATUS.values()) + "\n",
+          "Animation: how the original game animated the model. Vertex = per-frame vertex animation "
+          "(Unreal, UT99 PC, Dreamcast and Bonus Pack 1). Skeletal = bones (UT99 PS2 and Bonus Pack 4, "
+          "Unreal Championship 1 and 2, UT3). Triangle counts are for the model shown, which can differ "
+          "from the original.\n",
           "Not affiliated with or endorsed by Epic Games. Characters belong to their owners. "
           "Lore links go to the Liandri Archives, a community wiki.\n"]
     for d in decks:
@@ -198,6 +205,8 @@ def build() -> int:
                     pack_note = f"[Original portrait]({SITE}/{c['portrait']})"
                 if c.get("triangles"):
                     pack_note += f" · {c['triangles']:,} triangles"
+                if c["anim"]:
+                    pack_note += f" · {c['anim'].lower()} animation in the original game"
                 extra = f" {c['note']}" if c.get("note") else ""
                 md.append(f"- **{c['name']}** ({STATUS[c['status']][0].lower()}).{extra} {pack_note}. "
                           f"[Entry]({SITE}/canon.html#{c['id']})")
