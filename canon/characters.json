@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "packs": {
   "ut99": {
    "title": "Unreal Tournament (1999) Roster",
@@ -16,6 +16,10 @@
   "hebeny": {
    "title": "Hebeny (UC1 Memphis)",
    "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
+  },
+  "u2": {
+   "title": "Unreal II Characters for UT2004",
+   "url": "https://urpackage.net/#packs"
   }
  },
  "decks": [
@@ -1571,6 +1575,345 @@
         "hebeny"
        ],
        "game": "Unreal Championship"
+      }
+     ],
+     "anim": "Skeletal"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "code": "U2",
+   "title": "Unreal II: The Awakening (2003)",
+   "blurb": "Playable XMP classes and campaign story, Marine, mercenary, and Skaarj characters from Unreal II and Unreal II XMP.",
+   "groups": [
+    {
+     "title": "Story",
+     "note": "",
+     "chars": [
+      {
+       "name": "John Dalton",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "John Dalton (Atlantis)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Aida",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Isaak",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Ne'Ban",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Sector Commander Hawkins",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Dr. Marc Meyer",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Kai",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening",
+       "note": "Appears as KaiU2 in UT2004 menus to avoid name clashes."
+      },
+      {
+       "name": "Tosc",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Colonist (Female)",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Colonist (Male)",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      }
+     ],
+     "anim": "Skeletal"
+    },
+    {
+     "title": "U2 XMP",
+     "note": "",
+     "chars": [
+      {
+       "name": "Gunner (Blue)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II XMP"
+      },
+      {
+       "name": "Gunner (Red)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II XMP"
+      },
+      {
+       "name": "Ranger (Blue)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II XMP"
+      },
+      {
+       "name": "Ranger (Red)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II XMP"
+      },
+      {
+       "name": "Tech (Blue)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II XMP"
+      },
+      {
+       "name": "Tech (Red)",
+       "status": "shipped",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II XMP"
+      }
+     ],
+     "anim": "Skeletal"
+    },
+    {
+     "title": "Marines",
+     "note": "",
+     "chars": [
+      {
+       "name": "Butch",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Hawk",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Marine Heavy",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Hurst",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Kovacs",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Marine Medium",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "O'Riley",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Razzrezz",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Rhinehart",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Ricardo",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      }
+     ],
+     "anim": "Skeletal"
+    },
+    {
+     "title": "Izanagi",
+     "note": "",
+     "chars": [
+      {
+       "name": "Izanagi Heavy",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Izanagi Light",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Izanagi Medium",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      }
+     ],
+     "anim": "Skeletal"
+    },
+    {
+     "title": "Female Mercs",
+     "note": "",
+     "chars": [
+      {
+       "name": "Merc Heavy (Female)",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Merc Light (Female)",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Merc Medium (Female)",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      }
+     ],
+     "anim": "Skeletal"
+    },
+    {
+     "title": "Skaarj",
+     "note": "",
+     "chars": [
+      {
+       "name": "Skaarj Heavy",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Skaarj Light",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
+      },
+      {
+       "name": "Skaarj Medium",
+       "status": "npc",
+       "packs": [
+        "u2"
+       ],
+       "game": "Unreal II: The Awakening"
       }
      ],
      "anim": "Skeletal"

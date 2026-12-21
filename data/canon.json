@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "count": 304,
+ "updated": "2026-12-21",
+ "count": 340,
  "statuses": {
   "prototype": "Documented in a prototype, alpha, beta or cancelled project.",
   "ps2": "Present in PlayStation 2 files. Playability varies.",
@@ -3849,6 +3849,870 @@
    "image": "https://urpackage.net/assets/img/canon/uc1-hebeny-face.webp",
    "face_image": "https://urpackage.net/assets/img/canon/uc1-hebeny-face.webp",
    "body_image": "https://urpackage.net/assets/img/canon/uc1-hebeny-body.webp"
+  },
+  {
+   "triangles": 4562,
+   "mesh": "U2Dalton.U2DaltonMesh",
+   "id": "u2-john-dalton",
+   "name": "John Dalton",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-john-dalton",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=John+Dalton",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 4683,
+   "mesh": "U2DaltonAtlantis.U2DaltonAtlantisMesh",
+   "id": "u2-john-dalton-atlantis",
+   "name": "John Dalton (Atlantis)",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-john-dalton-atlantis",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=John+Dalton",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 4899,
+   "mesh": "U2Aida.U2AidaMesh",
+   "id": "u2-aida",
+   "name": "Aida",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-aida",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Aida",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 4239,
+   "mesh": "U2Isaak.U2IsaakMesh",
+   "id": "u2-isaak",
+   "name": "Isaak",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-isaak",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Isaak",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3284,
+   "mesh": "U2Neban.U2NebanMesh",
+   "id": "u2-ne-ban",
+   "name": "Ne'Ban",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-ne-ban",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ne%27Ban",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2864,
+   "mesh": "U2Hawkins.U2HawkinsMesh",
+   "id": "u2-sector-commander-hawkins",
+   "name": "Sector Commander Hawkins",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-sector-commander-hawkins",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Sector+Commander+Hawkins",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2283,
+   "mesh": "U2DrMeyer.U2DrMeyerMesh",
+   "id": "u2-dr-marc-meyer",
+   "name": "Dr. Marc Meyer",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-dr-marc-meyer",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Dr.+Marc+Meyer",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3153,
+   "mesh": "U2Kai.U2KaiMesh",
+   "id": "u2-kai",
+   "name": "Kai",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "Appears as KaiU2 in UT2004 menus to avoid name clashes.",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-kai",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kai",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3172,
+   "mesh": "U2Tosc.U2ToscMesh",
+   "id": "u2-tosc",
+   "name": "Tosc",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-tosc",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tosc",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2668,
+   "mesh": "U2ColonistFemale.U2ColonistFemaleMesh",
+   "id": "u2-colonist-female",
+   "name": "Colonist (Female)",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-colonist-female",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Colonist",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2090,
+   "mesh": "U2ColonistMale.U2ColonistMaleMesh",
+   "id": "u2-colonist-male",
+   "name": "Colonist (Male)",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Story",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-colonist-male",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Colonist",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2850,
+   "mesh": "U2GunnerA.U2GunnerAMesh",
+   "id": "u2-gunner-blue",
+   "name": "Gunner (Blue)",
+   "game": "Unreal II XMP",
+   "deck": "u2",
+   "group": "U2 XMP",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-gunner-blue",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gunner",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2850,
+   "mesh": "U2GunnerB.U2GunnerBMesh",
+   "id": "u2-gunner-red",
+   "name": "Gunner (Red)",
+   "game": "Unreal II XMP",
+   "deck": "u2",
+   "group": "U2 XMP",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-gunner-red",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Gunner",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2406,
+   "mesh": "U2RangerA.U2RangerAMesh",
+   "id": "u2-ranger-blue",
+   "name": "Ranger (Blue)",
+   "game": "Unreal II XMP",
+   "deck": "u2",
+   "group": "U2 XMP",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-ranger-blue",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ranger",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2406,
+   "mesh": "U2RangerB.U2RangerBMesh",
+   "id": "u2-ranger-red",
+   "name": "Ranger (Red)",
+   "game": "Unreal II XMP",
+   "deck": "u2",
+   "group": "U2 XMP",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-ranger-red",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ranger",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2577,
+   "mesh": "U2TechA.U2TechAMesh",
+   "id": "u2-tech-blue",
+   "name": "Tech (Blue)",
+   "game": "Unreal II XMP",
+   "deck": "u2",
+   "group": "U2 XMP",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-tech-blue",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tech",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2577,
+   "mesh": "U2TechB.U2TechBMesh",
+   "id": "u2-tech-red",
+   "name": "Tech (Red)",
+   "game": "Unreal II XMP",
+   "deck": "u2",
+   "group": "U2 XMP",
+   "status": "shipped",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-tech-red",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Tech",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineButch.U2MarineButchMesh",
+   "id": "u2-butch",
+   "name": "Butch",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-butch",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Butch",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineHawk.U2MarineHawkMesh",
+   "id": "u2-hawk",
+   "name": "Hawk",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-hawk",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Hawk",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3447,
+   "mesh": "U2MarineHeavy.U2MarineHeavyMesh",
+   "id": "u2-marine-heavy",
+   "name": "Marine Heavy",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-marine-heavy",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Marine+Heavy",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineHurst.U2MarineHurstMesh",
+   "id": "u2-hurst",
+   "name": "Hurst",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-hurst",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Hurst",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineKovacs.U2MarineKovacsMesh",
+   "id": "u2-kovacs",
+   "name": "Kovacs",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-kovacs",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Kovacs",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3026,
+   "mesh": "U2MarineMedium.U2MarineMediumMesh",
+   "id": "u2-marine-medium",
+   "name": "Marine Medium",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-marine-medium",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Marine+Medium",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineORiley.U2MarineORileyMesh",
+   "id": "u2-o-riley",
+   "name": "O'Riley",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-o-riley",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=O%27Riley",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineRazzrezz.U2MarineRazzrezzMesh",
+   "id": "u2-razzrezz",
+   "name": "Razzrezz",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-razzrezz",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Razzrezz",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineRhinehart.U2MarineRhinehartMesh",
+   "id": "u2-rhinehart",
+   "name": "Rhinehart",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-rhinehart",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Rhinehart",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2667,
+   "mesh": "U2MarineRicardo.U2MarineRicardoMesh",
+   "id": "u2-ricardo",
+   "name": "Ricardo",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Marines",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-ricardo",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Ricardo",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3218,
+   "mesh": "U2MercJapHeavy.U2MercJapHeavyMesh",
+   "id": "u2-izanagi-heavy",
+   "name": "Izanagi Heavy",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Izanagi",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-izanagi-heavy",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Izanagi+Heavy",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3064,
+   "mesh": "U2MercJapLight.U2MercJapLightMesh",
+   "id": "u2-izanagi-light",
+   "name": "Izanagi Light",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Izanagi",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-izanagi-light",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Izanagi+Light",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2595,
+   "mesh": "U2MercJapMedium.U2MercJapMediumMesh",
+   "id": "u2-izanagi-medium",
+   "name": "Izanagi Medium",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Izanagi",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-izanagi-medium",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Izanagi+Medium",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3120,
+   "mesh": "U2MercFemHeavy.U2MercFemHeavyMesh",
+   "id": "u2-merc-heavy-female",
+   "name": "Merc Heavy (Female)",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Female Mercs",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-merc-heavy-female",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Merc+Heavy",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3322,
+   "mesh": "U2MercFemLight.U2MercFemLightMesh",
+   "id": "u2-merc-light-female",
+   "name": "Merc Light (Female)",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Female Mercs",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-merc-light-female",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Merc+Light",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3445,
+   "mesh": "U2MercFemMedium.U2MercFemMediumMesh",
+   "id": "u2-merc-medium-female",
+   "name": "Merc Medium (Female)",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Female Mercs",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-merc-medium-female",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Merc+Medium",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 3457,
+   "mesh": "U2SkaarjHeavy.U2SkaarjHeavyMesh",
+   "id": "u2-skaarj-heavy",
+   "name": "Skaarj Heavy",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Skaarj",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-skaarj-heavy",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Skaarj+Heavy",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2528,
+   "mesh": "U2SkaarjLight.U2SkaarjLightMesh",
+   "id": "u2-skaarj-light",
+   "name": "Skaarj Light",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Skaarj",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-skaarj-light",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Skaarj+Light",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
+  },
+  {
+   "triangles": 2964,
+   "mesh": "U2SkaarjMedium.U2SkaarjMediumMesh",
+   "id": "u2-skaarj-medium",
+   "name": "Skaarj Medium",
+   "game": "Unreal II: The Awakening",
+   "deck": "u2",
+   "group": "Skaarj",
+   "status": "npc",
+   "note": "",
+   "original_animation": "Skeletal",
+   "ported_in": [
+    {
+     "title": "Unreal II Characters for UT2004",
+     "url": "https://urpackage.net/#packs"
+    }
+   ],
+   "url": "https://urpackage.net/canon.html#u2-skaarj-medium",
+   "lore": "https://liandri.beyondunreal.com/Special:Search?search=Skaarj+Medium",
+   "portrait_image": "",
+   "image": "",
+   "face_image": "",
+   "body_image": ""
   },
   {
    "triangles": 3124,

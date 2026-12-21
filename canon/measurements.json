@@ -1548,5 +1548,149 @@
   "mesh": "UT99Chars_WarMachine.WarMachine",
   "triangles": 1091,
   "ps2_triangles": 1091
+ },
+ "u2-john-dalton": {
+  "triangles": 4562,
+  "mesh": "U2Dalton.U2DaltonMesh"
+ },
+ "u2-john-dalton-atlantis": {
+  "triangles": 4683,
+  "mesh": "U2DaltonAtlantis.U2DaltonAtlantisMesh"
+ },
+ "u2-aida": {
+  "triangles": 4899,
+  "mesh": "U2Aida.U2AidaMesh"
+ },
+ "u2-isaak": {
+  "triangles": 4239,
+  "mesh": "U2Isaak.U2IsaakMesh"
+ },
+ "u2-ne-ban": {
+  "triangles": 3284,
+  "mesh": "U2Neban.U2NebanMesh"
+ },
+ "u2-sector-commander-hawkins": {
+  "triangles": 2864,
+  "mesh": "U2Hawkins.U2HawkinsMesh"
+ },
+ "u2-dr-marc-meyer": {
+  "triangles": 2283,
+  "mesh": "U2DrMeyer.U2DrMeyerMesh"
+ },
+ "u2-kai": {
+  "triangles": 3153,
+  "mesh": "U2Kai.U2KaiMesh"
+ },
+ "u2-tosc": {
+  "triangles": 3172,
+  "mesh": "U2Tosc.U2ToscMesh"
+ },
+ "u2-colonist-female": {
+  "triangles": 2668,
+  "mesh": "U2ColonistFemale.U2ColonistFemaleMesh"
+ },
+ "u2-colonist-male": {
+  "triangles": 2090,
+  "mesh": "U2ColonistMale.U2ColonistMaleMesh"
+ },
+ "u2-gunner-blue": {
+  "triangles": 2850,
+  "mesh": "U2GunnerA.U2GunnerAMesh"
+ },
+ "u2-gunner-red": {
+  "triangles": 2850,
+  "mesh": "U2GunnerB.U2GunnerBMesh"
+ },
+ "u2-ranger-blue": {
+  "triangles": 2406,
+  "mesh": "U2RangerA.U2RangerAMesh"
+ },
+ "u2-ranger-red": {
+  "triangles": 2406,
+  "mesh": "U2RangerB.U2RangerBMesh"
+ },
+ "u2-tech-blue": {
+  "triangles": 2577,
+  "mesh": "U2TechA.U2TechAMesh"
+ },
+ "u2-tech-red": {
+  "triangles": 2577,
+  "mesh": "U2TechB.U2TechBMesh"
+ },
+ "u2-butch": {
+  "triangles": 2667,
+  "mesh": "U2MarineButch.U2MarineButchMesh"
+ },
+ "u2-hawk": {
+  "triangles": 2667,
+  "mesh": "U2MarineHawk.U2MarineHawkMesh"
+ },
+ "u2-marine-heavy": {
+  "triangles": 3447,
+  "mesh": "U2MarineHeavy.U2MarineHeavyMesh"
+ },
+ "u2-hurst": {
+  "triangles": 2667,
+  "mesh": "U2MarineHurst.U2MarineHurstMesh"
+ },
+ "u2-kovacs": {
+  "triangles": 2667,
+  "mesh": "U2MarineKovacs.U2MarineKovacsMesh"
+ },
+ "u2-marine-medium": {
+  "triangles": 3026,
+  "mesh": "U2MarineMedium.U2MarineMediumMesh"
+ },
+ "u2-o-riley": {
+  "triangles": 2667,
+  "mesh": "U2MarineORiley.U2MarineORileyMesh"
+ },
+ "u2-razzrezz": {
+  "triangles": 2667,
+  "mesh": "U2MarineRazzrezz.U2MarineRazzrezzMesh"
+ },
+ "u2-rhinehart": {
+  "triangles": 2667,
+  "mesh": "U2MarineRhinehart.U2MarineRhinehartMesh"
+ },
+ "u2-ricardo": {
+  "triangles": 2667,
+  "mesh": "U2MarineRicardo.U2MarineRicardoMesh"
+ },
+ "u2-izanagi-heavy": {
+  "triangles": 3218,
+  "mesh": "U2MercJapHeavy.U2MercJapHeavyMesh"
+ },
+ "u2-izanagi-light": {
+  "triangles": 3064,
+  "mesh": "U2MercJapLight.U2MercJapLightMesh"
+ },
+ "u2-izanagi-medium": {
+  "triangles": 2595,
+  "mesh": "U2MercJapMedium.U2MercJapMediumMesh"
+ },
+ "u2-merc-heavy-female": {
+  "triangles": 3120,
+  "mesh": "U2MercFemHeavy.U2MercFemHeavyMesh"
+ },
+ "u2-merc-light-female": {
+  "triangles": 3322,
+  "mesh": "U2MercFemLight.U2MercFemLightMesh"
+ },
+ "u2-merc-medium-female": {
+  "triangles": 3445,
+  "mesh": "U2MercFemMedium.U2MercFemMediumMesh"
+ },
+ "u2-skaarj-heavy": {
+  "triangles": 3457,
+  "mesh": "U2SkaarjHeavy.U2SkaarjHeavyMesh"
+ },
+ "u2-skaarj-light": {
+  "triangles": 2528,
+  "mesh": "U2SkaarjLight.U2SkaarjLightMesh"
+ },
+ "u2-skaarj-medium": {
+  "triangles": 2964,
+  "mesh": "U2SkaarjMedium.U2SkaarjMediumMesh"
  }
 }
