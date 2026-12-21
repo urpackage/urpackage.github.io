@@ -30,6 +30,7 @@ START, END = "<!-- KNOWN-ISSUES:START -->", "<!-- KNOWN-ISSUES:END -->"
 
 # Released packs only, in page order. (anchor, label, title, version, game)
 PACKS = [
+    ("u2-roster", "pack: U2 Roster", "Unreal II Characters for UT2004", "v1.0", "UT2004"),
     ("uc2-roster", "pack: UC2 Roster", "Unreal Championship 2 Roster", "FinalRev 5.5.2", "UT2004"),
     ("ut3-roster", "pack: UT3 Roster", "UT3 Characters for UT2004", "v1.2", "UT2004"),
     ("ut99-roster", "pack: UT99 Roster", "Unreal Tournament (1999) Roster", "v1.0", "UT2004"),

@@ -19,6 +19,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 # Every counted upload, grouped by project. "key" is the source's own id.
 PROJECTS = {
+    "u2roster": "Unreal II Characters for UT2004",
     "uc2": "Unreal Championship 2 Roster (all builds)",
     "ut3roster": "Unreal Tournament 3 Roster (all builds)",
     "ut99roster": "Unreal Tournament (1999) Roster",
@@ -85,6 +86,7 @@ GITHUB_REPO = "urpackage-org/Unrealizer"
 # or split downloads count once) and publishes the totals here.
 DIRECT_STATS = "https://downloads.urpackage.net/stats.json"
 DIRECT_NAMES = {
+    "u2roster": "Unreal II Characters for UT2004 (direct .zip)",
     "uc2": "Unreal Championship 2 Roster (direct .zip)",
     "ut3roster": "Unreal Tournament 3 Roster (direct .zip)",
     "ut99roster": "Unreal Tournament (1999) Roster (direct .zip)",

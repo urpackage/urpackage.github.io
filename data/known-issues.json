@@ -1,9 +1,16 @@
 {
   "source": "https://github.com/urpackage-org/mod-packs-issues",
   "report": "https://github.com/urpackage-org/mod-packs-issues/issues/new/choose",
-  "updated": "2026-12-13T01:20:04Z",
+  "updated": "2026-12-21T18:51:34Z",
   "open_known_issues": 10,
   "packs": [
+    {
+      "id": "u2-roster",
+      "title": "Unreal II Characters for UT2004",
+      "version": "v1.0",
+      "game": "UT2004",
+      "issues": []
+    },
     {
       "id": "uc2-roster",
       "title": "Unreal Championship 2 Roster",

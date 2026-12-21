@@ -2,6 +2,7 @@
 // Serves files from the R2 bucket and counts one download per visitor, file and day.
 // Public counts: https://downloads.urpackage.net/stats.json
 const PROJECT = {
+  "ut2004/u2-roster/U2Chars_UT2004_v1.0.zip": "u2roster",
   "ut2004/uc2-roster/uc2_finalrev552.zip": "uc2",
   "ut2004/ut3-roster/UT3Chars_UT2004.2.zip": "ut3roster",
   "ut2004/ut99-roster/ut99chars_ut2004.zip": "ut99roster",
