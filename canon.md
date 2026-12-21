@@ -295,57 +295,57 @@ Playable XMP classes and campaign story, Marine, mercenary, and Skaarj character
 
 ### Story
 
-- **John Dalton** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 4,562 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-john-dalton)
-- **John Dalton (Atlantis)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 4,683 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-john-dalton-atlantis)
-- **Aida** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 4,899 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-aida)
-- **Isaak** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 4,239 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-isaak)
-- **Ne'Ban** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,284 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ne-ban)
-- **Sector Commander Hawkins** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,864 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-sector-commander-hawkins)
-- **Dr. Marc Meyer** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,283 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-dr-marc-meyer)
-- **Kai** (non-roster). Appears as KaiU2 in UT2004 menus to avoid name clashes. Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,153 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-kai)
-- **Tosc** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,172 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-tosc)
-- **Colonist (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,668 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-colonist-female)
-- **Colonist (Male)** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,090 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-colonist-male)
+- **John Dalton** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 4,562 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-john-dalton)
+- **John Dalton (Atlantis)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 4,683 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-john-dalton-atlantis)
+- **Aida** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 4,899 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-aida)
+- **Isaak** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 4,239 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-isaak)
+- **Ne'Ban** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,284 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ne-ban)
+- **Sector Commander Hawkins** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,864 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-sector-commander-hawkins)
+- **Dr. Marc Meyer** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,283 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-dr-marc-meyer)
+- **Kai** (non-roster). Appears as KaiU2 in UT2004 menus to avoid name clashes. Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,153 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-kai)
+- **Tosc** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,172 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-tosc)
+- **Colonist (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,668 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-colonist-female)
+- **Colonist (Male)** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,090 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-colonist-male)
 
 ### U2 XMP
 
-- **Gunner (Blue)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,850 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-gunner-blue)
-- **Gunner (Red)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,850 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-gunner-red)
-- **Ranger (Blue)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,406 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ranger-blue)
-- **Ranger (Red)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,406 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ranger-red)
-- **Tech (Blue)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,577 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-tech-blue)
-- **Tech (Red)** (in game). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,577 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-tech-red)
+- **Gunner (Blue)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,850 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-gunner-blue)
+- **Gunner (Red)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,850 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-gunner-red)
+- **Ranger (Blue)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,406 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ranger-blue)
+- **Ranger (Red)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,406 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ranger-red)
+- **Tech (Blue)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,577 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-tech-blue)
+- **Tech (Red)** (in game). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,577 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-tech-red)
 
 ### Marines
 
-- **Butch** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-butch)
-- **Hawk** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-hawk)
-- **Marine Heavy** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,447 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-marine-heavy)
-- **Hurst** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-hurst)
-- **Kovacs** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-kovacs)
-- **Marine Medium** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,026 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-marine-medium)
-- **O'Riley** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-o-riley)
-- **Razzrezz** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-razzrezz)
-- **Rhinehart** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-rhinehart)
-- **Ricardo** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ricardo)
+- **Butch** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-butch)
+- **Hawk** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-hawk)
+- **Marine Heavy** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,447 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-marine-heavy)
+- **Hurst** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-hurst)
+- **Kovacs** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-kovacs)
+- **Marine Medium** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,026 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-marine-medium)
+- **O'Riley** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-o-riley)
+- **Razzrezz** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-razzrezz)
+- **Rhinehart** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-rhinehart)
+- **Ricardo** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,667 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-ricardo)
 
 ### Izanagi
 
-- **Izanagi Heavy** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,218 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-izanagi-heavy)
-- **Izanagi Light** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,064 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-izanagi-light)
-- **Izanagi Medium** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,595 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-izanagi-medium)
+- **Izanagi Heavy** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,218 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-izanagi-heavy)
+- **Izanagi Light** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,064 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-izanagi-light)
+- **Izanagi Medium** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,595 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-izanagi-medium)
 
 ### Female Mercs
 
-- **Merc Heavy (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,120 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-merc-heavy-female)
-- **Merc Light (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,322 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-merc-light-female)
-- **Merc Medium (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,445 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-merc-medium-female)
+- **Merc Heavy (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,120 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-merc-heavy-female)
+- **Merc Light (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,322 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-merc-light-female)
+- **Merc Medium (Female)** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,445 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-merc-medium-female)
 
 ### Skaarj
 
-- **Skaarj Heavy** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 3,457 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-skaarj-heavy)
-- **Skaarj Light** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,528 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-skaarj-light)
-- **Skaarj Medium** (non-roster). Ported in [Unreal II Characters for UT2004](https://urpackage.net/#packs) · 2,964 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-skaarj-medium)
+- **Skaarj Heavy** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 3,457 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-skaarj-heavy)
+- **Skaarj Light** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,528 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-skaarj-light)
+- **Skaarj Medium** (non-roster). Ported in [Unreal II Characters for UT2004](https://www.nexusmods.com/unrealtournament2004/mods/2528) · 2,964 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#u2-skaarj-medium)
 
 ## Unreal Championship 2 (2005)
 
