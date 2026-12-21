@@ -33,6 +33,7 @@ PROJECTS = {
 }
 
 NEXUS = [  # (game domain, mod id, project)
+    ("unrealtournament2004", 2528, "u2roster"),
     ("unrealtournament2004", 2472, "uc2"),
     ("unrealtournament2004", 2513, "ut3roster"),
     ("unrealtournament2004", 2515, "hebeny"),
@@ -46,6 +47,7 @@ NEXUS = [  # (game domain, mod id, project)
 ]
 
 MODDB = [  # (path, project)
+    ("/games/unreal-tournament-2004/addons/unreal-ii-roster-for-ut2004-v10", "u2roster"),
     ("/games/unreal-tournament-2004/addons/uc2-finalrev-552-lean", "uc2"),
     ("/games/unreal-tournament-2004/addons/uc2-finalrev-551-lean", "uc2"),
     ("/games/unreal-tournament-2004/addons/uc2-finalrev-55", "uc2"),
@@ -64,6 +66,7 @@ MODDB = [  # (path, project)
 ]
 
 UTZONE = [  # (file id, project)
+    (4740, "u2roster"),
     (3414, "uc2"), (4732, "uc2"),
     (3466, "ut3roster"), (4733, "ut3roster"),
     (4734, "ut99roster"),
@@ -77,7 +80,7 @@ UTZONE = [  # (file id, project)
 ]
 
 GAMEBANANA_MEMBER = 808304
-GAMEBANANA = {749895: "ut99roster", 749140: "hebeny", 686114: "uc2", 233179: "uc2"}
+GAMEBANANA = {760947: "u2roster", 749895: "ut99roster", 749140: "hebeny", 686114: "uc2", 233179: "uc2"}
 
 GITHUB_REPO = "urpackage-org/Unrealizer"
 
