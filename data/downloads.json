@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T18:53:49Z",
-  "total": 40830,
+  "updated_at": "2026-12-22T16:42:36Z",
+  "total": 40900,
   "sources": [
     {
       "id": "utzone",
@@ -115,10 +115,17 @@
       "label": "GameBanana",
       "items": [
         {
+          "key": "760947",
+          "name": "Unreal II Roster for UT2004 v1.0 (36 Characters)",
+          "project": "u2roster",
+          "downloads": 7,
+          "url": "https://gamebanana.com/mods/760947"
+        },
+        {
           "key": "749895",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
-          "downloads": 27,
+          "downloads": 29,
           "url": "https://gamebanana.com/mods/749895"
         },
         {
@@ -139,14 +146,14 @@
           "key": "233179",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 6527,
+          "downloads": 6528,
           "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-21T18:53:49Z",
+      "checked_at": "2026-12-22T16:42:36Z",
       "stale": false,
       "method": "auto",
-      "total": 6611
+      "total": 6621
     },
     {
       "id": "moddb",
@@ -261,24 +268,31 @@
       "label": "Nexus Mods",
       "items": [
         {
+          "key": "unrealtournament2004/2528",
+          "name": "Unreal II Roster for UT2004 (36 Characters)",
+          "project": "u2roster",
+          "downloads": 14,
+          "url": "https://www.nexusmods.com/unrealtournament2004/mods/2528"
+        },
+        {
           "key": "unrealtournament2004/2472",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 413,
+          "downloads": 417,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
         },
         {
           "key": "unrealtournament2004/2513",
           "name": "Unreal Tournament 3 Roster",
           "project": "ut3roster",
-          "downloads": 83,
+          "downloads": 85,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
         },
         {
           "key": "unrealtournament2004/2515",
           "name": "Hebeny (Unreal Championship 1 Memphis)",
           "project": "hebeny",
-          "downloads": 14,
+          "downloads": 15,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515"
         },
         {
@@ -331,10 +345,10 @@
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-21T18:53:49Z",
+      "checked_at": "2026-12-22T16:42:36Z",
       "stale": false,
       "method": "auto",
-      "total": 580
+      "total": 601
     },
     {
       "id": "github",
@@ -342,16 +356,16 @@
       "items": [
         {
           "key": "urpackage-org/Unrealizer",
-          "name": "Unrealizer releases (37 versions, binaries only)",
+          "name": "Unrealizer releases (38 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 677,
+          "downloads": 696,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
         }
       ],
-      "checked_at": "2026-12-21T18:53:49Z",
+      "checked_at": "2026-12-22T16:42:36Z",
       "stale": false,
       "method": "auto",
-      "total": 677
+      "total": 696
     },
     {
       "id": "direct",
@@ -361,80 +375,80 @@
           "key": "ut2004/hebeny/UC1Hebeny_UT2004.zip",
           "name": "Hebeny (UC1 Memphis) (direct .zip)",
           "project": "hebeny",
-          "downloads": 35,
+          "downloads": 36,
           "url": "https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_UT2004.zip"
         },
         {
           "key": "ut2004/uc2-roster/uc2_finalrev552.zip",
           "name": "Unreal Championship 2 Roster (direct .zip)",
           "project": "uc2",
-          "downloads": 55,
+          "downloads": 59,
           "url": "https://downloads.urpackage.net/ut2004/uc2-roster/uc2_finalrev552.zip"
         },
         {
           "key": "ut2004/ut3-roster/UT3Chars_UT2004.2.zip",
           "name": "Unreal Tournament 3 Roster (direct .zip)",
           "project": "ut3roster",
-          "downloads": 36,
+          "downloads": 41,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/UT3Chars_UT2004.2.zip"
         },
         {
           "key": "ut2004/ut99-roster/ut99chars_ut2004.zip",
           "name": "Unreal Tournament (1999) Roster (direct .zip)",
           "project": "ut99roster",
-          "downloads": 39,
+          "downloads": 43,
           "url": "https://downloads.urpackage.net/ut2004/ut99-roster/ut99chars_ut2004.zip"
         },
         {
           "key": "ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip",
           "name": "Cathode & Divisor for UT3 (direct .zip)",
           "project": "cathode",
-          "downloads": 32,
+          "downloads": 34,
           "url": "https://downloads.urpackage.net/ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip"
         },
         {
           "key": "ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip",
           "name": "Mr. Crow & Harlequin for UT3 (direct .zip)",
           "project": "crow",
-          "downloads": 29,
+          "downloads": 31,
           "url": "https://downloads.urpackage.net/ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip"
         },
         {
           "key": "ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip",
           "name": "UT99 Robots for UT3 v1.1 (direct .zip)",
           "project": "robots",
-          "downloads": 31,
+          "downloads": 33,
           "url": "https://downloads.urpackage.net/ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip"
         }
       ],
-      "checked_at": "2026-12-21T18:53:49Z",
+      "checked_at": "2026-12-22T16:42:36Z",
       "stale": false,
       "method": "auto",
-      "total": 257
+      "total": 277
     }
   ],
   "projects": [
     {
       "id": "uc2",
       "name": "Unreal Championship 2 Roster (all builds)",
-      "total": 17768,
+      "total": 17777,
       "by_source": {
         "utzone": 6848,
-        "gamebanana": 6569,
+        "gamebanana": 6570,
         "moddb": 3883,
-        "nexus": 413,
-        "direct": 55
+        "nexus": 417,
+        "direct": 59
       }
     },
     {
       "id": "ut3roster",
       "name": "Unreal Tournament 3 Roster (all builds)",
-      "total": 9160,
+      "total": 9167,
       "by_source": {
         "utzone": 8996,
         "moddb": 45,
-        "nexus": 83,
-        "direct": 36
+        "nexus": 85,
+        "direct": 41
       }
     },
     {
@@ -460,69 +474,78 @@
     {
       "id": "robots",
       "name": "UT99 Robots for UT3",
-      "total": 3005,
+      "total": 3007,
       "by_source": {
         "utzone": 2968,
         "moddb": 2,
         "nexus": 4,
-        "direct": 31
+        "direct": 33
       }
     },
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 704,
+      "total": 723,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 677
+        "github": 696
       }
     },
     {
       "id": "ut99roster",
       "name": "Unreal Tournament (1999) Roster",
-      "total": 153,
+      "total": 159,
       "by_source": {
         "utzone": 1,
-        "gamebanana": 27,
+        "gamebanana": 29,
         "moddb": 32,
         "nexus": 54,
-        "direct": 39
+        "direct": 43
       }
     },
     {
       "id": "hebeny",
       "name": "Hebeny (UC1 Memphis)",
-      "total": 79,
+      "total": 81,
       "by_source": {
         "utzone": 1,
         "gamebanana": 15,
         "moddb": 14,
-        "nexus": 14,
-        "direct": 35
+        "nexus": 15,
+        "direct": 36
       }
     },
     {
       "id": "cathode",
       "name": "Cathode & Divisor for UT3",
-      "total": 37,
+      "total": 39,
       "by_source": {
         "utzone": 1,
         "moddb": 2,
         "nexus": 2,
-        "direct": 32
+        "direct": 34
       }
     },
     {
       "id": "crow",
       "name": "Mr. Crow & Harlequin for UT3",
-      "total": 34,
+      "total": 36,
       "by_source": {
         "utzone": 1,
         "moddb": 2,
         "nexus": 2,
-        "direct": 29
+        "direct": 31
+      }
+    },
+    {
+      "id": "u2roster",
+      "name": "Unreal II Characters for UT2004",
+      "total": 21,
+      "by_source": {
+        "gamebanana": 7,
+        "nexus": 14
       }
     }
   ],
