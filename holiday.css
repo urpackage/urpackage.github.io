@@ -1,0 +1,315 @@
+/* Christmas 2026 Seasonal Update — "Winter Arena HUD & Golden Solstice"
+   Self-contained and reversible. Strict brand palette (obsidian, amber-gold,
+   HUD teal, winter frost, tournament crimson, evergreen — zero violet). */
+
+:root {
+  --hol-teal: #26d9b8;
+  --hol-ice: #ccfbf1;
+  --hol-ice-bright: #f0fdfa;
+  --hol-gold: #ffb61c;
+  --hol-gold-light: #ffde80;
+  --hol-crimson: #ef4444;
+  --hol-evergreen: #22c55e;
+  --hol-wire: #3d3228;
+  --hol-socket: #2a221a;
+}
+
+:root[data-theme="light"] {
+  --hol-teal: #0b7a66;
+  --hol-ice: #134e4a;
+  --hol-ice-bright: #0f766e;
+  --hol-gold: #b2700a;
+  --hol-gold-light: #8a5300;
+  --hol-crimson: #dc2626;
+  --hol-evergreen: #15803d;
+  --hol-wire: #5c4a38;
+  --hol-socket: #3d3124;
+}
+
+/* Keep mobile nav drawer above header string lights without altering .nav-inner positioning */
+@media (max-width: 1080px) {
+  html[data-holiday="on"] .site-nav {
+    z-index: 2;
+  }
+}
+
+/* ===== Snowflake toggle button (matches .theme-btn) ===== */
+.holiday-btn {
+  color: var(--text-dim);
+  transition: border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.holiday-btn:hover,
+.holiday-btn:focus-visible {
+  border-color: var(--hol-teal);
+  color: var(--hol-teal);
+}
+
+html[data-holiday="on"] .holiday-btn {
+  color: var(--hol-teal);
+  border-color: rgba(38, 217, 184, 0.52);
+  background: linear-gradient(155deg, rgba(16, 32, 29, 0.92), var(--bg-panel-elevated));
+  box-shadow: 0 0 12px rgba(38, 217, 184, 0.16), inset 0 1px 0 rgba(204, 251, 241, 0.14);
+}
+
+:root[data-theme="light"][data-holiday="on"] .holiday-btn {
+  color: var(--hol-teal);
+  border-color: rgba(11, 122, 102, 0.52);
+  background: linear-gradient(155deg, #ebfbf7, var(--bg-panel-elevated));
+  box-shadow: 0 0 10px rgba(11, 122, 102, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+/* Pair #theme-toggle and #holiday-toggle neatly on desktop */
+@media (min-width: 1081px) {
+  .theme-btn + .holiday-btn {
+    margin-left: -10px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .nav-inner:has(.holiday-btn) {
+    gap: 10px;
+  }
+  .holiday-btn {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-inner:has(.holiday-btn) {
+    gap: 8px;
+  }
+  .nav-inner:has(.holiday-btn) .brand-link img {
+    height: 36px;
+  }
+}
+
+/* ===== Fixed Snowfall & Golden Sparkle Canvas ===== */
+#holiday-snow {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 15;
+}
+
+html[data-holiday="on"] #holiday-snow {
+  display: block;
+}
+
+/* ===== Winter Solstice Top-Edge Aurora / Frost Sheen ===== */
+.holiday-aurora {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 170px;
+  pointer-events: none;
+  z-index: 14;
+  background:
+    radial-gradient(ellipse 65% 85% at 18% 0%, rgba(38, 217, 184, 0.13) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 75% at 82% 0%, rgba(255, 182, 28, 0.10) 0%, transparent 70%),
+    linear-gradient(to bottom, rgba(204, 251, 241, 0.06) 0%, rgba(38, 217, 184, 0.03) 38%, transparent 100%);
+}
+
+:root[data-theme="light"] .holiday-aurora {
+  background:
+    radial-gradient(ellipse 65% 85% at 18% 0%, rgba(11, 122, 102, 0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 75% at 82% 0%, rgba(178, 112, 10, 0.08) 0%, transparent 70%),
+    linear-gradient(to bottom, rgba(11, 122, 102, 0.06) 0%, rgba(255, 222, 128, 0.04) 40%, transparent 100%);
+}
+
+html[data-holiday="on"] .holiday-aurora {
+  display: block;
+}
+
+/* ===== Tactical HUD Holiday String Lights ===== */
+.holiday-lights {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 20px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+html[data-holiday="on"] .holiday-lights {
+  display: block;
+}
+
+.holiday-wire {
+  display: block;
+  width: 100%;
+  height: 9px;
+  color: var(--hol-wire);
+}
+
+.holiday-bulbs {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  padding: 0 10px;
+}
+
+.holiday-bulb {
+  display: block;
+  width: 11px;
+  height: 17px;
+  margin-top: 2px;
+  flex: none;
+  will-change: opacity, filter;
+  animation: holiday-chase 2.4s ease-in-out infinite;
+}
+
+.holiday-bulb .hb-cap {
+  fill: var(--hol-socket);
+}
+
+.holiday-bulb.hb-gold {
+  color: var(--hol-gold);
+  filter: drop-shadow(0 2px 4px rgba(255, 182, 28, 0.65));
+}
+
+.holiday-bulb.hb-teal {
+  color: var(--hol-teal);
+  filter: drop-shadow(0 2px 4px rgba(38, 217, 184, 0.62));
+}
+
+.holiday-bulb.hb-crimson {
+  color: var(--hol-crimson);
+  filter: drop-shadow(0 2px 4px rgba(239, 68, 68, 0.60));
+}
+
+.holiday-bulb.hb-evergreen {
+  color: var(--hol-evergreen);
+  filter: drop-shadow(0 2px 4px rgba(34, 197, 94, 0.58));
+}
+
+:root[data-theme="light"] .holiday-bulb.hb-gold {
+  filter: drop-shadow(0 1px 3px rgba(178, 112, 10, 0.45));
+}
+
+:root[data-theme="light"] .holiday-bulb.hb-teal {
+  filter: drop-shadow(0 1px 3px rgba(11, 122, 102, 0.42));
+}
+
+:root[data-theme="light"] .holiday-bulb.hb-crimson {
+  filter: drop-shadow(0 1px 3px rgba(220, 38, 38, 0.42));
+}
+
+:root[data-theme="light"] .holiday-bulb.hb-evergreen {
+  filter: drop-shadow(0 1px 3px rgba(21, 128, 61, 0.42));
+}
+
+.holiday-bulb.hp-0 { animation-delay: 0s; }
+.holiday-bulb.hp-1 { animation-delay: 0.6s; }
+.holiday-bulb.hp-2 { animation-delay: 1.2s; }
+.holiday-bulb.hp-3 { animation-delay: 1.8s; }
+
+@keyframes holiday-chase {
+  0%, 100% {
+    opacity: 0.48;
+    transform: scale(0.95);
+  }
+  45%, 55% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@media (max-width: 640px) {
+  .holiday-bulb:nth-child(even) {
+    display: none;
+  }
+}
+
+/* ===== Subtle Icy/Golden Frost Hover Shimmer on .hud-panel ===== */
+html[data-holiday="on"] .hud-panel {
+  transition: border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+html[data-holiday="on"] .hud-panel:hover,
+html[data-holiday="on"] .hud-panel:focus-within {
+  border-color: rgba(38, 217, 184, 0.46);
+  box-shadow:
+    0 18px 42px var(--panel-shadow),
+    0 0 22px rgba(38, 217, 184, 0.12),
+    inset 0 1px 0 rgba(204, 251, 241, 0.24),
+    inset 0 -1px 0 rgba(255, 182, 28, 0.18);
+}
+
+:root[data-theme="light"][data-holiday="on"] .hud-panel:hover,
+:root[data-theme="light"][data-holiday="on"] .hud-panel:focus-within {
+  border-color: rgba(11, 122, 102, 0.48);
+  box-shadow:
+    0 18px 42px var(--panel-shadow),
+    0 0 18px rgba(11, 122, 102, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 rgba(178, 112, 10, 0.18);
+}
+
+/* ===== Hero Seasonal HUD Status Badge (index.html) ===== */
+.holiday-badge {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, rgba(13, 34, 30, 0.88), rgba(25, 16, 11, 0.90));
+  border: 1px solid rgba(38, 217, 184, 0.48);
+  box-shadow: 0 0 16px rgba(38, 217, 184, 0.12), inset 0 1px 0 rgba(204, 251, 241, 0.14);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--hol-ice);
+  vertical-align: top;
+}
+
+.holiday-badge svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  fill: none;
+  stroke: var(--hol-teal);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.holiday-badge .hb-year {
+  color: var(--gold-hi-ink);
+  font-weight: 700;
+}
+
+:root[data-theme="light"] .holiday-badge {
+  background: linear-gradient(135deg, rgba(235, 251, 247, 0.94), rgba(255, 246, 227, 0.94));
+  border-color: rgba(11, 122, 102, 0.46);
+  box-shadow: 0 4px 14px rgba(11, 122, 102, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  color: #134e4a;
+}
+
+html[data-holiday="on"] .holiday-badge {
+  display: inline-flex;
+}
+
+html[data-holiday="on"] .hero .hud-kicker {
+  margin-right: 10px;
+  margin-bottom: 12px;
+}
+
+/* ===== Reduced Motion Support ===== */
+@media (prefers-reduced-motion: reduce) {
+  .holiday-bulb {
+    animation: none !important;
+    opacity: 0.94;
+    transform: none;
+  }
+}
