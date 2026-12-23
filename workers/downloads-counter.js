@@ -11,6 +11,7 @@ const PROJECT = {
   "ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip": "crow",
   "ut3/cathode-divisor/urPackage_Cathode-Divisor_UT3_v1.0_original.zip": "cathode",
   "ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip": "robots",
+  "ut2004/u2-roster/U2Chars_UT2004_v1.1.zip": "u2roster",
 };
 const CORS = { "access-control-allow-origin": "*" };
 
