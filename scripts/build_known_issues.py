@@ -30,11 +30,11 @@ START, END = "<!-- KNOWN-ISSUES:START -->", "<!-- KNOWN-ISSUES:END -->"
 
 # Released packs only, in page order. (anchor, label, title, version, game)
 PACKS = [
-    ("u2-roster", "pack: U2 Roster", "Unreal II Characters for UT2004", "v1.0", "UT2004"),
-    ("uc2-roster", "pack: UC2 Roster", "Unreal Championship 2 Roster", "FinalRev 5.5.2", "UT2004"),
-    ("ut3-roster", "pack: UT3 Roster", "UT3 Characters for UT2004", "v1.2", "UT2004"),
-    ("ut99-roster", "pack: UT99 Roster", "Unreal Tournament (1999) Roster", "v1.0", "UT2004"),
-    ("hebeny", "pack: Hebeny", "Hebeny (UC1 Memphis)", "v1.0", "UT2004"),
+    ("u2-roster", "pack: U2 Roster", "Unreal II Characters for UT2004", "v1.1", "UT2004"),
+    ("uc2-roster", "pack: UC2 Roster", "Unreal Championship 2 Roster", "FinalRev 5.5.3", "UT2004"),
+    ("ut3-roster", "pack: UT3 Roster", "UT3 Characters for UT2004", "v1.3", "UT2004"),
+    ("ut99-roster", "pack: UT99 Roster", "Unreal Tournament (1999) Roster", "v1.1", "UT2004"),
+    ("hebeny", "pack: Hebeny", "Hebeny (UC1 Memphis)", "v1.1", "UT2004"),
     ("mr-crow-harlequin", "pack: Mr. Crow & Harlequin", "Mr. Crow & Harlequin", "v1.2 (2009)", "UT3"),
     ("cathode-divisor", "pack: Cathode & Divisor", "Cathode & Divisor", "v1.0 (2009)", "UT3"),
     ("ut99-robots", "pack: UT99 Robots", "UT99 Robots", "v1.1 (2009)", "UT3"),

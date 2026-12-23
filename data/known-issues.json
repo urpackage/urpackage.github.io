@@ -1,41 +1,41 @@
 {
   "source": "https://github.com/urpackage-org/mod-packs-issues",
   "report": "https://github.com/urpackage-org/mod-packs-issues/issues/new/choose",
-  "updated": "2026-12-21T18:51:34Z",
+  "updated": "2026-12-23T06:44:57Z",
   "open_known_issues": 10,
   "packs": [
     {
       "id": "u2-roster",
       "title": "Unreal II Characters for UT2004",
-      "version": "v1.0",
+      "version": "v1.1",
       "game": "UT2004",
       "issues": []
     },
     {
       "id": "uc2-roster",
       "title": "Unreal Championship 2 Roster",
-      "version": "FinalRev 5.5.2",
+      "version": "FinalRev 5.5.3",
       "game": "UT2004",
       "issues": []
     },
     {
       "id": "ut3-roster",
       "title": "UT3 Characters for UT2004",
-      "version": "v1.2",
+      "version": "v1.3",
       "game": "UT2004",
       "issues": []
     },
     {
       "id": "ut99-roster",
       "title": "Unreal Tournament (1999) Roster",
-      "version": "v1.0",
+      "version": "v1.1",
       "game": "UT2004",
       "issues": []
     },
     {
       "id": "hebeny",
       "title": "Hebeny (UC1 Memphis)",
-      "version": "v1.0",
+      "version": "v1.1",
       "game": "UT2004",
       "issues": []
     },
