@@ -13,6 +13,7 @@ const PROJECT = {
   "ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip": "robots",
   "ut2004/u2-roster/U2Chars_UT2004_v1.1.zip": "u2roster",
   "ut2004/uc2-roster/UC2_FinalRev5.5.3.zip": "uc2",
+  "ut2004/ut3-roster/UT3Chars_UT2004_v1.3.zip": "ut3roster",
   "ut2004/ut99-roster/UT99Chars_UT2004.zip": "ut99roster",
 };
 const CORS = { "access-control-allow-origin": "*" };
