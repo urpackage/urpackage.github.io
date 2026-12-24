@@ -675,6 +675,25 @@ code {
   }
 }
 
+@media (max-width: 560px) {
+  .workspace-body,
+  .workspace-card-hero .workspace-body {
+    padding: 16px;
+  }
+
+  .workspace-card-hero .workspace-body h3,
+  .workspace-body h3 {
+    font-size: 1.18rem;
+  }
+
+  .zoom-pill {
+    right: 10px;
+    bottom: 10px;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+}
+
 .shot-trigger {
   position: relative;
   display: block;
