@@ -132,13 +132,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://urpackage.net/#unrealizer",
       "name": "Unrealizer",
-      "softwareVersion": "0.3.34",
+      "softwareVersion": "0.3.35",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, Linux",
-      "description": "Free, open-source app and CLI for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Exports glTF, FBX, PNG, WAV, STL/3MF, or back into UT2004. Includes no game files.",
+      "description": "Free, open-source asset converter, 3D viewer, UT2004 character porter, and part mixer for Unreal Engine games from UE1 through UE5. Exports glTF, FBX, PNG, WAV, STL/3MF, or UT2004 packages. Includes no game files.",
       "license": "https://spdx.org/licenses/GPL-3.0-or-later.html",
       "url": "https://github.com/urpackage-org/Unrealizer",
-      "downloadUrl": "https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.34",
+      "downloadUrl": "https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.35",
       "codeRepository": "https://github.com/urpackage-org/Unrealizer",
       "screenshot": "https://urpackage.net/assets/img/unrealizer-browser.webp",
       "author": {
@@ -416,7 +416,7 @@
         <a href="support.html">Support</a>
         <a href="#links">Links</a>
         <a href="#maker">History</a>
-        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.34" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
+        <a class="nav-cta" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.35" target="_blank" rel="noopener noreferrer">Download Unrealizer</a>
       </nav>
       <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch to day mode" title="Switch to day mode" hidden><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     </div>
@@ -495,10 +495,10 @@
     <section class="section" id="unrealizer">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">FLAGSHIP TOOL // UNREALIZER v0.3.34</span>
+          <span class="section-tag">FLAGSHIP TOOL // UNREALIZER v0.3.35</span>
           <h2>Unrealizer: Made for the Unreal Community</h2>
           <p class="section-intro">
-            Free, open-source app and CLI. View, convert and mix assets from Unreal games you own, UE1 to UE5. Export to glTF, FBX, PNG, WAV, STL/3MF or UT2004.
+            Free, open-source asset converter, 3D viewer, UT2004 character porter, and part mixer for Unreal Engine games from UE1 through UE5 (including PS2, Dreamcast, Xbox, PS3, and Xbox 360 console builds). Point it at game folders you own.
           </p>
         </div>
 
@@ -515,37 +515,142 @@
           </div>
         </div>
 
-        <div class="viewer-showcase hud-panel">
-          <div class="viewer-toolbar">
-            <div class="viewer-tabs" role="tablist" aria-label="Unrealizer interface modes">
-              <button class="tab-btn is-active" type="button" role="tab" id="tab-browser" tabindex="0" aria-selected="true" aria-controls="viewer-stage" data-tab="browser">3D Asset Browser</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-themes" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="themes">Themes &amp; Clay Mode</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-character" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="character">Character Mixer</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-weapon" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="weapon">Weapon Mixer</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-map" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="map">Map Builder</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-photo" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="photo">Photo Mode</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-script" tabindex="-1" aria-selected="false" aria-controls="viewer-stage" data-tab="script">UnrealScript</button>
+        <div class="workspace-gallery" aria-label="Unrealizer v0.3.35 workspaces at a glance">
+          <article class="hud-panel workspace-card workspace-card-hero">
+            <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-browser.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="3D Asset Browser &amp; Inspector" data-zoom-alt="Unrealizer v0.3.35 3D Asset Browser and Skeleton Inspector showing UT2004 MercFemaleB with skeleton overlay and material slots" aria-label="Inspect full size: 3D Asset Browser &amp; Inspector">
+              <img src="assets/img/unrealizer-browser.webp" srcset="assets/img/unrealizer-browser-640w.webp 640w, assets/img/unrealizer-browser-960w.webp 960w, assets/img/unrealizer-browser.webp 1440w" sizes="(max-width: 1240px) calc(100vw - 40px), 1196px" alt="Unrealizer v0.3.35 3D Asset Browser and Skeleton Inspector showing UT2004 MercFemaleB with skeleton overlay and material slots" width="1440" height="900" loading="lazy">
+              <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+            </button>
+            <div class="workspace-body">
+              <div class="workspace-meta">
+                <span class="cap-tag">WORKSPACE // 01 OF 09</span>
+                <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/viewer.md" target="_blank" rel="noopener noreferrer">Guide</a>
+              </div>
+              <h3>3D Asset Browser &amp; Inspector</h3>
+              <p>Scan game installs and <code>.pak</code>/<code>.utoc</code> archives, filter models, maps, textures, and audio, inspect bones and animations, edit material slots, and export glTF.</p>
             </div>
-            <div class="viewer-nav-btns">
-              <button class="icon-btn" id="showcase-prev" type="button" aria-label="Previous screenshot">&larr;</button>
-              <button class="icon-btn" id="showcase-next" type="button" aria-label="Next screenshot">&rarr;</button>
-            </div>
-          </div>
+          </article>
 
-          <div class="viewer-stage" id="viewer-stage" role="tabpanel" aria-labelledby="tab-browser">
-            <figure class="viewer-figure">
-              <button class="shot-trigger" id="stage-zoom-btn" type="button" aria-label="Inspect full size: 3D Asset Browser & Studio Viewport">
-                <img id="stage-img" src="assets/img/unrealizer-browser.webp" srcset="assets/img/unrealizer-browser-640w.webp 640w, assets/img/unrealizer-browser-960w.webp 960w, assets/img/unrealizer-browser.webp 1280w" sizes="(max-width: 1240px) calc(100vw - 56px), 1156px" alt="Unrealizer 0.3.34 3D Asset Browser showing UT2004 MercFemaleB with skeleton overlay" width="1280" height="800" loading="lazy">
+          <div class="workspace-grid">
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-port-ut2004.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="Port to UT2004" data-zoom-alt="Unrealizer v0.3.35 Port to UT2004 tab showing UT99 Commando ready to calibrate and compile for UT2004" aria-label="Inspect full size: Port to UT2004">
+                <img src="assets/img/unrealizer-port-ut2004.webp" srcset="assets/img/unrealizer-port-ut2004-640w.webp 640w, assets/img/unrealizer-port-ut2004-960w.webp 960w, assets/img/unrealizer-port-ut2004.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 Port to UT2004 tab showing UT99 Commando ready to calibrate and compile for UT2004" width="1440" height="900" loading="lazy">
                 <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
               </button>
-              <figcaption class="viewer-caption" aria-live="polite">
-                <div>
-                  <span class="cap-tag" id="stage-kicker">VIEWER // 01 OF 07</span>
-                  <h3 id="stage-title">3D Asset Browser &amp; Studio Viewport</h3>
-                  <p id="stage-desc">Scan Unreal installs from UE1 to UE5, filter by package or type, and open meshes, textures, sounds and scripts.</p>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 02 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/ut2004-porting.md" target="_blank" rel="noopener noreferrer">Guide</a>
                 </div>
-              </figcaption>
-            </figure>
+                <h3>Port to UT2004</h3>
+                <p>Port UE1–UE5 characters using Auto, Precision, or Unreal II Golem Bake, with weapon grip alignment, footstep retiming, Karma ragdoll guards, and live verification.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-character-mixer.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="Character Part Mixer" data-zoom-alt="Unrealizer v0.3.35 Character Builder mixing UT2004 and UT3 parts for Necris Valkyrie" aria-label="Inspect full size: Character Part Mixer">
+                <img src="assets/img/unrealizer-character-mixer.webp" srcset="assets/img/unrealizer-character-mixer-640w.webp 640w, assets/img/unrealizer-character-mixer-960w.webp 960w, assets/img/unrealizer-character-mixer.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 Character Builder mixing UT2004 and UT3 parts for Necris Valkyrie" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 03 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/character-mixer.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>Character Part Mixer</h3>
+                <p>Snap heads, torsos, arms, hands, legs, and feet from separate Unreal games onto one skeleton, export glTF, install into UT2004, or save shareable <code>.recipe.json</code> files.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-weapon-mixer.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="Weapon &amp; Projectile Mixer" data-zoom-alt="Unrealizer v0.3.35 Weapon Builder combining UT99, UT2004, and UT3 parts into the Tri-Era Sniper Rifle" aria-label="Inspect full size: Weapon &amp; Projectile Mixer">
+                <img src="assets/img/unrealizer-weapon-mixer.webp" srcset="assets/img/unrealizer-weapon-mixer-640w.webp 640w, assets/img/unrealizer-weapon-mixer-960w.webp 960w, assets/img/unrealizer-weapon-mixer.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 Weapon Builder combining UT99, UT2004, and UT3 parts into the Tri-Era Sniper Rifle" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 04 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/weapon-mixer.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>Weapon &amp; Projectile Mixer</h3>
+                <p>Combine weapon bodies, barrels, stocks, scopes, and grips across UE1–UE5 donors, attach custom projectiles, and tune fire modes.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-map-builder.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="Map Builder" data-zoom-alt="Unrealizer v0.3.35 Map Builder showing a BSP arena with ramp, lights, player starts, and pickups" aria-label="Inspect full size: Map Builder">
+                <img src="assets/img/unrealizer-map-builder.webp" srcset="assets/img/unrealizer-map-builder-640w.webp 640w, assets/img/unrealizer-map-builder-960w.webp 960w, assets/img/unrealizer-map-builder.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 Map Builder showing a BSP arena with ramp, lights, player starts, and pickups" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 05 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/map-builder.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>Map Builder</h3>
+                <p>Carve BSP rooms, add blocks, ramps, stairs, lights, pickups, and meshes from classic games, then export UnrealEd <code>.t3d</code> and glTF.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-photo-mode.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="Photo Mode" data-zoom-alt="Unrealizer v0.3.35 Photo Mode rendering Gold Corrupt Merc with studio lighting and shadows" aria-label="Inspect full size: Photo Mode">
+                <img src="assets/img/unrealizer-photo-mode.webp" srcset="assets/img/unrealizer-photo-mode-640w.webp 640w, assets/img/unrealizer-photo-mode-960w.webp 960w, assets/img/unrealizer-photo-mode.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 Photo Mode rendering Gold Corrupt Merc with studio lighting and shadows" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 06 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/viewer/photo-mode.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>Photo Mode</h3>
+                <p>Render PNGs up to 4K with camera presets, Studio/Neon/Noir/Comic looks, depth of field, ambient occlusion, shadows, and map backdrops.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-movie-mode.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="Movie Mode" data-zoom-alt="Unrealizer v0.3.35 Movie Mode showing MercFemaleA with an 8-second orbit timeline and video export controls" aria-label="Inspect full size: Movie Mode">
+                <img src="assets/img/unrealizer-movie-mode.webp" srcset="assets/img/unrealizer-movie-mode-640w.webp 640w, assets/img/unrealizer-movie-mode-960w.webp 960w, assets/img/unrealizer-movie-mode.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 Movie Mode showing MercFemaleA with an 8-second orbit timeline and video export controls" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 07 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/movie.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>Movie Mode</h3>
+                <p>Import map Matinee cutscenes, build orbit, dolly, flythrough, or two-fighter action scenes with camera keyframes, add music, and export video.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-3d-print.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="3D Printing" data-zoom-alt="Unrealizer v0.3.35 3D Print dialog preparing MercFemaleA as a 100mm color 3MF figure with round base" aria-label="Inspect full size: 3D Printing">
+                <img src="assets/img/unrealizer-3d-print.webp" srcset="assets/img/unrealizer-3d-print-640w.webp 640w, assets/img/unrealizer-3d-print-960w.webp 960w, assets/img/unrealizer-3d-print.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 3D Print dialog preparing MercFemaleA as a 100mm color 3MF figure with round base" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 08 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/3d-printing.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>3D Printing</h3>
+                <p>Pose characters or weapons, scale to printer beds, auto-repair meshes, split parts, add round or square bases, and export watertight STL, 3MF, or OBJ.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/unrealizer-unrealscript.webp" data-zoom-w="1440" data-zoom-h="900" data-zoom-title="UnrealScript Workspace" data-zoom-alt="Unrealizer v0.3.35 UnrealScript workspace showing UT99 ShockRifle.uc with syntax highlighting, class tree, and Helper panel" aria-label="Inspect full size: UnrealScript Workspace">
+                <img src="assets/img/unrealizer-unrealscript.webp" srcset="assets/img/unrealizer-unrealscript-640w.webp 640w, assets/img/unrealizer-unrealscript-960w.webp 960w, assets/img/unrealizer-unrealscript.webp 1440w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Unrealizer v0.3.35 UnrealScript workspace showing UT99 ShockRifle.uc with syntax highlighting, class tree, and Helper panel" width="1440" height="900" loading="lazy">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">WORKSPACE // 09 OF 09</span>
+                  <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/unrealscript.md" target="_blank" rel="noopener noreferrer">Guide</a>
+                </div>
+                <h3>UnrealScript Workspace</h3>
+                <p>Index stock classes from UT99, UT2004, UC2, or UT3, inspect keywords and inheritance in the Helper panel, scaffold mods, and compile through <code>ucc make</code>.</p>
+              </div>
+            </article>
           </div>
         </div>
 
@@ -562,15 +667,15 @@
               </div>
               <div class="engine-row">
                 <dt>UE2</dt>
-                <dd>Unreal Championship 1 and 2, UT2003, UT2004, Unreal II and pre-release builds.</dd>
+                <dd>Unreal Championship 1 and 2, UT2003, UT2004, Unreal II (including Golem <code>.gem</code>) and pre-release builds.</dd>
               </div>
               <div class="engine-row">
                 <dt>UE3</dt>
-                <dd>UT3 (PC, PS3, Xbox 360) and other UE3 Xbox 360 packages.</dd>
+                <dd>UT3 (PC, PS3, Xbox 360) and other UE3 PC and Xbox 360 packages.</dd>
               </div>
               <div class="engine-row">
                 <dt>UE4 / UE5</dt>
-                <dd>Cooked <code>.pak</code> and IoStore archives: meshes, animations, materials, textures and maps.</dd>
+                <dd>Cooked <code>.pak</code> and IoStore archives: meshes, animations (including ACL), materials, textures and World Partition maps.</dd>
               </div>
             </dl>
           </article>
@@ -579,7 +684,7 @@
             <div class="card-head">
               <span class="card-code">COMMAND LINE // QUICK START</span>
               <h3>CLI Commands</h3>
-              <button class="copy-btn" id="copy-cli-btn" type="button" aria-live="polite" data-copy="unrealizer scan &lt;any-game-file-or-folder&gt;&#10;unrealizer convert &lt;pkg&gt; --to gltf --asset &lt;Name&gt;&#10;unrealizer mix hero.recipe.json -o out/&#10;unrealizer print hero.recipe.json --height 120 -o mini.3mf&#10;unrealizer recipe check hero.recipe.json">Copy commands</button>
+              <button class="copy-btn" id="copy-cli-btn" type="button" aria-live="polite" data-copy="unrealizer scan &lt;any-game-file-or-folder&gt;&#10;unrealizer convert &lt;pkg&gt; --to gltf --asset &lt;Name&gt;&#10;unrealizer port-ut2004 &lt;pkg&gt; --precision --compile -o out/&#10;unrealizer mix hero.recipe.json -o out/&#10;unrealizer print hero.recipe.json --height 120 -o mini.3mf&#10;unrealizer movie preset orbit &lt;asset&gt; -o shot.movie.json">Copy commands</button>
             </div>
             <pre class="cli-block" tabindex="0"><code><span class="c-dim"># Detect game, list assets, print convert hints</span>
 <span class="c-gold">unrealizer</span> scan &lt;any-game-file-or-folder&gt;
@@ -587,25 +692,28 @@
 <span class="c-dim"># Export rigged characters, weapons, or maps to glTF / FBX</span>
 <span class="c-gold">unrealizer</span> convert &lt;pkg&gt; --to gltf --asset &lt;Name&gt;
 
+<span class="c-dim"># Port UE1-UE5 characters into calibrated UT2004 builds</span>
+<span class="c-gold">unrealizer</span> port-ut2004 &lt;pkg&gt; --precision --compile -o out/
+
 <span class="c-dim"># Build character or weapon mixes from .recipe.json</span>
 <span class="c-gold">unrealizer</span> mix hero.recipe.json -o out/
 
 <span class="c-dim"># Watertight 3D-printable STL / 3MF figurines</span>
 <span class="c-gold">unrealizer</span> print hero.recipe.json --height 120 -o mini.3mf
 
-<span class="c-dim"># Check that a recipe carries no copyrighted game assets</span>
-<span class="c-gold">unrealizer</span> recipe check hero.recipe.json</code></pre>
+<span class="c-dim"># Build an orbit turntable or action movie scene</span>
+<span class="c-gold">unrealizer</span> movie preset orbit &lt;asset&gt; -o shot.movie.json</code></pre>
             <div class="spec-actions">
-              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.34" target="_blank" rel="noopener noreferrer">Download v0.3.34</a>
+              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.35" target="_blank" rel="noopener noreferrer">Download v0.3.35</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/urpackage-org/Unrealizer" target="_blank" rel="noopener noreferrer">Source &amp; Docs</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md" target="_blank" rel="noopener noreferrer">User Guide</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/urpackage-org/Unrealizer/blob/main/blender/README.md" target="_blank" rel="noopener noreferrer">Blender Add-on</a>
             </div>
-            <div class="link-pills" aria-label="Unrealizer v0.3.34 direct downloads">
-              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.34/unrealizer-0.3.34-windows-x86_64-setup.exe" target="_blank" rel="noopener noreferrer">Windows Setup (.exe)</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.34/unrealizer-0.3.34-windows-x86_64.zip" target="_blank" rel="noopener noreferrer">Windows Portable (.zip)</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.34/unrealizer-0.3.34-linux-x86_64.tar.gz" target="_blank" rel="noopener noreferrer">Linux x86_64 (.tar.gz)</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.34/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
+            <div class="link-pills" aria-label="Unrealizer v0.3.35 direct downloads">
+              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.35/unrealizer-0.3.35-windows-x86_64-setup.exe" target="_blank" rel="noopener noreferrer">Windows Setup (.exe)</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.35/unrealizer-0.3.35-windows-x86_64.zip" target="_blank" rel="noopener noreferrer">Windows Portable (.zip)</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.35/unrealizer-0.3.35-linux-x86_64.tar.gz" target="_blank" rel="noopener noreferrer">Linux x86_64 (.tar.gz)</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/Unrealizer/releases/download/v0.3.35/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
             </div>
             <div class="link-pills" aria-label="Unrealizer video and community mirrors">
               <a class="pill-link pill-primary" href="https://youtu.be/OVXuEYosCtg" target="_blank" rel="noopener noreferrer">YouTube Walkthrough</a>
