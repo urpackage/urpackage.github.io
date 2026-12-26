@@ -766,60 +766,158 @@
         </div>
 
         <div class="workspace-gallery" aria-label="UrGLDrv v0.2.0 live screenshots">
+          <article class="hud-panel workspace-card workspace-card-hero">
+            <button class="shot-trigger workspace-media workspace-media-wide" type="button" data-zoom-src="assets/img/urgldrv-ut99-cityintro-sbs.webp" data-zoom-w="1920" data-zoom-h="540" data-zoom-title="UT99 CityIntro: Stock vs UrGLDrv v0.2.0" data-zoom-alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv v0.2.0 with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" aria-label="Inspect full size: UT99 CityIntro Stock vs UrGLDrv">
+              <img src="assets/img/urgldrv-ut99-cityintro-sbs.webp" srcset="assets/img/urgldrv-ut99-cityintro-sbs-640w.webp 640w, assets/img/urgldrv-ut99-cityintro-sbs-960w.webp 960w, assets/img/urgldrv-ut99-cityintro-sbs.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 40px), 1196px" alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv v0.2.0 with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" width="1920" height="540" loading="lazy" decoding="async">
+              <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+            </button>
+            <div class="workspace-body">
+              <div class="workspace-meta">
+                <span class="cap-tag">UT99 CITYINTRO // STOCK VS URGLDRV</span>
+              </div>
+              <h3>UT99 Stock vs UrGLDrv (4x MSAA + Bloom + Sidecar PBR)</h3>
+              <p>Live side-by-side comparison of the Unreal Tournament (1999) <code>CityIntro</code> billboard and concrete facade. Left runs stock rendering; right runs UrGLDrv v0.2.0 with 4x MSAA, half-res Gaussian bloom, and drop-in <code>TexturesPBR/</code> normal and roughness maps while leaving original <code>.utx</code> packages untouched.</p>
+            </div>
+          </article>
+
           <div class="workspace-grid">
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/urgldrv-dm-rankin.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="UrGLDrv: DM-Rankin (4x MSAA + Bloom)" data-zoom-alt="UT2004 DM-Rankin rendered with UrGLDrv using 4x MSAA, half-res Gaussian bloom, and shader color correction" aria-label="Inspect full size: UrGLDrv DM-Rankin">
-                <img src="assets/img/urgldrv-dm-rankin.webp" srcset="assets/img/urgldrv-dm-rankin-640w.webp 640w, assets/img/urgldrv-dm-rankin-960w.webp 960w, assets/img/urgldrv-dm-rankin.webp 1280w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 DM-Rankin rendered with UrGLDrv using 4x MSAA, half-res Gaussian bloom, and shader color correction" width="1280" height="720" loading="lazy" decoding="async">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-dm-rankin.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: DM-Rankin (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT2004 DM-Rankin interior rendered by UrGLDrv with TexturesPBR rusted metal girders, brick walls, rain-streaked windows, 4x MSAA, and bloom" aria-label="Inspect full size: UT2004 DM-Rankin">
+                <img src="assets/img/urgldrv-dm-rankin.webp" srcset="assets/img/urgldrv-dm-rankin-640w.webp 640w, assets/img/urgldrv-dm-rankin-960w.webp 960w, assets/img/urgldrv-dm-rankin.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 DM-Rankin interior rendered by UrGLDrv with TexturesPBR rusted metal girders, brick walls, rain-streaked windows, 4x MSAA, and bloom" width="1600" height="900" loading="lazy" decoding="async">
                 <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">POST-PROCESS // 4X MSAA + BLOOM</span>
+                  <span class="cap-tag">UT2004 // 4X MSAA + BLOOM + PBR</span>
                 </div>
                 <h3>DM-Rankin</h3>
-                <p>4x MSAA, half-res Gaussian bloom, distance-faded detail maps, and live Brightness/Contrast/Gamma in one OpenGL 4.3+ Core pass.</p>
+                <p>Drop-in <code>TexturesPBR/</code> normal and roughness maps on rusted girders, brickwork, and catwalks with 4x MSAA and soft overhead light bloom.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/urgldrv-ons-torlan.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="UrGLDrv: ONS-Torlan (~998 FPS)" data-zoom-alt="UT2004 ONS-Torlan rendered with UrGLDrv showing terrain layers, skybox, fog, and HUD at 998 FPS" aria-label="Inspect full size: UrGLDrv ONS-Torlan">
-                <img src="assets/img/urgldrv-ons-torlan.webp" srcset="assets/img/urgldrv-ons-torlan-640w.webp 640w, assets/img/urgldrv-ons-torlan-960w.webp 960w, assets/img/urgldrv-ons-torlan.webp 1280w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 ONS-Torlan rendered with UrGLDrv showing terrain layers, skybox, fog, and HUD at 998 FPS" width="1280" height="720" loading="lazy" decoding="async">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ons-torlan.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: ONS-Torlan (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT2004 ONS-Torlan outdoor base ramp, turrets, radar tower, and sunlit canyon rendered by UrGLDrv with TexturesPBR, 4x MSAA, and bloom" aria-label="Inspect full size: UT2004 ONS-Torlan">
+                <img src="assets/img/urgldrv-ons-torlan.webp" srcset="assets/img/urgldrv-ons-torlan-640w.webp 640w, assets/img/urgldrv-ons-torlan-960w.webp 960w, assets/img/urgldrv-ons-torlan.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 ONS-Torlan outdoor base ramp, turrets, radar tower, and sunlit canyon rendered by UrGLDrv with TexturesPBR, 4x MSAA, and bloom" width="1600" height="900" loading="lazy" decoding="async">
                 <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">STOCK PARITY // ~998 FPS</span>
+                  <span class="cap-tag">UT2004 // TERRAIN + SKYBOX + PBR</span>
                 </div>
                 <h3>ONS-Torlan</h3>
-                <p>Full multi-layer terrain, fog, vehicles, and HUD parity verified with zero OpenGL errors under a real debug context.</p>
+                <p>Multi-layer terrain splats, sunlit fog, static meshes, and outdoor base walkways with drop-in <code>TexturesPBR/</code> shading and zero GL errors.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/urgldrv-selket-front.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UrGLDrv: TexturesPBR Sidecar PBR (Front)" data-zoom-alt="Selket character in UT2004 rendered by UrGLDrv with TexturesPBR normal, roughness, and metallic maps from the front" aria-label="Inspect full size: UrGLDrv Selket Front">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-dm-deck17.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: DM-Deck17 (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT2004 DM-Deck17 sniper perch showing metallic ammo box, brass rounds, floating sniper pickup, industrial ceiling pipes, and overhead bloom in UrGLDrv" aria-label="Inspect full size: UT2004 DM-Deck17">
+                <img src="assets/img/urgldrv-dm-deck17.webp" srcset="assets/img/urgldrv-dm-deck17-640w.webp 640w, assets/img/urgldrv-dm-deck17-960w.webp 960w, assets/img/urgldrv-dm-deck17.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 DM-Deck17 sniper perch showing metallic ammo box, brass rounds, floating sniper pickup, industrial ceiling pipes, and overhead bloom in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT2004 // METALLIC PICKUPS + PIPES</span>
+                </div>
+                <h3>DM-Deck17</h3>
+                <p>Cook-Torrance GGX specular on sniper ammo, metal decking, vents, and industrial ceiling piping paired with half-res Gaussian bloom.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-selket-front.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: Selket Front (TexturesPBR Sidecar PBR)" data-zoom-alt="Selket character in UT2004 rendered by UrGLDrv with TexturesPBR normal, roughness, and metallic maps from the front" aria-label="Inspect full size: UT2004 Selket Front">
                 <img src="assets/img/urgldrv-selket-front.webp" srcset="assets/img/urgldrv-selket-front-640w.webp 640w, assets/img/urgldrv-selket-front-960w.webp 960w, assets/img/urgldrv-selket-front.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Selket character in UT2004 rendered by UrGLDrv with TexturesPBR normal, roughness, and metallic maps from the front" width="1600" height="900" loading="lazy" decoding="async">
                 <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">SIDECAR PBR // TEXTURESPBR/</span>
+                  <span class="cap-tag">UT2004 // SIDECAR PBR (FRONT)</span>
                 </div>
-                <h3>Drop-in PBR (Front)</h3>
-                <p>Automatic <code>_N</code> normal, <code>_R</code> roughness, <code>_S</code> specular, <code>_M</code> metallic, <code>_A</code> AO, and <code>_E</code> emissive sidecars across characters, weapons, vehicles, and maps.</p>
+                <h3>Selket: Front</h3>
+                <p>Automatic <code>_N</code> normal, <code>_R</code> roughness, <code>_S</code> specular, <code>_M</code> metallic, <code>_A</code> AO, and <code>_E</code> emissive sidecars through nested combiner trees.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media" type="button" data-zoom-src="assets/img/urgldrv-selket-back.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UrGLDrv: TexturesPBR + BareSkinMatte (Back)" data-zoom-alt="Selket character in UT2004 rendered by UrGLDrv showing metallic armor reflections and matte skin lock from the back" aria-label="Inspect full size: UrGLDrv Selket Back">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-selket-back.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: Selket Back (TexturesPBR + BareSkinMatte=1)" data-zoom-alt="Selket character in UT2004 rendered by UrGLDrv showing metallic armor reflections and matte skin lock from the back" aria-label="Inspect full size: UT2004 Selket Back">
                 <img src="assets/img/urgldrv-selket-back.webp" srcset="assets/img/urgldrv-selket-back-640w.webp 640w, assets/img/urgldrv-selket-back-960w.webp 960w, assets/img/urgldrv-selket-back.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Selket character in UT2004 rendered by UrGLDrv showing metallic armor reflections and matte skin lock from the back" width="1600" height="900" loading="lazy" decoding="async">
                 <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">GGX SPECULAR // MATTE SKIN LOCK</span>
+                  <span class="cap-tag">UT2004 // GGX SPECULAR + MATTE SKIN</span>
                 </div>
-                <h3>Drop-in PBR (Back)</h3>
-                <p>Cook-Torrance GGX specular, normal-perturbed reflections, alpha hair cutout, and bare-skin matte lock keep online package checksums untouched.</p>
+                <h3>Selket: Back</h3>
+                <p>Normal-perturbed reflections, alpha hair cutout, and per-material <code>BareSkinMatte=1</code> keep armor glossy and bare skin matte.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-xan.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: Xan Kriegor in Liandri Arena (TexturesPBR)" data-zoom-alt="Xan Kriegor in the UT99 CityIntro Liandri Arena rendered by UrGLDrv with BossSkins TexturesPBR metallic armor, green hex floor lights, and red wall lighting" aria-label="Inspect full size: UT99 Xan Kriegor">
+                <img src="assets/img/urgldrv-ut99-xan.webp" srcset="assets/img/urgldrv-ut99-xan-640w.webp 640w, assets/img/urgldrv-ut99-xan-960w.webp 960w, assets/img/urgldrv-ut99-xan.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Xan Kriegor in the UT99 CityIntro Liandri Arena rendered by UrGLDrv with BossSkins TexturesPBR metallic armor, green hex floor lights, and red wall lighting" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 // CITYINTRO LIANDRI ARENA</span>
+                </div>
+                <h3>Xan Kriegor</h3>
+                <p>UT99 <code>BossSkins</code> sidecar PBR armor highlights paired with green floor light panels and red recessed wall lighting in the Liandri Arena.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-deck16.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: DM-Deck16][ (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 DM-Deck16][ lower corridor looking past riveted metallic floor and wall plates toward the central ramp and glowing green slime pit in UrGLDrv" aria-label="Inspect full size: UT99 DM-Deck16][">
+                <img src="assets/img/urgldrv-ut99-deck16.webp" srcset="assets/img/urgldrv-ut99-deck16-640w.webp 640w, assets/img/urgldrv-ut99-deck16-960w.webp 960w, assets/img/urgldrv-ut99-deck16.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 DM-Deck16][ lower corridor looking past riveted metallic floor and wall plates toward the central ramp and glowing green slime pit in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 // BAKED-LIGHT PBR</span>
+                </div>
+                <h3>DM-Deck16][</h3>
+                <p>Baked lightmap shading combined with normal-mapped industrial plating, overhead ceiling lights, and the central green slime pit.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-face.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: CTF-Face Facing Worlds (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 CTF-Face Facing Worlds stone bridge and carved sandstone tower wall facing the blue-lit opposing spire against a starry space skybox in UrGLDrv" aria-label="Inspect full size: UT99 CTF-Face">
+                <img src="assets/img/urgldrv-ut99-face.webp" srcset="assets/img/urgldrv-ut99-face-640w.webp 640w, assets/img/urgldrv-ut99-face-960w.webp 960w, assets/img/urgldrv-ut99-face.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 CTF-Face Facing Worlds stone bridge and carved sandstone tower wall facing the blue-lit opposing spire against a starry space skybox in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 // FACING WORLDS</span>
+                </div>
+                <h3>CTF-Face</h3>
+                <p>Textured sandstone masonry and asteroid rock across the Facing Worlds bridge with crisp 4x MSAA edges against the space skybox.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-gothic.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: DM-Gothic (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 DM-Gothic stone hallway with normal-mapped masonry blocks, glowing wall sconces, and a pointed arch leading to a purple-lit room in UrGLDrv" aria-label="Inspect full size: UT99 DM-Gothic">
+                <img src="assets/img/urgldrv-ut99-gothic.webp" srcset="assets/img/urgldrv-ut99-gothic-640w.webp 640w, assets/img/urgldrv-ut99-gothic-960w.webp 960w, assets/img/urgldrv-ut99-gothic.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 DM-Gothic stone hallway with normal-mapped masonry blocks, glowing wall sconces, and a pointed arch leading to a purple-lit room in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 // STONE MASONRY + BLOOM</span>
+                </div>
+                <h3>DM-Gothic</h3>
+                <p>Warm bloom around wall sconces, deep relief on cracked stone tiles and arches, and violet room lighting beyond the corridor.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-hyperblast.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: DM-HyperBlast (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 DM-HyperBlast spaceship corridor with normal-mapped metal deck plates, side trim panels, and bright white door light columns in UrGLDrv" aria-label="Inspect full size: UT99 DM-HyperBlast">
+                <img src="assets/img/urgldrv-ut99-hyperblast.webp" srcset="assets/img/urgldrv-ut99-hyperblast-640w.webp 640w, assets/img/urgldrv-ut99-hyperblast-960w.webp 960w, assets/img/urgldrv-ut99-hyperblast.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 DM-HyperBlast spaceship corridor with normal-mapped metal deck plates, side trim panels, and bright white door light columns in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 // SHIP INTERIOR + PBR</span>
+                </div>
+                <h3>DM-HyperBlast</h3>
+                <p>Brushed metal deck plating, detailed hull trim, and blooming doorway light strips inside the HyperBlast ship corridor.</p>
               </div>
             </article>
           </div>
