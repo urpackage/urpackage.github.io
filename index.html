@@ -163,13 +163,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://urpackage.net/#urgldrv",
       "name": "UrGLDrv",
-      "softwareVersion": "0.2.0",
+      "softwareVersion": "0.3.0",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Windows, Linux",
-      "description": "Free, open-source OpenGL 4.3+ Core renderer for Unreal Tournament 2004 (v3374/v3369) and Unreal Tournament 1999 (v469f/v436) across Linux and Windows, with MSAA, bloom, shader color correction, and drop-in TexturesPBR sidecar PBR support.",
+      "description": "Free, open-source OpenGL 4.3+ Core renderer for Unreal Tournament 2004 (v3374/v3369) and Unreal Tournament 1999 (v469f/v436) across Linux and Windows, with split stock and PBR shaders, drop-in .zip/.upbr TexturesPBR packs, Parallax Occlusion Mapping, GL_RGBA16F HDR with ACES/AgX tone mapping and clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS.",
       "license": "https://spdx.org/licenses/MPL-2.0.html",
       "url": "https://github.com/urpackage-org/UrGLDrv",
-      "downloadUrl": "https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.2.0",
+      "downloadUrl": "https://github.com/urpackage-org/UrGLDrv/releases",
       "codeRepository": "https://github.com/urpackage-org/UrGLDrv",
       "screenshot": "https://urpackage.net/assets/img/urgldrv-dm-rankin.webp",
       "author": {
@@ -758,17 +758,17 @@
     <section class="section section-alt" id="urgldrv">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">OPENGL 4.3+ RENDERER // UrGLDrv v0.2.0</span>
+          <span class="section-tag">OPENGL 4.3+ RENDERER // UrGLDrv v0.3.0</span>
           <h2>UrGLDrv: OpenGL 4.3+ Core for UT2004 &amp; UT99</h2>
           <p class="section-intro">
-            Drop-in open-source (MPL-2.0) renderer for UT2004 (OldUnreal v3374 &amp; Retail v3369) and UT99 (OldUnreal v469f &amp; Classic Retail v436) across Linux and Windows. Keeps stock visual parity while adding MSAA, bloom, live color correction, and drop-in <code>TexturesPBR/</code> sidecar PBR maps without editing original <code>.utx</code> packages.
+            Drop-in open-source (MPL-2.0) renderer for UT2004 (OldUnreal v3374 &amp; Retail v3369) and UT99 (OldUnreal v469f &amp; Classic Retail v436) across Linux and Windows. Keeps stock visual parity with a zero-cost neutral fast path while adding optional split PBR shaders, <code>.zip</code>/<code>.upbr</code> texture packs, Parallax Occlusion Mapping, <code>GL_RGBA16F</code> HDR with ACES/AgX tone mapping and clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS without touching original <code>.utx</code> or <code>.u</code> packages.
           </p>
         </div>
 
-        <div class="workspace-gallery" aria-label="UrGLDrv v0.2.0 live screenshots">
+        <div class="workspace-gallery" aria-label="UrGLDrv live screenshots">
           <article class="hud-panel workspace-card workspace-card-hero">
-            <button class="shot-trigger workspace-media workspace-media-wide" type="button" data-zoom-src="assets/img/urgldrv-ut99-cityintro-sbs.webp" data-zoom-w="1920" data-zoom-h="540" data-zoom-title="UT99 CityIntro: Stock vs UrGLDrv v0.2.0" data-zoom-alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv v0.2.0 with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" aria-label="Inspect full size: UT99 CityIntro Stock vs UrGLDrv">
-              <img src="assets/img/urgldrv-ut99-cityintro-sbs.webp" srcset="assets/img/urgldrv-ut99-cityintro-sbs-640w.webp 640w, assets/img/urgldrv-ut99-cityintro-sbs-960w.webp 960w, assets/img/urgldrv-ut99-cityintro-sbs.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 40px), 1196px" alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv v0.2.0 with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" width="1920" height="540" loading="lazy" decoding="async">
+            <button class="shot-trigger workspace-media workspace-media-wide" type="button" data-zoom-src="assets/img/urgldrv-ut99-cityintro-sbs.webp" data-zoom-w="1920" data-zoom-h="540" data-zoom-title="UT99 CityIntro: Stock vs UrGLDrv" data-zoom-alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" aria-label="Inspect full size: UT99 CityIntro Stock vs UrGLDrv">
+              <img src="assets/img/urgldrv-ut99-cityintro-sbs.webp" srcset="assets/img/urgldrv-ut99-cityintro-sbs-640w.webp 640w, assets/img/urgldrv-ut99-cityintro-sbs-960w.webp 960w, assets/img/urgldrv-ut99-cityintro-sbs.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 40px), 1196px" alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" width="1920" height="540" loading="lazy" decoding="async">
               <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
             </button>
             <div class="workspace-body">
@@ -776,7 +776,7 @@
                 <span class="cap-tag">UT99 CITYINTRO // STOCK VS URGLDRV</span>
               </div>
               <h3>UT99 Stock vs UrGLDrv (4x MSAA + Bloom + Sidecar PBR)</h3>
-              <p>Live side-by-side comparison of the Unreal Tournament (1999) <code>CityIntro</code> billboard and concrete facade. Left runs stock rendering; right runs UrGLDrv v0.2.0 with 4x MSAA, half-res Gaussian bloom, and drop-in <code>TexturesPBR/</code> normal and roughness maps while leaving original <code>.utx</code> packages untouched.</p>
+              <p>Live side-by-side comparison of the Unreal Tournament (1999) <code>CityIntro</code> billboard and concrete facade. Left runs stock rendering; right runs UrGLDrv with 4x MSAA, half-res Gaussian bloom, and drop-in <code>TexturesPBR/</code> normal and roughness maps while leaving original <code>.utx</code> packages untouched.</p>
             </div>
           </article>
 
@@ -932,15 +932,15 @@
             <dl class="engine-list">
               <div class="engine-row">
                 <dt>Platforms</dt>
-                <dd>UT2004 (Linux x64 &amp; Windows x64 v3374, Windows x86 v3369) and UT99 (Linux x64 &amp; Windows x64/x86 v469f, Windows x86 v436). OpenGL 4.3+ Core (AMD, NVIDIA, Intel Haswell+); static CRT on Windows.</dd>
+                <dd>All 7 targets: UT2004 (Linux x64 &amp; Windows x64 v3374, Windows x86 v3369) and UT99 (Linux x64 &amp; Windows x64/x86 v469f, Windows x86 v436). Standard OpenGL 4.3+ Core (AMD, NVIDIA, Intel Haswell+), zero vendor extensions, static CRT on Windows.</dd>
               </div>
               <div class="engine-row">
-                <dt>Post-FX</dt>
-                <dd>Zero-cost neutral fast path, 0/2/4/8x MSAA, half-res Gaussian bloom, and shader-based Brightness, Contrast, and Gamma.</dd>
+                <dt>HDR &amp; Post-FX</dt>
+                <dd>Zero-cost neutral fast path, 0/2/4/8x MSAA, <code>GL_RGBA16F</code> HDR with linear bloom and ACES/AgX tone mapping, clean LDR HUD separation, soft depth-faded particles, half-res GTAO contact shadows, screen-space reflections (SSR), HUD-protected FXAA, and AMD FidelityFX CAS sharpening.</dd>
               </div>
               <div class="engine-row">
                 <dt>Sidecar PBR</dt>
-                <dd>Drop <code>.dds</code> or <code>.tga</code> maps into <code>TexturesPBR/&lt;Package&gt;/</code> for normal, roughness, specular, metallic, AO, and emissive lighting on any map or mod.</dd>
+                <dd>Drop loose <code>.dds</code>/<code>.tga</code> maps or layered <code>.zip</code>/<code>.upbr</code> packs (with per-archive <code>UrGLDrv_Materials.ini</code>) into <code>TexturesPBR/</code> for <code>_D</code> diffuse, <code>_N</code> normal, <code>_A</code> AO, <code>_R</code>/<code>_S</code> roughness, <code>_M</code> metallic, <code>_H</code> POM height, and <code>_E</code> emissive, plus Specular AA, Skin Scatter, Ambient IBL, and 4-tap bicubic lightmaps.</dd>
               </div>
               <div class="engine-row">
                 <dt>Online Safe</dt>
@@ -951,7 +951,7 @@
 
           <article class="hud-panel spec-card">
             <div class="card-head">
-              <span class="card-code">QUICK INSTALL // v0.2.0 DOWNLOADS</span>
+              <span class="card-code">QUICK INSTALL // GITHUB RELEASES</span>
               <h3>Install in 2 Steps</h3>
             </div>
             <pre class="cli-block" tabindex="0"><code><span class="c-dim"># 1. Copy System/UrGLDrv.dll (or .so) and UrGLDrv.int into System/</span>
@@ -960,16 +960,21 @@
 RenderDevice=UrGLDrv.UrGLRenderDevice
 <span class="c-dim"># UT99 uses GameRenderDevice= and WindowedRenderDevice=</span>
 
-<span class="c-dim"># Optional settings in UrGLDrv.ini:</span>
+<span class="c-dim"># Optional v0.3.0 settings in System/UrGLDrv.ini:</span>
 <span class="c-gold">[UrGLDrv.UrGLRenderDevice]</span>
 MSAA=4
+ToneMap=1
 Bloom=True
+SoftParticles=True
+GTAO=True
+SSR=True
+Sharpen=0.25
 SidecarPBR=True</code></pre>
             <div class="spec-actions">
-              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.2.0" target="_blank" rel="noopener noreferrer">Download v0.2.0</a>
+              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/UrGLDrv/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/urpackage-org/UrGLDrv" target="_blank" rel="noopener noreferrer">Source &amp; Docs</a>
             </div>
-            <div class="link-pills" aria-label="UrGLDrv v0.2.0 direct downloads">
+            <div class="link-pills" aria-label="UrGLDrv v0.2.0 published binary downloads">
               <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.2.0/UrGLDrv-v0.2.0-ut2004-win64-v3374.zip" target="_blank" rel="noopener noreferrer">UT2004 Win64 v3374</a>
               <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.2.0/UrGLDrv-v0.2.0-ut2004-win32-v3369.zip" target="_blank" rel="noopener noreferrer">UT2004 Win32 v3369</a>
               <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.2.0/UrGLDrv-v0.2.0-ut2004-linux-x64-v3374.tar.gz" target="_blank" rel="noopener noreferrer">UT2004 Linux v3374</a>
