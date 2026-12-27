@@ -177,9 +177,9 @@
       lightboxRawUrgl.hidden = false;
     }
     lightboxCompareBefore.alt = btn.getAttribute("data-before-alt") || "Stock OpenGLDrv";
-    lightboxCompareAfter.alt = btn.getAttribute("data-after-alt") || "UrGLDrv v0.3.3";
+    lightboxCompareAfter.alt = btn.getAttribute("data-after-alt") || "UrGLDrv v0.3.4";
     if (lightboxCompareLeft) lightboxCompareLeft.textContent = btn.getAttribute("data-label-left") || "STOCK OPENGLDRV (4K)";
-    if (lightboxCompareRight) lightboxCompareRight.textContent = btn.getAttribute("data-label-right") || "URGLDRV v0.3.3 (4K PBR)";
+    if (lightboxCompareRight) lightboxCompareRight.textContent = btn.getAttribute("data-label-right") || "URGLDRV v0.3.4 (4K PBR)";
     const parentSlider = btn.closest("[data-compare]");
     const parentRange = parentSlider ? parentSlider.querySelector(".compare-range") : null;
     const startPos = parentRange ? parentRange.value : "50";

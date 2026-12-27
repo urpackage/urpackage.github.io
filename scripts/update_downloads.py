@@ -25,6 +25,7 @@ PROJECTS = {
     "ut99roster": "Unreal Tournament (1999) Roster",
     "hebeny": "Hebeny (UC1 Memphis)",
     "unrealizer": "Unrealizer",
+    "urgldrv": "UrGLDrv",
     "robots": "UT99 Robots for UT3",
     "crow": "Mr. Crow & Harlequin for UT3",
     "cathode": "Cathode & Divisor for UT3",
@@ -82,7 +83,10 @@ UTZONE = [  # (file id, project)
 GAMEBANANA_MEMBER = 808304
 GAMEBANANA = {760947: "u2roster", 749895: "ut99roster", 749140: "hebeny", 686114: "uc2", 233179: "uc2"}
 
-GITHUB_REPO = "urpackage-org/Unrealizer"
+GITHUB_REPOS = [
+    ("urpackage-org/Unrealizer", "unrealizer", "Unrealizer"),
+    ("urpackage-org/UrGLDrv", "urgldrv", "UrGLDrv"),
+]
 
 # Direct downloads from urPackage's own Cloudflare R2 storage. A small Worker on
 # downloads.urpackage.net counts one download per visitor, file and day (resumed
@@ -175,10 +179,13 @@ def get_github():
     hdr = {"Accept": "application/vnd.github+json"}
     if os.environ.get("GITHUB_TOKEN"):
         hdr["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
-    rels = json.loads(fetch(f"https://api.github.com/repos/{GITHUB_REPO}/releases?per_page=100", headers=hdr))
-    total = sum(a["download_count"] for r in rels for a in r["assets"] if not a["name"].startswith("SHA256SUMS"))
-    return [{"key": GITHUB_REPO, "name": f"Unrealizer releases ({len(rels)} versions, binaries only)",
-             "project": "unrealizer", "downloads": total, "url": f"https://github.com/{GITHUB_REPO}/releases"}]
+    out = []
+    for repo, project, label in GITHUB_REPOS:
+        rels = json.loads(fetch(f"https://api.github.com/repos/{repo}/releases?per_page=100", headers=hdr))
+        total = sum(a["download_count"] for r in rels for a in r["assets"] if not a["name"].startswith("SHA256SUMS"))
+        out.append({"key": repo, "name": f"{label} releases ({len(rels)} versions, binaries only)",
+                    "project": project, "downloads": total, "url": f"https://github.com/{repo}/releases"})
+    return out
 
 
 def get_direct():

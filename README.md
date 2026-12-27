@@ -2,8 +2,9 @@
 
 Static GitHub Pages site for **urPackage™** (`https://urpackage.net/`, also served at `urpackage.github.io`), showcasing:
 
-- **[Unrealizer](https://github.com/urpackage-org/Unrealizer)** (`GPL-3.0-or-later`): Classic Unreal Engine converter, 3D viewer, and Character & Weapon Mixer
-- **Released UT2004 character packs:** Unreal Tournament (1999) Roster (v1.0), UT3 Characters for UT2004 (v1.3), Unreal Championship 2 Character Pack (FinalRev 5.5.2), and Hebeny (UC1 Memphis, v1.0)
+- **[Unrealizer](https://github.com/urpackage-org/Unrealizer)** (`GPL-3.0-or-later`, v0.3.36): Classic Unreal Engine converter, 3D viewer, UT2004 character porter, and Character & Weapon Mixer
+- **[UrGLDrv](https://github.com/urpackage-org/UrGLDrv)** (`MPL-2.0`, v0.3.4): Drop-in OpenGL 4.3+ Core renderer for UT2004 and UT99 on Windows and Linux, with stock parity, Neutral HDR, tunable bloom, and optional `TexturesPBR/` sidecar packs
+- **Released UT2004 character packs:** Unreal II Characters for UT2004 (v1.1), Unreal Tournament (1999) Roster (v1.1), UT3 Characters for UT2004 (v1.3), Unreal Championship 2 Character Pack (FinalRev 5.5.3), and Hebeny (UC1 Memphis, v1.1)
 - **Classic UT3 releases (2009–2010):** Mr. Crow & Harlequin, Cathode & Divisor, UT99 Robots v1.1, Nova Terra, Jeanette
 - **Workshop WIPs** and community links (Discord, GitHub, Nexus Mods, ModDB, GameBanana, YouTube, X, Bluesky, Steam)
 - **Commissions** (`commissions.html`): services, rates, honest scope, proof links and contact for paid UT2004/UT3 work

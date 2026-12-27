@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T16:06:09Z",
-  "total": 41310,
+  "updated_at": "2026-12-27T19:52:38Z",
+  "total": 41411,
   "sources": [
     {
       "id": "utzone",
@@ -150,7 +150,7 @@
           "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-27T16:06:09Z",
+      "checked_at": "2026-12-27T19:52:38Z",
       "stale": false,
       "method": "auto",
       "total": 6637
@@ -271,7 +271,7 @@
           "key": "unrealtournament2004/2528",
           "name": "Unreal II Roster for UT2004 (36 Characters)",
           "project": "u2roster",
-          "downloads": 53,
+          "downloads": 54,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2528"
         },
         {
@@ -345,10 +345,10 @@
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-27T16:06:09Z",
+      "checked_at": "2026-12-27T19:52:38Z",
       "stale": false,
       "method": "auto",
-      "total": 733
+      "total": 734
     },
     {
       "id": "github",
@@ -358,14 +358,21 @@
           "key": "urpackage-org/Unrealizer",
           "name": "Unrealizer releases (41 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 783,
+          "downloads": 784,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
+        },
+        {
+          "key": "urpackage-org/UrGLDrv",
+          "name": "UrGLDrv releases (8 versions, binaries only)",
+          "project": "urgldrv",
+          "downloads": 98,
+          "url": "https://github.com/urpackage-org/UrGLDrv/releases"
         }
       ],
-      "checked_at": "2026-12-27T16:06:09Z",
+      "checked_at": "2026-12-27T19:52:38Z",
       "stale": false,
       "method": "auto",
-      "total": 783
+      "total": 882
     },
     {
       "id": "direct",
@@ -445,7 +452,7 @@
           "key": "ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip",
           "name": "Mr. Crow & Harlequin for UT3 (direct .zip)",
           "project": "crow",
-          "downloads": 56,
+          "downloads": 57,
           "url": "https://downloads.urpackage.net/ut3/mr-crow-harlequin/urPackage_MrCrow-Harlequin_UT3_v1.2_original.zip"
         },
         {
@@ -456,10 +463,10 @@
           "url": "https://downloads.urpackage.net/ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip"
         }
       ],
-      "checked_at": "2026-12-27T16:06:09Z",
+      "checked_at": "2026-12-27T19:52:38Z",
       "stale": false,
       "method": "auto",
-      "total": 452
+      "total": 453
     }
   ],
   "projects": [
@@ -520,12 +527,12 @@
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 810,
+      "total": 811,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 783
+        "github": 784
       }
     },
     {
@@ -553,12 +560,20 @@
       }
     },
     {
+      "id": "urgldrv",
+      "name": "UrGLDrv",
+      "total": 98,
+      "by_source": {
+        "github": 98
+      }
+    },
+    {
       "id": "u2roster",
       "name": "Unreal II Characters for UT2004",
-      "total": 83,
+      "total": 84,
       "by_source": {
         "gamebanana": 20,
-        "nexus": 53,
+        "nexus": 54,
         "direct": 10
       }
     },
@@ -576,12 +591,12 @@
     {
       "id": "crow",
       "name": "Mr. Crow & Harlequin for UT3",
-      "total": 61,
+      "total": 62,
       "by_source": {
         "utzone": 1,
         "moddb": 2,
         "nexus": 2,
-        "direct": 56
+        "direct": 57
       }
     }
   ],

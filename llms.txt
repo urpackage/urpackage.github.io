@@ -1,6 +1,6 @@
 # urPackage™
 
-> urPackage is an Unreal modding label, active since 2009. It makes free character ports for Unreal Tournament 2004 and Unreal Tournament 3, and Unrealizer, a free, open-source (GPL-3.0-or-later) tool for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Fan ports are free and never for sale. Paid commissions cover labor on files the client supplies.
+> urPackage is an Unreal modding label, active since 2009. It makes free character ports for Unreal Tournament 2004 and Unreal Tournament 3, Unrealizer (a free, open-source GPL-3.0-or-later tool for viewing, converting and mixing assets from Unreal games, UE1 to UE5), and UrGLDrv (a free, open-source MPL-2.0 OpenGL 4.3+ Core renderer for UT2004 and UT99 with stock parity, drop-in PBR packs, and HDR). Fan ports are free and never for sale. Paid commissions cover labor on files the client supplies.
 
 This file is a plain summary of https://urpackage.net/ for AI tools and search. Everything here is also on the site. Versions were current on 2026-12-27.
 
@@ -8,7 +8,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 
 - Name: urPackage™ ("your package", and a play on UPackage, Unreal Engine's package container). Earlier alias on the Epic UT3 forums: YourPackage.
 - Released: 5 UT2004 character packs with 342 ported characters, 5 classic UT3 character ports (2009-2010), Unrealizer v0.3.36, and UrGLDrv v0.3.4.
-- Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 40,000 (40,647 on 2026-12-16), counting every release and older build, plus direct downloads from urpackage.net. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
+- Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 41,000 (41,411 on 2026-12-27), counting every release and older build, plus direct downloads from urpackage.net. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
 - Maker: urPackage is made by Jared Fisher (jf1shh). Portfolio: https://jaredfisher.dev/
 - Not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher. Characters belong to their owners.
 
@@ -44,7 +44,7 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 ## Known issues and bug reports
 
 - [Known issues](https://urpackage.net/known-issues.html): open known bugs for every released pack, grouped by pack, rebuilt every 6 hours from GitHub. JSON: https://urpackage.net/data/known-issues.json
-- Report a pack bug: [urpackage-org/mod-packs-issues](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose) (bug form with pack, version and game patch). Unrealizer bugs go to [its own tracker](https://github.com/urpackage-org/Unrealizer/issues).
+- Report a pack bug: [urpackage-org/mod-packs-issues](https://github.com/urpackage-org/mod-packs-issues/issues/new/choose) (bug form with pack, version and game patch). Unrealizer bugs go to [Unrealizer issues](https://github.com/urpackage-org/Unrealizer/issues) and UrGLDrv bugs go to [UrGLDrv issues](https://github.com/urpackage-org/UrGLDrv/issues).
 
 ## The Unreal Canon (character index)
 
