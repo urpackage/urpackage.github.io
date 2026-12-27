@@ -66,7 +66,16 @@
 
   // Lightbox modal with inert background & focus restoration
   const lightbox = document.getElementById("lightbox");
+  const lightboxDialog = lightbox ? lightbox.querySelector(".lightbox-dialog") : null;
   const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxCompare = document.getElementById("lightbox-compare");
+  const lightboxCompareBefore = document.getElementById("lightbox-compare-before");
+  const lightboxCompareAfter = document.getElementById("lightbox-compare-after");
+  const lightboxCompareRange = document.getElementById("lightbox-compare-range");
+  const lightboxCompareLeft = document.getElementById("lightbox-compare-left");
+  const lightboxCompareRight = document.getElementById("lightbox-compare-right");
+  const lightboxRawStock = document.getElementById("lightbox-raw-stock");
+  const lightboxRawUrgl = document.getElementById("lightbox-raw-urgl");
   const lightboxTitle = document.getElementById("lightbox-title");
   const lightboxClose = document.getElementById("lightbox-close");
   const backgroundRegions = [
@@ -78,9 +87,63 @@
 
   const BLANK_IMG = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
 
+  const bindCompareSlider = (root) => {
+    if (!root || root.dataset.compareBound) return;
+    root.dataset.compareBound = "1";
+    const range = root.querySelector(".compare-range");
+    if (!range) return;
+
+    const setPos = (pct) => {
+      const clamped = Math.max(0, Math.min(100, Number(pct)));
+      root.style.setProperty("--pos", `${clamped}%`);
+      range.value = String(clamped);
+    };
+
+    const posFromClientX = (clientX) => {
+      const rect = root.getBoundingClientRect();
+      if (!rect.width) return 50;
+      return ((clientX - rect.left) / rect.width) * 100;
+    };
+
+    range.addEventListener("input", () => setPos(range.value));
+
+    let dragging = false;
+    const onDown = (event) => {
+      if (event.target.closest("[data-compare-zoom]")) return;
+      dragging = true;
+      root.classList.add("is-dragging");
+      setPos(posFromClientX(event.clientX));
+      if (typeof root.setPointerCapture === "function" && event.pointerId !== undefined) {
+        try { root.setPointerCapture(event.pointerId); } catch (_err) {}
+      }
+    };
+    const onMove = (event) => {
+      if (!dragging) return;
+      setPos(posFromClientX(event.clientX));
+    };
+    const onUp = () => {
+      if (!dragging) return;
+      dragging = false;
+      root.classList.remove("is-dragging");
+    };
+
+    root.addEventListener("pointerdown", onDown);
+    root.addEventListener("pointermove", onMove);
+    root.addEventListener("pointerup", onUp);
+    root.addEventListener("pointercancel", onUp);
+    setPos(range.value || 50);
+  };
+
+  document.querySelectorAll("[data-compare]").forEach(bindCompareSlider);
+
   const openLightbox = (src, alt, title, w, h, trigger) => {
     if (!lightbox || !lightboxImg || !lightboxTitle) return;
     lastTrigger = trigger || document.activeElement;
+    if (lightboxDialog) lightboxDialog.classList.remove("is-compare");
+    if (lightboxCompare) lightboxCompare.hidden = true;
+    if (lightboxRawStock) lightboxRawStock.hidden = true;
+    if (lightboxRawUrgl) lightboxRawUrgl.hidden = true;
+    lightboxImg.hidden = false;
     lightboxImg.src = BLANK_IMG;
     if (w) lightboxImg.width = Number(w);
     if (h) lightboxImg.height = Number(h);
@@ -95,10 +158,56 @@
     if (lightboxClose) lightboxClose.focus();
   };
 
+  const openCompareLightbox = (btn) => {
+    if (!lightbox || !lightboxCompare || !lightboxCompareBefore || !lightboxCompareAfter || !lightboxTitle) return;
+    lastTrigger = btn || document.activeElement;
+    if (lightboxDialog) lightboxDialog.classList.add("is-compare");
+    if (lightboxImg) lightboxImg.hidden = true;
+    lightboxCompare.hidden = false;
+    lightboxCompareBefore.src = BLANK_IMG;
+    lightboxCompareAfter.src = BLANK_IMG;
+    lightboxCompareBefore.src = btn.getAttribute("data-before") || "";
+    lightboxCompareAfter.src = btn.getAttribute("data-after") || "";
+    if (lightboxRawStock) {
+      lightboxRawStock.href = lightboxCompareBefore.src;
+      lightboxRawStock.hidden = false;
+    }
+    if (lightboxRawUrgl) {
+      lightboxRawUrgl.href = lightboxCompareAfter.src;
+      lightboxRawUrgl.hidden = false;
+    }
+    lightboxCompareBefore.alt = btn.getAttribute("data-before-alt") || "Stock OpenGLDrv";
+    lightboxCompareAfter.alt = btn.getAttribute("data-after-alt") || "UrGLDrv v0.3.3";
+    if (lightboxCompareLeft) lightboxCompareLeft.textContent = btn.getAttribute("data-label-left") || "STOCK OPENGLDRV (4K)";
+    if (lightboxCompareRight) lightboxCompareRight.textContent = btn.getAttribute("data-label-right") || "URGLDRV v0.3.3 (4K PBR)";
+    const parentSlider = btn.closest("[data-compare]");
+    const parentRange = parentSlider ? parentSlider.querySelector(".compare-range") : null;
+    const startPos = parentRange ? parentRange.value : "50";
+    lightboxCompare.style.setProperty("--pos", `${startPos}%`);
+    if (lightboxCompareRange) lightboxCompareRange.value = String(startPos);
+    bindCompareSlider(lightboxCompare);
+    lightboxTitle.textContent = btn.getAttribute("data-zoom-title") || "4K Interactive Comparison";
+    backgroundRegions.forEach((el) => {
+      el.inert = true;
+    });
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (lightboxClose) lightboxClose.focus();
+  };
+
   const closeLightbox = () => {
     if (!lightbox || lightbox.hidden) return;
     lightbox.hidden = true;
-    lightboxImg.src = BLANK_IMG;
+    if (lightboxDialog) lightboxDialog.classList.remove("is-compare");
+    if (lightboxImg) {
+      lightboxImg.src = BLANK_IMG;
+      lightboxImg.hidden = false;
+    }
+    if (lightboxCompare) lightboxCompare.hidden = true;
+    if (lightboxRawStock) lightboxRawStock.hidden = true;
+    if (lightboxRawUrgl) lightboxRawUrgl.hidden = true;
+    if (lightboxCompareBefore) lightboxCompareBefore.src = BLANK_IMG;
+    if (lightboxCompareAfter) lightboxCompareAfter.src = BLANK_IMG;
     document.body.style.overflow = "";
     backgroundRegions.forEach((el) => {
       el.inert = false;
@@ -118,6 +227,13 @@
         btn.getAttribute("data-zoom-h"),
         btn
       );
+    });
+  });
+
+  document.querySelectorAll("[data-compare-zoom]").forEach((btn) => {
+    btn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      openCompareLightbox(btn);
     });
   });
 

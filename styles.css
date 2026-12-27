@@ -1162,11 +1162,193 @@ code {
   color: var(--gold-hi-ink);
 }
 
+.lightbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lightbox-raw-link {
+  min-height: 30px;
+  padding: 4px 10px;
+  font-size: 0.74rem;
+}
+
+.lightbox-raw-link[hidden] {
+  display: none;
+}
+
 .lightbox-dialog img {
   width: 100%;
   max-height: calc(92vh - 90px);
   object-fit: contain;
   background: #040404;
+}
+
+.lightbox-dialog.is-compare {
+  width: min(1560px, 96vw);
+}
+
+/* Interactive before/after comparison slider (UrGLDrv 4K gallery & lightbox) */
+.compare-slider {
+  --pos: 50%;
+  position: relative;
+  display: block;
+  width: 100%;
+  background: #060606;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  cursor: ew-resize;
+}
+
+.compare-slider img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  transition: none;
+}
+
+.compare-slider .compare-before {
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.compare-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 2px;
+  transform: translateX(-1px);
+  background: #ffb61c;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.85), 0 0 6px rgba(255, 182, 28, 0.65);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.compare-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(10, 12, 17, 0.92);
+  border: 2px solid #ffb61c;
+  color: #ffde80;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.72);
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.compare-slider:hover .compare-handle,
+.compare-slider.is-dragging .compare-handle,
+.compare-slider:focus-within .compare-handle {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: #ffb61c;
+  color: #0a0c11;
+}
+
+.compare-badge {
+  position: absolute;
+  top: 12px;
+  padding: 4px 10px;
+  background: rgba(10, 12, 17, 0.84);
+  border: 1px solid rgba(255, 182, 28, 0.55);
+  color: #f4f7fb;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  pointer-events: none;
+  z-index: 4;
+  white-space: nowrap;
+}
+
+.compare-badge-left {
+  left: 12px;
+  border-color: rgba(180, 192, 210, 0.55);
+}
+
+.compare-badge-right {
+  right: 12px;
+  color: #ffde80;
+}
+
+.compare-range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  z-index: 5;
+}
+
+.compare-zoom-btn {
+  z-index: 6;
+  cursor: zoom-in;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.compare-zoom-btn:hover {
+  background: #ffb61c;
+  color: #0a0c11;
+}
+
+.lightbox-dialog img[hidden] {
+  display: none;
+}
+
+.lightbox-compare {
+  width: min(100%, calc((92vh - 96px) * 16 / 9));
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  border: 1px solid var(--border-dim);
+  flex-shrink: 0;
+}
+
+.lightbox-compare[hidden] {
+  display: none;
+}
+
+.lightbox-compare img {
+  max-height: none;
+  object-fit: cover;
+}
+
+@media (max-width: 560px) {
+  .compare-badge {
+    top: 8px;
+    padding: 3px 7px;
+    font-size: 0.62rem;
+  }
+
+  .compare-badge-left {
+    left: 8px;
+  }
+
+  .compare-badge-right {
+    right: 8px;
+  }
+
+  .compare-handle {
+    width: 34px;
+    height: 34px;
+    font-size: 0.88rem;
+  }
 }
 
 @media (max-width: 980px) {
