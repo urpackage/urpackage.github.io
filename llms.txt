@@ -2,12 +2,12 @@
 
 > urPackage is an Unreal modding label, active since 2009. It makes free character ports for Unreal Tournament 2004 and Unreal Tournament 3, and Unrealizer, a free, open-source (GPL-3.0-or-later) tool for viewing, converting and mixing assets from Unreal games, UE1 to UE5. Fan ports are free and never for sale. Paid commissions cover labor on files the client supplies.
 
-This file is a plain summary of https://urpackage.net/ for AI tools and search. Everything here is also on the site. Versions were current on 2026-12-22.
+This file is a plain summary of https://urpackage.net/ for AI tools and search. Everything here is also on the site. Versions were current on 2026-12-27.
 
 ## Key facts
 
 - Name: urPackage™ ("your package", and a play on UPackage, Unreal Engine's package container). Earlier alias on the Epic UT3 forums: YourPackage.
-- Released: 5 UT2004 character packs with 342 ported characters, 5 classic UT3 character ports (2009-2010), and Unrealizer v0.3.36.
+- Released: 5 UT2004 character packs with 342 ported characters, 5 classic UT3 character ports (2009-2010), Unrealizer v0.3.36, and UrGLDrv v0.3.3.
 - Combined downloads across UTzone.de, GameBanana, ModDB, Nexus Mods and GitHub Releases: over 40,000 (40,647 on 2026-12-16), counting every release and older build, plus direct downloads from urpackage.net. The live tally, refreshed daily, is at https://urpackage.net/data/downloads.json.
 - Maker: urPackage is made by Jared Fisher (jf1shh). Portfolio: https://jaredfisher.dev/
 - Not affiliated with or endorsed by Epic Games, Microsoft, Warner Bros. Games or any other publisher. Characters belong to their owners.
@@ -18,6 +18,12 @@ This file is a plain summary of https://urpackage.net/ for AI tools and search. 
 - Supports UE1 (Unreal Gold, UT99 PC/PS2/Dreamcast), UE2 (UC1, UT2003, UT2004, Unreal II, Unreal Championship 2), UE3 (UT3 PC/PS3/360 and other UE3 Xbox 360 packages) and UE4/UE5 cooked .pak and IoStore archives.
 - Character & Weapon Mixer: combine parts from different characters or weapons; mixes save as small .recipe.json files that hold only package paths and part picks, so they can be shared without game files.
 - [Download v0.3.36](https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.36), [User guide](https://github.com/urpackage-org/Unrealizer/blob/main/docs/guide/README.md), [Recipe gallery](https://github.com/urpackage-org/Unrealizer/discussions/1), [Walkthrough video](https://youtu.be/OVXuEYosCtg), [Epic Forums](https://forums.unrealengine.com/t/unrealizer-free-open-source-tool-to-bring-classic-ut-assets-into-ue5-as-gltf/2879313)
+
+## UrGLDrv
+
+- [UrGLDrv on GitHub](https://github.com/urpackage-org/UrGLDrv): free, open-source (MPL-2.0) OpenGL 4.3+ Core render device for UT2004 (OldUnreal v3374 Linux/Win64 and Retail v3369 Win32) and UT99 (OldUnreal v469f Linux/Win64/Win32 and Classic Retail v436 Win32), v0.3.3.
+- Keeps stock visual parity on a zero-cost neutral fast path and adds optional split PBR shaders, GPU-compressed `.zip`/`.upbr` `TexturesPBR/` sidecar packs, real-time `ShadowBitmapMaterial` and `BlobShadow` projectors, PBR overlay preservation, `GL_RGBA16F` Neutral HDR/ACES/AgX tone mapping, tunable linear bloom, clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS without touching base `.utx` or `.u` packages.
+- [Download v0.3.3](https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.3), [4K Screenshots and Downloads](https://urpackage.net/#urgldrv)
 
 ## Released UT2004 packs (all free)
 

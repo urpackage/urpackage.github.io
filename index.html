@@ -163,15 +163,15 @@
       "@type": "SoftwareApplication",
       "@id": "https://urpackage.net/#urgldrv",
       "name": "UrGLDrv",
-      "softwareVersion": "0.3.2",
+      "softwareVersion": "0.3.3",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Windows, Linux",
-      "description": "Free, open-source OpenGL 4.3+ Core renderer for Unreal Tournament 2004 (v3374/v3369) and Unreal Tournament 1999 (v469f/v436) across Linux and Windows, with split stock and PBR shaders, GPU-compressed DDS (BC4/BC5/BC7/DXT) .zip/.upbr TexturesPBR packs with _ORM/_ORMH support, Parallax Occlusion Mapping, GL_RGBA16F HDR with ACES/AgX tone mapping and clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS.",
+      "description": "Free, open-source OpenGL 4.3+ Core renderer for Unreal Tournament 2004 (v3374/v3369) and Unreal Tournament 1999 (v469f/v436) across Linux and Windows, with split stock and PBR shaders, GPU-compressed DDS (BC4/BC5/BC7/DXT) .zip/.upbr TexturesPBR packs with _ORM/_ORMH support, real-time ShadowBitmapMaterial and BlobShadow projectors, PBR overlay shader preservation, GL_RGBA16F HDR with Neutral HDR/ACES/AgX tone mapping, tunable linear bloom, clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS.",
       "license": "https://spdx.org/licenses/MPL-2.0.html",
       "url": "https://github.com/urpackage-org/UrGLDrv",
-      "downloadUrl": "https://github.com/urpackage-org/UrGLDrv/releases",
+      "downloadUrl": "https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.3",
       "codeRepository": "https://github.com/urpackage-org/UrGLDrv",
-      "screenshot": "https://urpackage.net/assets/img/urgldrv-dm-rankin.webp",
+      "screenshot": "https://urpackage.net/assets/img/urgldrv-akasha-matrix-4k-sbs.webp",
       "author": {
         "@id": "https://jaredfisher.dev/#person"
       },
@@ -758,166 +758,194 @@
     <section class="section section-alt" id="urgldrv">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">OPENGL 4.3+ RENDERER // UrGLDrv v0.3.2</span>
+          <span class="section-tag">OPENGL 4.3+ RENDERER // UrGLDrv v0.3.3</span>
           <h2>UrGLDrv: OpenGL 4.3+ Core for UT2004 &amp; UT99</h2>
           <p class="section-intro">
-            Drop-in open-source (MPL-2.0) renderer for UT2004 (OldUnreal v3374 &amp; Retail v3369) and UT99 (OldUnreal v469f &amp; Classic Retail v436) across Linux and Windows. Keeps stock visual parity with a zero-cost neutral fast path while adding optional split PBR shaders, GPU-compressed DDS (<code>BC4</code>/<code>BC5</code>/<code>BC7</code>/<code>DXT</code>) <code>.zip</code>/<code>.upbr</code> texture packs with packed <code>_ORM</code>/<code>_ORMH</code> maps, Parallax Occlusion Mapping, <code>GL_RGBA16F</code> HDR with ACES/AgX tone mapping and clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS without touching original <code>.utx</code> or <code>.u</code> packages.
+            Drop-in open-source (MPL-2.0) renderer for UT2004 (OldUnreal v3374 &amp; Retail v3369) and UT99 (OldUnreal v469f &amp; Classic Retail v436) across Linux and Windows. Keeps stock visual parity on a zero-cost neutral fast path while adding optional split PBR shaders, GPU-compressed DDS (<code>BC4</code>/<code>BC5</code>/<code>BC7</code>/<code>DXT</code>) <code>.zip</code>/<code>.upbr</code> character and map packs, real-time <code>ShadowBitmapMaterial</code> and <code>BlobShadow</code> projectors, PBR overlay preservation, <code>GL_RGBA16F</code> Neutral HDR/ACES/AgX tone mapping, tunable linear bloom with clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS without touching original <code>.utx</code> or <code>.u</code> packages.
           </p>
         </div>
 
-        <div class="workspace-gallery" aria-label="UrGLDrv live screenshots">
+        <div class="workspace-gallery" aria-label="UrGLDrv 4K live screenshots">
           <article class="hud-panel workspace-card workspace-card-hero">
-            <button class="shot-trigger workspace-media workspace-media-wide" type="button" data-zoom-src="assets/img/urgldrv-ut99-cityintro-sbs.webp" data-zoom-w="1920" data-zoom-h="540" data-zoom-title="UT99 CityIntro: Stock vs UrGLDrv" data-zoom-alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" aria-label="Inspect full size: UT99 CityIntro Stock vs UrGLDrv">
-              <img src="assets/img/urgldrv-ut99-cityintro-sbs.webp" srcset="assets/img/urgldrv-ut99-cityintro-sbs-640w.webp 640w, assets/img/urgldrv-ut99-cityintro-sbs-960w.webp 960w, assets/img/urgldrv-ut99-cityintro-sbs.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 40px), 1196px" alt="Side-by-side comparison of UT99 CityIntro showing stock rendering on the left and UrGLDrv with 4x MSAA, bloom, and TexturesPBR sidecar maps on the right" width="1920" height="540" loading="lazy" decoding="async">
-              <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+            <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-akasha-matrix-4k-sbs.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT2004 4K Stock vs UrGLDrv v0.3.3: Akasha &amp; Matrix (Full Character + Map PBR)" data-zoom-alt="4K side-by-side comparison of Akasha and Matrix in DM-Rankin showing stock OpenGLDrv on the left and UrGLDrv v0.3.3 with full character and map PBR, Neutral HDR, and 4x MSAA on the right" aria-label="Inspect full 4K size: UT2004 Akasha and Matrix Stock vs UrGLDrv">
+              <img src="assets/img/urgldrv-akasha-matrix-4k-sbs.webp" srcset="assets/img/urgldrv-akasha-matrix-4k-sbs-640w.webp 640w, assets/img/urgldrv-akasha-matrix-4k-sbs-960w.webp 960w, assets/img/urgldrv-akasha-matrix-4k-sbs.webp 3840w" sizes="(max-width: 1240px) calc(100vw - 40px), 1196px" alt="4K side-by-side comparison of Akasha and Matrix in DM-Rankin showing stock OpenGLDrv on the left and UrGLDrv v0.3.3 with full character and map PBR, Neutral HDR, and 4x MSAA on the right" width="3840" height="2160" loading="lazy" decoding="async">
+              <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
             </button>
             <div class="workspace-body">
               <div class="workspace-meta">
-                <span class="cap-tag">UT99 CITYINTRO // STOCK VS URGLDRV</span>
+                <span class="cap-tag">UT2004 4K // STOCK VS URGLDRV v0.3.3 FULL PBR</span>
               </div>
-              <h3>UT99 Stock vs UrGLDrv (4x MSAA + Bloom + Sidecar PBR)</h3>
-              <p>Live side-by-side comparison of the Unreal Tournament (1999) <code>CityIntro</code> billboard and concrete facade. Left runs stock rendering; right runs UrGLDrv with 4x MSAA, half-res Gaussian bloom, and drop-in <code>TexturesPBR/</code> normal and roughness maps while leaving original <code>.utx</code> packages untouched.</p>
+              <h3>UT2004 Iconic Characters: Akasha &amp; Matrix (4K Full Character + Map PBR)</h3>
+              <p>Native 4K (<code>3840x2160</code>) comparison inside <code>DM-Rankin</code> with <code>2,886</code> drop-in PBR sidecars loaded simultaneously. Left runs stock <code>OpenGLDrv</code>; right runs UrGLDrv v0.3.3 with Neutral HDR (<code>ToneMap=3</code>), <code>SkinMaskInOrmAlpha</code> matte skin alongside glossy Necris armor, brushed GGX metal on Matrix, and full normal-mapped brickwork and rafters behind them.</p>
             </div>
           </article>
 
           <div class="workspace-grid">
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-dm-rankin.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: DM-Rankin (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT2004 DM-Rankin interior rendered by UrGLDrv with TexturesPBR rusted metal girders, brick walls, rain-streaked windows, 4x MSAA, and bloom" aria-label="Inspect full size: UT2004 DM-Rankin">
-                <img src="assets/img/urgldrv-dm-rankin.webp" srcset="assets/img/urgldrv-dm-rankin-640w.webp 640w, assets/img/urgldrv-dm-rankin-960w.webp 960w, assets/img/urgldrv-dm-rankin.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 DM-Rankin interior rendered by UrGLDrv with TexturesPBR rusted metal girders, brick walls, rain-streaked windows, 4x MSAA, and bloom" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-reaper-lauren-4k-sbs.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT2004 4K Stock vs UrGLDrv v0.3.3: Lauren &amp; Reaper" data-zoom-alt="4K side-by-side comparison of Lauren and Reaper in DM-Rankin showing stock OpenGLDrv on the left and UrGLDrv v0.3.3 with full PBR, Neutral HDR skin tones, and emissive armor cores on the right" aria-label="Inspect full 4K size: UT2004 Lauren and Reaper">
+                <img src="assets/img/urgldrv-reaper-lauren-4k-sbs.webp" srcset="assets/img/urgldrv-reaper-lauren-4k-sbs-640w.webp 640w, assets/img/urgldrv-reaper-lauren-4k-sbs-960w.webp 960w, assets/img/urgldrv-reaper-lauren-4k-sbs.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K side-by-side comparison of Lauren and Reaper in DM-Rankin showing stock OpenGLDrv on the left and UrGLDrv v0.3.3 with full PBR, Neutral HDR skin tones, and emissive armor cores on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT2004 // 4X MSAA + BLOOM + PBR</span>
+                  <span class="cap-tag">UT2004 4K // CHARACTERS + SKIN SCATTER</span>
                 </div>
-                <h3>DM-Rankin</h3>
-                <p>Drop-in <code>TexturesPBR/</code> normal and roughness maps on rusted girders, brickwork, and catwalks with 4x MSAA and soft overhead light bloom.</p>
+                <h3>Lauren &amp; Reaper (4K Stock vs PBR)</h3>
+                <p>Neutral HDR highlight rolloff keeps Lauren's skin natural instead of clipping to white, while Reaper's plate armor picks up normal-mapped rivets, brushed steel specular, and glowing green cores.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ons-torlan.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: ONS-Torlan (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT2004 ONS-Torlan outdoor base ramp, turrets, radar tower, and sunlit canyon rendered by UrGLDrv with TexturesPBR, 4x MSAA, and bloom" aria-label="Inspect full size: UT2004 ONS-Torlan">
-                <img src="assets/img/urgldrv-ons-torlan.webp" srcset="assets/img/urgldrv-ons-torlan-640w.webp 640w, assets/img/urgldrv-ons-torlan-960w.webp 960w, assets/img/urgldrv-ons-torlan.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 ONS-Torlan outdoor base ramp, turrets, radar tower, and sunlit canyon rendered by UrGLDrv with TexturesPBR, 4x MSAA, and bloom" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-akasha-matrix-back-4k-sbs.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT2004 4K Stock vs UrGLDrv v0.3.3: Akasha &amp; Matrix (Back)" data-zoom-alt="4K back-view comparison of Akasha and Matrix showing blown-out stock specular on the left vs brushed metallic armor, glowing emissive cores, and matte skin on the right in UrGLDrv v0.3.3" aria-label="Inspect full 4K size: UT2004 Akasha and Matrix Back">
+                <img src="assets/img/urgldrv-akasha-matrix-back-4k-sbs.webp" srcset="assets/img/urgldrv-akasha-matrix-back-4k-sbs-640w.webp 640w, assets/img/urgldrv-akasha-matrix-back-4k-sbs-960w.webp 960w, assets/img/urgldrv-akasha-matrix-back-4k-sbs.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K back-view comparison of Akasha and Matrix showing blown-out stock specular on the left vs brushed metallic armor, glowing emissive cores, and matte skin on the right in UrGLDrv v0.3.3" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT2004 // TERRAIN + SKYBOX + PBR</span>
+                  <span class="cap-tag">UT2004 4K // GGX METAL + EMISSIVE</span>
                 </div>
-                <h3>ONS-Torlan</h3>
-                <p>Multi-layer terrain splats, sunlit fog, static meshes, and outdoor base walkways with drop-in <code>TexturesPBR/</code> shading and zero GL errors.</p>
+                <h3>Akasha &amp; Matrix: Back (4K Stock vs PBR)</h3>
+                <p>Packed <code>_ORM</code> maps and <code>_E</code> emissives replace clipped stock armor with brushed bronze-titanium shading on Matrix and a glowing Necris back core on Akasha.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-dm-deck17.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: DM-Deck17 (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT2004 DM-Deck17 sniper perch showing metallic ammo box, brass rounds, floating sniper pickup, industrial ceiling pipes, and overhead bloom in UrGLDrv" aria-label="Inspect full size: UT2004 DM-Deck17">
-                <img src="assets/img/urgldrv-dm-deck17.webp" srcset="assets/img/urgldrv-dm-deck17-640w.webp 640w, assets/img/urgldrv-dm-deck17-960w.webp 960w, assets/img/urgldrv-dm-deck17.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT2004 DM-Deck17 sniper perch showing metallic ammo box, brass rounds, floating sniper pickup, industrial ceiling pipes, and overhead bloom in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-dm-deck17.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT2004 4K Stock vs UrGLDrv v0.3.3: DM-Deck17 (Full Map PBR)" data-zoom-alt="4K split comparison of UT2004 DM-Deck17 showing flat stock flooring on the left vs gleaming diamond-plate steel reflections, linear bloom, and full map PBR on the right" aria-label="Inspect full 4K size: UT2004 DM-Deck17">
+                <img src="assets/img/urgldrv-dm-deck17.webp" srcset="assets/img/urgldrv-dm-deck17-640w.webp 640w, assets/img/urgldrv-dm-deck17-960w.webp 960w, assets/img/urgldrv-dm-deck17.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT2004 DM-Deck17 showing flat stock flooring on the left vs gleaming diamond-plate steel reflections, linear bloom, and full map PBR on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT2004 // METALLIC PICKUPS + PIPES</span>
+                  <span class="cap-tag">UT2004 4K // FULL MAP PBR + BLOOM</span>
                 </div>
-                <h3>DM-Deck17</h3>
-                <p>Cook-Torrance GGX specular on sniper ammo, metal decking, vents, and industrial ceiling piping paired with half-res Gaussian bloom.</p>
+                <h3>DM-Deck17 (4K Split Comparison)</h3>
+                <p>Full map <code>TexturesPBR/</code> normal and roughness maps bring out diamond-plate floor reflections under blooming corridor fixtures overlooking the magma bay.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-selket-front.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: Selket Front (TexturesPBR Sidecar PBR)" data-zoom-alt="Selket character in UT2004 rendered by UrGLDrv with TexturesPBR normal, roughness, and metallic maps from the front" aria-label="Inspect full size: UT2004 Selket Front">
-                <img src="assets/img/urgldrv-selket-front.webp" srcset="assets/img/urgldrv-selket-front-640w.webp 640w, assets/img/urgldrv-selket-front-960w.webp 960w, assets/img/urgldrv-selket-front.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Selket character in UT2004 rendered by UrGLDrv with TexturesPBR normal, roughness, and metallic maps from the front" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-dm-rankin.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT2004 4K Stock vs UrGLDrv v0.3.3: DM-Rankin (Full Map PBR)" data-zoom-alt="4K split comparison of UT2004 DM-Rankin interior showing stock rendering on the left vs full map PBR brickwork, wood planks, tile specular, and warm light bloom on the right" aria-label="Inspect full 4K size: UT2004 DM-Rankin">
+                <img src="assets/img/urgldrv-dm-rankin.webp" srcset="assets/img/urgldrv-dm-rankin-640w.webp 640w, assets/img/urgldrv-dm-rankin-960w.webp 960w, assets/img/urgldrv-dm-rankin.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT2004 DM-Rankin interior showing stock rendering on the left vs full map PBR brickwork, wood planks, tile specular, and warm light bloom on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT2004 // SIDECAR PBR (FRONT)</span>
+                  <span class="cap-tag">UT2004 4K // FULL MAP PBR + GTAO</span>
                 </div>
-                <h3>Selket: Front</h3>
-                <p>Automatic <code>_N</code> normal, <code>_R</code> roughness, <code>_S</code> specular, <code>_M</code> metallic, <code>_A</code> AO, and <code>_E</code> emissive sidecars through nested combiner trees.</p>
+                <h3>DM-Rankin (4K Split Comparison)</h3>
+                <p>Deep normal relief across weathered wood, tiled walkways, brick walls, and rusted steel rafters paired with warm linear bloom and GTAO contact shadows.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-selket-back.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT2004: Selket Back (TexturesPBR + BareSkinMatte=1)" data-zoom-alt="Selket character in UT2004 rendered by UrGLDrv showing metallic armor reflections and matte skin lock from the back" aria-label="Inspect full size: UT2004 Selket Back">
-                <img src="assets/img/urgldrv-selket-back.webp" srcset="assets/img/urgldrv-selket-back-640w.webp 640w, assets/img/urgldrv-selket-back-960w.webp 960w, assets/img/urgldrv-selket-back.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Selket character in UT2004 rendered by UrGLDrv showing metallic armor reflections and matte skin lock from the back" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ons-torlan.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT2004 4K Stock vs UrGLDrv v0.3.3: ONS-Torlan (Full Map PBR)" data-zoom-alt="4K split comparison of UT2004 ONS-Torlan outdoor power node platform, trees, sunlit canyon, and radar spire showing stock rendering on the left vs UrGLDrv v0.3.3 on the right" aria-label="Inspect full 4K size: UT2004 ONS-Torlan">
+                <img src="assets/img/urgldrv-ons-torlan.webp" srcset="assets/img/urgldrv-ons-torlan-640w.webp 640w, assets/img/urgldrv-ons-torlan-960w.webp 960w, assets/img/urgldrv-ons-torlan.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT2004 ONS-Torlan outdoor power node platform, trees, sunlit canyon, and radar spire showing stock rendering on the left vs UrGLDrv v0.3.3 on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT2004 // GGX SPECULAR + MATTE SKIN</span>
+                  <span class="cap-tag">UT2004 4K // TERRAIN + FOLIAGE + PBR</span>
                 </div>
-                <h3>Selket: Back</h3>
-                <p>Normal-perturbed reflections, alpha hair cutout, and per-material <code>BareSkinMatte=1</code> keep armor glossy and bare skin matte.</p>
+                <h3>ONS-Torlan (4K Split Comparison)</h3>
+                <p>Multi-layer terrain, sunlit atmospheric fog, 4x MSAA foliage edges, and PBR steel pads around the Onslaught node platform at 990+ FPS on 1080p 32-bot benchmarks.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-xan.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: Xan Kriegor in Liandri Arena (TexturesPBR)" data-zoom-alt="Xan Kriegor in the UT99 CityIntro Liandri Arena rendered by UrGLDrv with BossSkins TexturesPBR metallic armor, green hex floor lights, and red wall lighting" aria-label="Inspect full size: UT99 Xan Kriegor">
-                <img src="assets/img/urgldrv-ut99-xan.webp" srcset="assets/img/urgldrv-ut99-xan-640w.webp 640w, assets/img/urgldrv-ut99-xan-960w.webp 960w, assets/img/urgldrv-ut99-xan.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="Xan Kriegor in the UT99 CityIntro Liandri Arena rendered by UrGLDrv with BossSkins TexturesPBR metallic armor, green hex floor lights, and red wall lighting" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-cityintro-sbs.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: CityIntro (AI-Upscaled PBR)" data-zoom-alt="4K split comparison of UT99 CityIntro showing stock rendering on the left vs UrGLDrv v0.3.3 with AI-upscaled concrete PBR, glowing lights, and Neutral HDR on the right" aria-label="Inspect full 4K size: UT99 CityIntro">
+                <img src="assets/img/urgldrv-ut99-cityintro-sbs.webp" srcset="assets/img/urgldrv-ut99-cityintro-sbs-640w.webp 640w, assets/img/urgldrv-ut99-cityintro-sbs-960w.webp 960w, assets/img/urgldrv-ut99-cityintro-sbs.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT99 CityIntro showing stock rendering on the left vs UrGLDrv v0.3.3 with AI-upscaled concrete PBR, glowing lights, and Neutral HDR on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT99 // CITYINTRO LIANDRI ARENA</span>
+                  <span class="cap-tag">UT99 4K // CITYINTRO + AI-UPSCALED PBR</span>
                 </div>
-                <h3>Xan Kriegor</h3>
-                <p>UT99 <code>BossSkins</code> sidecar PBR armor highlights paired with green floor light panels and red recessed wall lighting in the Liandri Arena.</p>
+                <h3>UT99 CityIntro (4K Split Comparison)</h3>
+                <p>Classic 1999 intro flyby at native 4K with AI-upscaled concrete and hazard striping, normal-mapped pillars, and glowing street fixtures while original <code>.utx</code> files stay untouched.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-deck16.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: DM-Deck16][ (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 DM-Deck16][ lower corridor looking past riveted metallic floor and wall plates toward the central ramp and glowing green slime pit in UrGLDrv" aria-label="Inspect full size: UT99 DM-Deck16][">
-                <img src="assets/img/urgldrv-ut99-deck16.webp" srcset="assets/img/urgldrv-ut99-deck16-640w.webp 640w, assets/img/urgldrv-ut99-deck16-960w.webp 960w, assets/img/urgldrv-ut99-deck16.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 DM-Deck16][ lower corridor looking past riveted metallic floor and wall plates toward the central ramp and glowing green slime pit in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-deck16.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: DM-Deck16][" data-zoom-alt="4K split comparison of UT99 DM-Deck16][ showing stock rendering on the left vs AI-upscaled normal-mapped metal plating, green slime floor sheen, and ceiling bloom on the right" aria-label="Inspect full 4K size: UT99 DM-Deck16][">
+                <img src="assets/img/urgldrv-ut99-deck16.webp" srcset="assets/img/urgldrv-ut99-deck16-640w.webp 640w, assets/img/urgldrv-ut99-deck16-960w.webp 960w, assets/img/urgldrv-ut99-deck16.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT99 DM-Deck16][ showing stock rendering on the left vs AI-upscaled normal-mapped metal plating, green slime floor sheen, and ceiling bloom on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT99 // BAKED-LIGHT PBR</span>
+                  <span class="cap-tag">UT99 4K // BAKED-LIGHT PBR + BATCHING</span>
                 </div>
-                <h3>DM-Deck16][</h3>
-                <p>Baked lightmap shading combined with normal-mapped industrial plating, overhead ceiling lights, and the central green slime pit.</p>
+                <h3>DM-Deck16][ (4K Split Comparison)</h3>
+                <p>Baked lightmap shading combined with AI-upscaled riveted plating, green slime floor highlights, and overhead linear bloom at 4.4x faster draw-call batching than stock.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-face.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: CTF-Face Facing Worlds (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 CTF-Face Facing Worlds stone bridge and carved sandstone tower wall facing the blue-lit opposing spire against a starry space skybox in UrGLDrv" aria-label="Inspect full size: UT99 CTF-Face">
-                <img src="assets/img/urgldrv-ut99-face.webp" srcset="assets/img/urgldrv-ut99-face-640w.webp 640w, assets/img/urgldrv-ut99-face-960w.webp 960w, assets/img/urgldrv-ut99-face.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 CTF-Face Facing Worlds stone bridge and carved sandstone tower wall facing the blue-lit opposing spire against a starry space skybox in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-coret.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: CTF-Coret" data-zoom-alt="4K split comparison of UT99 CTF-Coret showing stock flat floor tiles on the left vs beveled 3D octagonal steel plates, wall plating, and blooming skylights on the right" aria-label="Inspect full 4K size: UT99 CTF-Coret">
+                <img src="assets/img/urgldrv-ut99-coret.webp" srcset="assets/img/urgldrv-ut99-coret-640w.webp 640w, assets/img/urgldrv-ut99-coret-960w.webp 960w, assets/img/urgldrv-ut99-coret.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT99 CTF-Coret showing stock flat floor tiles on the left vs beveled 3D octagonal steel plates, wall plating, and blooming skylights on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT99 // FACING WORLDS</span>
+                  <span class="cap-tag">UT99 4K // METALLIC FLOOR RELIEF</span>
                 </div>
-                <h3>CTF-Face</h3>
-                <p>Textured sandstone masonry and asteroid rock across the Facing Worlds bridge with crisp 4x MSAA edges against the space skybox.</p>
+                <h3>CTF-Coret (4K Split Comparison)</h3>
+                <p>Octagonal deck plating gains sharp normal-mapped bevels and GGX specular sheen across the Coret Facility halls under glowing overhead skylights.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-gothic.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: DM-Gothic (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 DM-Gothic stone hallway with normal-mapped masonry blocks, glowing wall sconces, and a pointed arch leading to a purple-lit room in UrGLDrv" aria-label="Inspect full size: UT99 DM-Gothic">
-                <img src="assets/img/urgldrv-ut99-gothic.webp" srcset="assets/img/urgldrv-ut99-gothic-640w.webp 640w, assets/img/urgldrv-ut99-gothic-960w.webp 960w, assets/img/urgldrv-ut99-gothic.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 DM-Gothic stone hallway with normal-mapped masonry blocks, glowing wall sconces, and a pointed arch leading to a purple-lit room in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-gothic.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: DM-Gothic" data-zoom-alt="4K split comparison of UT99 DM-Gothic showing carved stone columns, red velvet carpet, metallic medboxes, and a glowing stained-glass lantern in UrGLDrv v0.3.3" aria-label="Inspect full 4K size: UT99 DM-Gothic">
+                <img src="assets/img/urgldrv-ut99-gothic.webp" srcset="assets/img/urgldrv-ut99-gothic-640w.webp 640w, assets/img/urgldrv-ut99-gothic-960w.webp 960w, assets/img/urgldrv-ut99-gothic.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT99 DM-Gothic showing carved stone columns, red velvet carpet, metallic medboxes, and a glowing stained-glass lantern in UrGLDrv v0.3.3" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT99 // STONE MASONRY + BLOOM</span>
+                  <span class="cap-tag">UT99 4K // CARVED STONE + BLOOM</span>
                 </div>
-                <h3>DM-Gothic</h3>
-                <p>Warm bloom around wall sconces, deep relief on cracked stone tiles and arches, and violet room lighting beyond the corridor.</p>
+                <h3>DM-Gothic (4K Split Comparison)</h3>
+                <p>Warm stained-glass lantern bloom, carved stone masonry relief, metallic health packs, and rich gold-trimmed velvet carpet in 4K.</p>
               </div>
             </article>
 
             <article class="hud-panel workspace-card">
-              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-hyperblast.webp" data-zoom-w="1600" data-zoom-h="900" data-zoom-title="UT99: DM-HyperBlast (TexturesPBR + 4x MSAA + Bloom)" data-zoom-alt="UT99 DM-HyperBlast spaceship corridor with normal-mapped metal deck plates, side trim panels, and bright white door light columns in UrGLDrv" aria-label="Inspect full size: UT99 DM-HyperBlast">
-                <img src="assets/img/urgldrv-ut99-hyperblast.webp" srcset="assets/img/urgldrv-ut99-hyperblast-640w.webp 640w, assets/img/urgldrv-ut99-hyperblast-960w.webp 960w, assets/img/urgldrv-ut99-hyperblast.webp 1600w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="UT99 DM-HyperBlast spaceship corridor with normal-mapped metal deck plates, side trim panels, and bright white door light columns in UrGLDrv" width="1600" height="900" loading="lazy" decoding="async">
-                <span class="zoom-pill" aria-hidden="true">Inspect full size</span>
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-face.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: CTF-Face Facing Worlds" data-zoom-alt="4K split comparison of UT99 CTF-Face Facing Worlds stone bridge and carved sandstone tower wall against the starry nebula skybox in UrGLDrv v0.3.3" aria-label="Inspect full 4K size: UT99 CTF-Face">
+                <img src="assets/img/urgldrv-ut99-face.webp" srcset="assets/img/urgldrv-ut99-face-640w.webp 640w, assets/img/urgldrv-ut99-face-960w.webp 960w, assets/img/urgldrv-ut99-face.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT99 CTF-Face Facing Worlds stone bridge and carved sandstone tower wall against the starry nebula skybox in UrGLDrv v0.3.3" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
               </button>
               <div class="workspace-body">
                 <div class="workspace-meta">
-                  <span class="cap-tag">UT99 // SHIP INTERIOR + PBR</span>
+                  <span class="cap-tag">UT99 4K // FACING WORLDS</span>
                 </div>
-                <h3>DM-HyperBlast</h3>
-                <p>Brushed metal deck plating, detailed hull trim, and blooming doorway light strips inside the HyperBlast ship corridor.</p>
+                <h3>CTF-Face (4K Split Comparison)</h3>
+                <p>Crisp sandstone masonry blocks with normal-mapped mortar depth across the Facing Worlds bridge and opposing spire against the starry space skybox.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-hyperblast.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: DM-HyperBlast" data-zoom-alt="4K split comparison of UT99 DM-HyperBlast spaceship deck showing brushed steel floor reflections, blue plasma lighting, and hazard-striped piping in UrGLDrv v0.3.3" aria-label="Inspect full 4K size: UT99 DM-HyperBlast">
+                <img src="assets/img/urgldrv-ut99-hyperblast.webp" srcset="assets/img/urgldrv-ut99-hyperblast-640w.webp 640w, assets/img/urgldrv-ut99-hyperblast-960w.webp 960w, assets/img/urgldrv-ut99-hyperblast.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K split comparison of UT99 DM-HyperBlast spaceship deck showing brushed steel floor reflections, blue plasma lighting, and hazard-striped piping in UrGLDrv v0.3.3" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 4K // SHIP DECK + PBR REFLECTIONS</span>
+                </div>
+                <h3>DM-HyperBlast (4K Split Comparison)</h3>
+                <p>Brushed steel decking catches blue wall fixtures and warm orange engine-bay glow across the HyperBlast hull interior.</p>
+              </div>
+            </article>
+
+            <article class="hud-panel workspace-card">
+              <button class="shot-trigger workspace-media workspace-media-16x9" type="button" data-zoom-src="assets/img/urgldrv-ut99-arena.webp" data-zoom-w="3840" data-zoom-h="2160" data-zoom-title="UT99 4K Stock vs UrGLDrv v0.3.3: CityIntro Liandri Arena" data-zoom-alt="4K side-by-side comparison of the UT99 CityIntro Liandri Arena showing stock rendering on the left vs normal-mapped steel plating, glowing hex floor panels, and crisp character shading on the right" aria-label="Inspect full 4K size: UT99 Liandri Arena">
+                <img src="assets/img/urgldrv-ut99-arena.webp" srcset="assets/img/urgldrv-ut99-arena-640w.webp 640w, assets/img/urgldrv-ut99-arena-960w.webp 960w, assets/img/urgldrv-ut99-arena.webp 3840w" sizes="(max-width: 820px) calc(100vw - 40px), (max-width: 1240px) 47vw, 586px" alt="4K side-by-side comparison of the UT99 CityIntro Liandri Arena showing stock rendering on the left vs normal-mapped steel plating, glowing hex floor panels, and crisp character shading on the right" width="3840" height="2160" loading="lazy" decoding="async">
+                <span class="zoom-pill" aria-hidden="true">Inspect full 4K</span>
+              </button>
+              <div class="workspace-body">
+                <div class="workspace-meta">
+                  <span class="cap-tag">UT99 4K // LIANDRI ARENA</span>
+                </div>
+                <h3>Liandri Arena (4K Stock vs PBR)</h3>
+                <p>Normal-mapped steel wall trim, gleaming hex light panels, and crisp 4x MSAA edges on the classic Liandri arena floor.</p>
               </div>
             </article>
           </div>
@@ -936,11 +964,11 @@
               </div>
               <div class="engine-row">
                 <dt>HDR &amp; Post-FX</dt>
-                <dd>Zero-cost neutral fast path, 0/2/4/8x MSAA, <code>GL_RGBA16F</code> HDR with linear bloom and ACES/AgX tone mapping, clean LDR HUD separation, soft depth-faded particles, half-res GTAO contact shadows, screen-space reflections (SSR), HUD-protected FXAA, and AMD FidelityFX CAS sharpening.</dd>
+                <dd>Zero-cost neutral fast path, 0/2/4/8x MSAA, <code>GL_RGBA16F</code> HDR with Neutral HDR (<code>ToneMap=3</code>), ACES (<code>1</code>), and AgX (<code>2</code>), tunable linear bloom (<code>BloomThreshold</code>, <code>BloomIntensity</code>), clean LDR HUD separation, real-time <code>ShadowBitmapMaterial</code> and <code>BlobShadow</code> projectors, soft depth-faded particles, half-res GTAO, screen-space reflections (SSR), HUD-protected FXAA, and AMD FidelityFX CAS.</dd>
               </div>
               <div class="engine-row">
                 <dt>Sidecar PBR</dt>
-                <dd>Drop loose <code>.dds</code>/<code>.tga</code> maps or layered <code>.zip</code>/<code>.upbr</code> packs (with per-archive <code>UrGLDrv_Materials.ini</code>) into <code>TexturesPBR/</code> for <code>_D</code> diffuse, <code>_N</code> normal, packed <code>_ORM</code>/<code>_ORMH</code> (with per-pixel skin mask alpha), <code>_A</code> AO, <code>_R</code>/<code>_S</code> roughness, <code>_M</code> metallic, <code>_H</code> POM height, and <code>_E</code> emissive, plus <code>NormalFrom</code>/<code>OrmFrom</code> aliasing, Fresnel rim lighting, Specular AA, Skin Scatter, Ambient IBL, and 4-tap bicubic lightmaps.</dd>
+                <dd>Drop loose <code>.dds</code>/<code>.tga</code> maps or layered <code>.zip</code>/<code>.upbr</code> packs (with per-archive <code>UrGLDrv_Materials.ini</code>) into <code>TexturesPBR/</code> for <code>_D</code> diffuse, <code>_N</code> normal, packed <code>_ORM</code>/<code>_ORMH</code> (with per-pixel skin mask alpha), <code>_A</code> AO, <code>_R</code>/<code>_S</code> roughness, <code>_M</code> metallic, <code>_H</code> POM height, and <code>_E</code> emissive, plus PBR overlay shader preservation, <code>NormalFrom</code>/<code>OrmFrom</code> aliasing, Fresnel rim lighting, Specular AA, Skin Scatter, Ambient IBL, and 4-tap bicubic lightmaps.</dd>
               </div>
               <div class="engine-row">
                 <dt>Online Safe</dt>
@@ -960,29 +988,31 @@
 RenderDevice=UrGLDrv.UrGLRenderDevice
 <span class="c-dim"># UT99 uses GameRenderDevice= and WindowedRenderDevice=</span>
 
-<span class="c-dim"># Optional v0.3.2 settings in System/UrGLDrv.ini:</span>
+<span class="c-dim"># Recommended v0.3.3 settings in System/UrGLDrv.ini:</span>
 <span class="c-gold">[UrGLDrv.UrGLRenderDevice]</span>
 MSAA=4
-ToneMap=1
+ToneMap=3
 Bloom=True
+BloomThreshold=0.8
+BloomIntensity=0.5
 SoftParticles=True
 GTAO=True
 SSR=True
 Sharpen=0.25
 SidecarPBR=True</code></pre>
             <div class="spec-actions">
-              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/UrGLDrv/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.3" target="_blank" rel="noopener noreferrer">GitHub Releases (v0.3.3)</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/urpackage-org/UrGLDrv" target="_blank" rel="noopener noreferrer">Source &amp; Docs</a>
             </div>
-            <div class="link-pills" aria-label="UrGLDrv v0.3.2 published binary downloads">
-              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut2004-win64-v3374.zip" target="_blank" rel="noopener noreferrer">UT2004 Win64 v3374</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut2004-win32-v3369.zip" target="_blank" rel="noopener noreferrer">UT2004 Win32 v3369</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut2004-linux-x64-v3374.tar.gz" target="_blank" rel="noopener noreferrer">UT2004 Linux v3374</a>
-              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut99-win64-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win64 v469f</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut99-win32-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v469f</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut99-win32-v436.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v436</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/UrGLDrv-v0.3.2-ut99-linux-x64-v469f.tar.gz" target="_blank" rel="noopener noreferrer">UT99 Linux v469f</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.2/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
+            <div class="link-pills" aria-label="UrGLDrv v0.3.3 published binary downloads">
+              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut2004-win64-v3374.zip" target="_blank" rel="noopener noreferrer">UT2004 Win64 v3374</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut2004-win32-v3369.zip" target="_blank" rel="noopener noreferrer">UT2004 Win32 v3369</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut2004-linux-x64-v3374.tar.gz" target="_blank" rel="noopener noreferrer">UT2004 Linux v3374</a>
+              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut99-win64-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win64 v469f</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut99-win32-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v469f</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut99-win32-v436.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v436</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/UrGLDrv-v0.3.3-ut99-linux-x64-v469f.tar.gz" target="_blank" rel="noopener noreferrer">UT99 Linux v469f</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.3/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
             </div>
           </article>
         </div>
