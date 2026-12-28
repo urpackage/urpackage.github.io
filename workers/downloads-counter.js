@@ -15,6 +15,11 @@ const PROJECT = {
   "ut2004/uc2-roster/UC2_FinalRev5.5.3.zip": "uc2",
   "ut2004/ut3-roster/UT3Chars_UT2004_v1.3.zip": "ut3roster",
   "ut2004/ut3-roster/UT3Chars_UT2004_v1.4.zip": "ut3roster",
+  "ut2004/ut3-roster/pbr/UT3Chars_PBR_Ironguard.upbr": "ut3roster",
+  "ut2004/ut3-roster/pbr/UT3Chars_PBR_Krall.upbr": "ut3roster",
+  "ut2004/ut3-roster/pbr/UT3Chars_PBR_Liandri.upbr": "ut3roster",
+  "ut2004/ut3-roster/pbr/UT3Chars_PBR_Necris.upbr": "ut3roster",
+  "ut2004/ut3-roster/pbr/UT3Chars_PBR_TwinSouls.upbr": "ut3roster",
   "ut2004/ut99-roster/UT99Chars_UT2004.zip": "ut99roster",
 };
 const CORS = { "access-control-allow-origin": "*" };
