@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:52:38Z",
-  "total": 41411,
+  "updated_at": "2026-12-28T19:58:44Z",
+  "total": 41625,
   "sources": [
     {
       "id": "utzone",
@@ -125,7 +125,7 @@
           "key": "749895",
           "name": "Unreal Tournament (1999) Roster v1.1",
           "project": "ut99roster",
-          "downloads": 30,
+          "downloads": 31,
           "url": "https://gamebanana.com/mods/749895"
         },
         {
@@ -146,14 +146,14 @@
           "key": "233179",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 6530,
+          "downloads": 6531,
           "url": "https://gamebanana.com/mods/233179"
         }
       ],
-      "checked_at": "2026-12-27T19:52:38Z",
+      "checked_at": "2026-12-28T19:58:44Z",
       "stale": false,
       "method": "auto",
-      "total": 6637
+      "total": 6639
     },
     {
       "id": "moddb",
@@ -271,21 +271,21 @@
           "key": "unrealtournament2004/2528",
           "name": "Unreal II Roster for UT2004 (36 Characters)",
           "project": "u2roster",
-          "downloads": 54,
+          "downloads": 59,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2528"
         },
         {
           "key": "unrealtournament2004/2472",
           "name": "Unreal Championship 2 Roster",
           "project": "uc2",
-          "downloads": 448,
+          "downloads": 452,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2472"
         },
         {
           "key": "unrealtournament2004/2513",
           "name": "Unreal Tournament 3 Roster",
           "project": "ut3roster",
-          "downloads": 111,
+          "downloads": 119,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2513"
         },
         {
@@ -306,7 +306,7 @@
           "key": "unrealtournament2004/2518",
           "name": "Unreal Tournament (1999) Roster",
           "project": "ut99roster",
-          "downloads": 79,
+          "downloads": 82,
           "url": "https://www.nexusmods.com/unrealtournament2004/mods/2518"
         },
         {
@@ -334,7 +334,7 @@
           "key": "unrealtournament3/157",
           "name": "Jeanette (Vampire The Masquerade - Bloodlines) for UT3",
           "project": "jeanette",
-          "downloads": 5,
+          "downloads": 6,
           "url": "https://www.nexusmods.com/unrealtournament3/mods/157"
         },
         {
@@ -345,10 +345,10 @@
           "url": "https://www.nexusmods.com/unrealtournament3/mods/158"
         }
       ],
-      "checked_at": "2026-12-27T19:52:38Z",
+      "checked_at": "2026-12-28T19:58:44Z",
       "stale": false,
       "method": "auto",
-      "total": 734
+      "total": 755
     },
     {
       "id": "github",
@@ -356,23 +356,23 @@
       "items": [
         {
           "key": "urpackage-org/Unrealizer",
-          "name": "Unrealizer releases (41 versions, binaries only)",
+          "name": "Unrealizer releases (42 versions, binaries only)",
           "project": "unrealizer",
-          "downloads": 784,
+          "downloads": 796,
           "url": "https://github.com/urpackage-org/Unrealizer/releases"
         },
         {
           "key": "urpackage-org/UrGLDrv",
-          "name": "UrGLDrv releases (8 versions, binaries only)",
+          "name": "UrGLDrv releases (10 versions, binaries only)",
           "project": "urgldrv",
-          "downloads": 98,
+          "downloads": 154,
           "url": "https://github.com/urpackage-org/UrGLDrv/releases"
         }
       ],
-      "checked_at": "2026-12-27T19:52:38Z",
+      "checked_at": "2026-12-28T19:58:44Z",
       "stale": false,
       "method": "auto",
-      "total": 882
+      "total": 950
     },
     {
       "id": "direct",
@@ -396,21 +396,21 @@
           "key": "ut2004/u2-roster/U2Chars_UT2004_v1.1.zip",
           "name": "Unreal II Characters for UT2004 (direct .zip)",
           "project": "u2roster",
-          "downloads": 8,
+          "downloads": 33,
           "url": "https://downloads.urpackage.net/ut2004/u2-roster/U2Chars_UT2004_v1.1.zip"
         },
         {
           "key": "ut2004/uc2-roster/UC2_FinalRev5.5.3.zip",
           "name": "Unreal Championship 2 Roster (direct .zip)",
           "project": "uc2",
-          "downloads": 6,
+          "downloads": 28,
           "url": "https://downloads.urpackage.net/ut2004/uc2-roster/UC2_FinalRev5.5.3.zip"
         },
         {
           "key": "ut2004/uc2-roster/uc2_finalrev552.zip",
           "name": "Unreal Championship 2 Roster (direct .zip)",
           "project": "uc2",
-          "downloads": 64,
+          "downloads": 65,
           "url": "https://downloads.urpackage.net/ut2004/uc2-roster/uc2_finalrev552.zip"
         },
         {
@@ -424,14 +424,56 @@
           "key": "ut2004/ut3-roster/UT3Chars_UT2004_v1.3.zip",
           "name": "Unreal Tournament 3 Roster (direct .zip)",
           "project": "ut3roster",
-          "downloads": 6,
+          "downloads": 28,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/UT3Chars_UT2004_v1.3.zip"
+        },
+        {
+          "key": "ut2004/ut3-roster/UT3Chars_UT2004_v1.4.zip",
+          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "project": "ut3roster",
+          "downloads": 15,
+          "url": "https://downloads.urpackage.net/ut2004/ut3-roster/UT3Chars_UT2004_v1.4.zip"
+        },
+        {
+          "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Ironguard.upbr",
+          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "project": "ut3roster",
+          "downloads": 4,
+          "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Ironguard.upbr"
+        },
+        {
+          "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Krall.upbr",
+          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "project": "ut3roster",
+          "downloads": 4,
+          "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Krall.upbr"
+        },
+        {
+          "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Liandri.upbr",
+          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "project": "ut3roster",
+          "downloads": 4,
+          "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Liandri.upbr"
+        },
+        {
+          "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Necris.upbr",
+          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "project": "ut3roster",
+          "downloads": 4,
+          "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Necris.upbr"
+        },
+        {
+          "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_TwinSouls.upbr",
+          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "project": "ut3roster",
+          "downloads": 4,
+          "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_TwinSouls.upbr"
         },
         {
           "key": "ut2004/ut99-roster/UT99Chars_UT2004.zip",
           "name": "Unreal Tournament (1999) Roster (direct .zip)",
           "project": "ut99roster",
-          "downloads": 6,
+          "downloads": 23,
           "url": "https://downloads.urpackage.net/ut2004/ut99-roster/UT99Chars_UT2004.zip"
         },
         {
@@ -459,38 +501,38 @@
           "key": "ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip",
           "name": "UT99 Robots for UT3 v1.1 (direct .zip)",
           "project": "robots",
-          "downloads": 57,
+          "downloads": 58,
           "url": "https://downloads.urpackage.net/ut3/ut99-robots/urPackage_UT99-Robots_UT3_v1.1_original.zip"
         }
       ],
-      "checked_at": "2026-12-27T19:52:38Z",
+      "checked_at": "2026-12-28T19:58:44Z",
       "stale": false,
       "method": "auto",
-      "total": 453
+      "total": 576
     }
   ],
   "projects": [
     {
       "id": "uc2",
       "name": "Unreal Championship 2 Roster (all builds)",
-      "total": 17821,
+      "total": 17849,
       "by_source": {
         "utzone": 6848,
-        "gamebanana": 6572,
+        "gamebanana": 6573,
         "moddb": 3883,
-        "nexus": 448,
-        "direct": 70
+        "nexus": 452,
+        "direct": 93
       }
     },
     {
       "id": "ut3roster",
       "name": "Unreal Tournament 3 Roster (all builds)",
-      "total": 9220,
+      "total": 9285,
       "by_source": {
         "utzone": 8996,
         "moddb": 45,
-        "nexus": 111,
-        "direct": 68
+        "nexus": 119,
+        "direct": 125
       }
     },
     {
@@ -506,45 +548,63 @@
     {
       "id": "jeanette",
       "name": "Jeanette (VTMB) for UT3",
-      "total": 3724,
+      "total": 3725,
       "by_source": {
         "utzone": 3717,
         "moddb": 2,
-        "nexus": 5
+        "nexus": 6
       }
     },
     {
       "id": "robots",
       "name": "UT99 Robots for UT3",
-      "total": 3033,
+      "total": 3034,
       "by_source": {
         "utzone": 2968,
         "moddb": 2,
         "nexus": 6,
-        "direct": 57
+        "direct": 58
       }
     },
     {
       "id": "unrealizer",
       "name": "Unrealizer",
-      "total": 811,
+      "total": 823,
       "by_source": {
         "utzone": 1,
         "moddb": 25,
         "nexus": 1,
-        "github": 784
+        "github": 796
       }
     },
     {
       "id": "ut99roster",
       "name": "Unreal Tournament (1999) Roster",
-      "total": 217,
+      "total": 238,
       "by_source": {
         "utzone": 1,
-        "gamebanana": 30,
+        "gamebanana": 31,
         "moddb": 32,
-        "nexus": 79,
-        "direct": 75
+        "nexus": 82,
+        "direct": 92
+      }
+    },
+    {
+      "id": "urgldrv",
+      "name": "UrGLDrv",
+      "total": 154,
+      "by_source": {
+        "github": 154
+      }
+    },
+    {
+      "id": "u2roster",
+      "name": "Unreal II Characters for UT2004",
+      "total": 114,
+      "by_source": {
+        "gamebanana": 20,
+        "nexus": 59,
+        "direct": 35
       }
     },
     {
@@ -557,24 +617,6 @@
         "moddb": 14,
         "nexus": 22,
         "direct": 57
-      }
-    },
-    {
-      "id": "urgldrv",
-      "name": "UrGLDrv",
-      "total": 98,
-      "by_source": {
-        "github": 98
-      }
-    },
-    {
-      "id": "u2roster",
-      "name": "Unreal II Characters for UT2004",
-      "total": 84,
-      "by_source": {
-        "gamebanana": 20,
-        "nexus": 54,
-        "direct": 10
       }
     },
     {
