@@ -1275,6 +1275,11 @@ code {
 }
 
 /* Interactive before/after comparison slider (UrGLDrv 4K gallery & lightbox) */
+body.is-compare-dragging {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
 .compare-slider {
   --pos: 50%;
   position: relative;
@@ -1378,6 +1383,8 @@ code {
   margin: 0;
   opacity: 0;
   cursor: ew-resize;
+  user-select: none;
+  -webkit-user-select: none;
   z-index: 5;
 }
 
@@ -1709,8 +1716,9 @@ code {
 
 /* Maker headshot (same photo used on every urPackage surface) */
 .maker-id { display: flex; align-items: center; gap: 20px; }
-.maker-id .section-intro { margin: 0; }
-.maker-headshot { width: 96px; height: 96px; border-radius: 50%; border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(255, 182, 28, 0.15); flex: none; display: block; }
+.maker-id > picture { flex: none; display: block; }
+.maker-id .section-intro { margin: 0; min-width: 0; }
+.maker-headshot { width: 96px; height: 96px; object-fit: cover; border-radius: 50%; border: 2px solid var(--gold); box-shadow: 0 0 0 4px rgba(255, 182, 28, 0.15); flex: none; display: block; }
 @media (max-width: 560px) {
   .maker-id { flex-direction: column; align-items: flex-start; gap: 14px; }
   .maker-headshot { width: 80px; height: 80px; }

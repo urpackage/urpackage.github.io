@@ -110,9 +110,13 @@
     let dragging = false;
     const onDown = (event) => {
       if (event.target.closest("[data-compare-zoom]")) return;
+      if (event.pointerType === "mouse" && event.button !== 0) return;
+      if (event.pointerType !== "touch") event.preventDefault();
       dragging = true;
       root.classList.add("is-dragging");
+      document.body.classList.add("is-compare-dragging");
       setPos(posFromClientX(event.clientX));
+      if (typeof range.focus === "function") range.focus({ preventScroll: true });
       if (typeof root.setPointerCapture === "function" && event.pointerId !== undefined) {
         try { root.setPointerCapture(event.pointerId); } catch (_err) {}
       }
@@ -125,12 +129,14 @@
       if (!dragging) return;
       dragging = false;
       root.classList.remove("is-dragging");
+      document.body.classList.remove("is-compare-dragging");
     };
 
     root.addEventListener("pointerdown", onDown);
     root.addEventListener("pointermove", onMove);
     root.addEventListener("pointerup", onUp);
     root.addEventListener("pointercancel", onUp);
+    root.addEventListener("lostpointercapture", onUp);
     setPos(range.value || 50);
   };
 
