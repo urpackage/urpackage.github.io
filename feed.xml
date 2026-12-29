@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>urPackage™ Releases — Unreal Tools &amp; UT2004 Character Packs</title>
+  <subtitle>Free Unreal Tournament character packs, Unrealizer (GPL-3.0), and UrGLDrv (MPL-2.0) by urPackage.</subtitle>
+  <link href="https://urpackage.net/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://urpackage.net/" rel="alternate" type="text/html"/>
+  <id>https://urpackage.net/</id>
+  <updated>2026-12-28T19:00:00Z</updated>
+  <author>
+    <name>urPackage (Jared Fisher)</name>
+    <uri>https://urpackage.net/</uri>
+  </author>
+
+  <entry>
+    <title>UT3 Characters for UT2004 v1.4 (+ 5 Optional UrGLDrv PBR Packs)</title>
+    <link href="https://urpackage.net/#packs"/>
+    <id>https://urpackage.net/#ut3-roster-v1.4</id>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <summary>All 76 Unreal Tournament 3 multiplayer characters across 5 factions rebuilt for UT2004 (retail 3369 &amp; OldUnreal 3374), with 4-color team skins, UT3 voice banks, akimbo Dual Enforcers, 7 custom Karma ragdolls, and 5 optional .upbr PBR sidecar packs for UrGLDrv.</summary>
+  </entry>
+
+  <entry>
+    <title>UrGLDrv v0.3.6 — OpenGL 4.3+ Core PBR/HDR Renderer for UT2004 &amp; UT99</title>
+    <link href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.6"/>
+    <id>https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.6</id>
+    <updated>2026-12-28T06:00:00Z</updated>
+    <summary>Open-source (MPL-2.0) OpenGL 4.3+ renderer across all 7 UT2004 and UT99 Windows/Linux builds with stock parity, drop-in TexturesPBR/ sidecar packs, Neutral HDR, tunable bloom, GTAO, SSR, FXAA, and FidelityFX CAS.</summary>
+  </entry>
+
+  <entry>
+    <title>Unrealizer v0.3.37 — Classic Unreal Engine Asset Viewer, Converter &amp; Mixer</title>
+    <link href="https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.37"/>
+    <id>https://github.com/urpackage-org/Unrealizer/releases/tag/v0.3.37</id>
+    <updated>2026-12-27T14:00:00Z</updated>
+    <summary>Open-source (GPL-3.0) UE1–UE5 asset viewer, converter, UT2004 character porter, and part mixer. Unlocks UC2 Xbox XACT sound banks and external weapon animations, hardens glTF 2.0 / UE5.9 export, and includes a 35-tool MCP server.</summary>
+  </entry>
+
+  <entry>
+    <title>Unreal II Characters for UT2004 v1.1 (36 Characters)</title>
+    <link href="https://urpackage.net/#packs"/>
+    <id>https://urpackage.net/#u2-roster-v1.1</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>36 playable Unreal II: The Awakening and XMP characters rebuilt for UT2004 with Golem animation runtime, 4-color team skins, restored voices, gibs, and 36 custom Karma ragdolls.</summary>
+  </entry>
+
+  <entry>
+    <title>Unreal Tournament (1999) Roster for UT2004 v1.1 (193 Characters)</title>
+    <link href="https://urpackage.net/#packs"/>
+    <id>https://urpackage.net/#ut99-roster-v1.1</id>
+    <updated>2026-12-22T11:00:00Z</updated>
+    <summary>193 playable UT99 characters rebuilt for UT2004 from PC, PlayStation 2, Dreamcast, and Unreal 1 with team skins, classic voices, gibs, and UTComp support.</summary>
+  </entry>
+
+  <entry>
+    <title>Unreal Championship 2 Character Pack FinalRev 5.5.3 (36 Characters)</title>
+    <link href="https://urpackage.net/#packs"/>
+    <id>https://urpackage.net/#uc2-roster-5.5.3</id>
+    <updated>2026-12-22T10:00:00Z</updated>
+    <summary>36 Unreal Championship 2 Xbox characters rebuilt cleanly for UT2004 with team shaders, voices, Karma ragdolls, and online server compatibility.</summary>
+  </entry>
+
+  <entry>
+    <title>Hebeny (UC1 Memphis) for UT2004 v1.1</title>
+    <link href="https://urpackage.net/#packs"/>
+    <id>https://urpackage.net/#hebeny-v1.1</id>
+    <updated>2026-12-22T09:00:00Z</updated>
+    <summary>Restores the 2002 Xbox Unreal Championship face art, TexEnvMap gloss shaders, 4 team skins, gibs, and SFX for Hebeny in UT2004.</summary>
+  </entry>
+</feed>

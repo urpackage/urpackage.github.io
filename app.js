@@ -286,3 +286,54 @@
     })
     .catch(() => {});
 })();
+
+// Privacy-friendly click-to-play YouTube embeds (no YouTube scripts until clicked)
+(() => {
+  document.querySelectorAll(".yt-lite[data-yt-id]").forEach((box) => {
+    const btn = box.querySelector(".yt-play-btn");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const id = box.getAttribute("data-yt-id");
+      const title = box.getAttribute("data-yt-title") || "YouTube video";
+      if (!id || !/^[A-Za-z0-9_-]{6,20}$/.test(id)) return;
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      iframe.title = title;
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      box.replaceChildren(iframe);
+    });
+  });
+})();
+
+// Copy buttons for "Link to urPackage" embed codes
+(() => {
+  document.querySelectorAll("[data-copy-code]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = document.getElementById(btn.getAttribute("data-copy-code"));
+      if (!target || !navigator.clipboard) return;
+      const orig = btn.textContent;
+      navigator.clipboard.writeText(target.textContent.trim()).then(() => {
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      }).catch(() => {});
+    });
+  });
+})();
+
+// Optional live Discord online counter (lights up automatically once Server Widget is enabled)
+(() => {
+  const pill = document.querySelector("[data-discord-widget]");
+  if (!pill) return;
+  const guildId = pill.getAttribute("data-discord-widget");
+  if (!guildId || !/^\d+$/.test(guildId)) return;
+  fetch(`https://discord.com/api/guilds/${guildId}/widget.json`, { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((d) => {
+      if (typeof d.presence_count === "number") {
+        pill.textContent = `${d.presence_count} ONLINE`;
+        pill.hidden = false;
+      }
+    })
+    .catch(() => {});
+})();
