@@ -59,6 +59,7 @@ MODDB = [  # (path, project)
     ("/games/unreal-tournament-2004/addons/unreal-tournament-1999-roster-v10", "ut99roster"),
     ("/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10", "hebeny"),
     ("/games/unreal-tournament-2004/downloads/unrealizer-v010", "unrealizer"),
+    ("/games/unreal-tournament-2004/downloads/urgldrv-v036-opengl-43-pbrhdr-renderer-ut2004-ut99", "urgldrv"),
     ("/games/unreal-tournament-3/addons/ut99-robots-for-ut3-xan-mark-i-xan-mark-ii-warboss", "robots"),
     ("/games/unreal-tournament-3/addons/mr-crow-harlequin-ut2004-for-ut3", "crow"),
     ("/games/unreal-tournament-3/addons/cathode-divisor-ut2004-for-ut3", "cathode"),
