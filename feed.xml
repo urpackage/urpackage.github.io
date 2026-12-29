@@ -5,11 +5,19 @@
   <link href="https://urpackage.net/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://urpackage.net/" rel="alternate" type="text/html"/>
   <id>https://urpackage.net/</id>
-  <updated>2026-12-28T19:00:00Z</updated>
+  <updated>2026-12-29T11:08:05Z</updated>
   <author>
     <name>urPackage (Jared Fisher)</name>
     <uri>https://urpackage.net/</uri>
   </author>
+
+  <entry>
+    <title>UrGLDrv v0.3.7 — OpenGL 4.3+ Core PBR/HDR Renderer for UT2004 &amp; UT99</title>
+    <link href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.7"/>
+    <id>https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.7</id>
+    <updated>2026-12-29T11:08:05Z</updated>
+    <summary>Open-source (MPL-2.0) OpenGL 4.3+ renderer across all 7 UT2004 and UT99 Windows/Linux builds. More than 90 bugs fixed, with a picture much closer to the original renderers in both games. Drop-in TexturesPBR/ sidecar packs, Neutral HDR, tunable bloom, GTAO, SSR, FXAA, and FidelityFX CAS.</summary>
+  </entry>
 
   <entry>
     <title>UT3 Characters for UT2004 v1.4 (+ 5 Optional UrGLDrv PBR Packs)</title>
@@ -17,14 +25,6 @@
     <id>https://urpackage.net/#ut3-roster-v1.4</id>
     <updated>2026-12-28T12:00:00Z</updated>
     <summary>All 76 Unreal Tournament 3 multiplayer characters across 5 factions rebuilt for UT2004 (retail 3369 &amp; OldUnreal 3374), with 4-color team skins, UT3 voice banks, akimbo Dual Enforcers, 7 custom Karma ragdolls, and 5 optional .upbr PBR sidecar packs for UrGLDrv.</summary>
-  </entry>
-
-  <entry>
-    <title>UrGLDrv v0.3.6 — OpenGL 4.3+ Core PBR/HDR Renderer for UT2004 &amp; UT99</title>
-    <link href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.6"/>
-    <id>https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.6</id>
-    <updated>2026-12-28T06:00:00Z</updated>
-    <summary>Open-source (MPL-2.0) OpenGL 4.3+ renderer across all 7 UT2004 and UT99 Windows/Linux builds with stock parity, drop-in TexturesPBR/ sidecar packs, Neutral HDR, tunable bloom, GTAO, SSR, FXAA, and FidelityFX CAS.</summary>
   </entry>
 
   <entry>
