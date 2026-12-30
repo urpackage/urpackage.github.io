@@ -1103,6 +1103,32 @@ code {
   font-size: 0.94rem;
 }
 
+.wip-card-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 460px);
+  gap: 22px;
+  align-items: center;
+}
+
+.wip-card-media {
+  margin: 0;
+  border: 1px solid var(--border-dim);
+  background: #101218;
+  overflow: hidden;
+}
+
+.wip-card-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 780px) {
+  .wip-card-split {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Channels */
 .channels-grid {
   display: grid;
