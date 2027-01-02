@@ -3827,15 +3827,15 @@
    "body_image": "https://urpackage.net/assets/img/canon/unreal-nali-player-body.webp"
   },
   {
-   "triangles": 2554,
-   "mesh": "HumanFemaleA.EgyptFemaleA",
+   "triangles": 1969,
+   "mesh": "UC1Anims.EgyptFemaleA",
    "id": "uc1-hebeny",
    "name": "Hebeny",
    "game": "Unreal Championship",
    "deck": "uc1",
    "group": "Characters",
    "status": "shipped",
-   "note": "The UC1 model with its original 2002 face art and gloss shader restored.",
+   "note": "Her own 2002 Xbox model, with UC1's suit, moves and voice.",
    "original_animation": "Skeletal",
    "ported_in": [
     {

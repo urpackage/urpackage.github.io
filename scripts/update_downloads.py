@@ -196,7 +196,10 @@ def get_direct():
         p = f.get("project", "other")
         if p in UNLISTED_DIRECT:
             continue
-        out.append({"key": key, "name": DIRECT_NAMES.get(p, key.split("/")[-1]), "project": p,
+        name = DIRECT_NAMES.get(p, key.split("/")[-1])
+        if key.endswith(".upbr"):
+            name = name.replace("(direct .zip)", "(optional PBR pack)")
+        out.append({"key": key, "name": name, "project": p,
                     "downloads": int(f["downloads"]), "url": "https://downloads.urpackage.net/" + key})
     if not out:
         raise ValueError("no direct download files listed")

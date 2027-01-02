@@ -611,8 +611,8 @@
   "pc_triangles": 570
  },
  "uc1-hebeny": {
-  "triangles": 2554,
-  "mesh": "HumanFemaleA.EgyptFemaleA"
+  "triangles": 1969,
+  "mesh": "UC1Anims.EgyptFemaleA"
  },
  "uc2-malcolm": {
   "triangles": 3124,

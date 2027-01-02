@@ -282,8 +282,8 @@
           "item": {
             "@type": "CreativeWork",
             "name": "Hebeny (UC1 Memphis) for UT2004",
-            "version": "1.1",
-            "description": "Restores the 2002 Xbox Unreal Championship face art and gloss shader for Hebeny in UT2004, with 4 team skins and Xbox SFX.",
+            "version": "1.2",
+            "description": "Hebeny brings her original body, 98 embedded clips (75 UC1 + 23 UT2004), voice and effects from Unreal Championship (Xbox, 2002) to UT2004. She wears the same suit on every team. Two shoulder lights show her team.",
             "image": "https://urpackage.net/assets/img/pack-hebeny.webp",
             "url": "https://www.nexusmods.com/unrealtournament2004/mods/2515",
             "sameAs": [
@@ -1200,23 +1200,39 @@ MenuPreviewPBR=True</code></pre>
           </article>
 
           <article class="hud-panel pack-card">
-            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-hebeny.webp" data-zoom-w="1280" data-zoom-h="720" data-zoom-title="Hebeny (UC1 Memphis) for UT2004 (v1.1)" data-zoom-alt="Hebeny UC1 Memphis character in UT2004 showing front, side, and back views with gold and teal armor" aria-label="Inspect full size: Hebeny (UC1 Memphis) for UT2004 (v1.1)">
-              <img src="assets/img/pack-hebeny.webp" srcset="assets/img/pack-hebeny-640w.webp 640w, assets/img/pack-hebeny-960w.webp 960w, assets/img/pack-hebeny.webp 1280w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Hebeny UC1 Memphis character rendered in UT2004 with Unreal Championship gloss shaders" width="1280" height="720" loading="lazy">
-              <span class="pack-version">v1.1</span>
+            <button class="pack-media shot-trigger" type="button" data-zoom-src="assets/img/pack-hebeny.webp" data-zoom-w="1920" data-zoom-h="1080" data-zoom-title="Hebeny v1.2 in her plain UC1 suit with UrGLDrv and the PBR add-on" data-zoom-alt="Hebeny (UC1 Memphis) in her plain UC1 suit and gold armor, shown in UT2004 with UrGLDrv and the optional PBR add-on" aria-label="Inspect full size: Hebeny (UC1 Memphis) for UT2004 (v1.2)">
+              <img src="assets/img/pack-hebeny.webp" srcset="assets/img/pack-hebeny-640w.webp 640w, assets/img/pack-hebeny-960w.webp 960w, assets/img/pack-hebeny.webp 1920w" sizes="(max-width: 760px) 92vw, (max-width: 1240px) 46vw, 580px" alt="Hebeny (UC1 Memphis) in her plain UC1 suit and gold armor, shown in UT2004 with UrGLDrv and the optional PBR add-on" width="1920" height="1080" loading="lazy">
+              <span class="pack-version">v1.2</span>
             </button>
             <div class="pack-body">
               <h3>Hebeny (UC1 Memphis)</h3>
-              <p>Adds the 2002 Xbox Unreal Championship face art and gloss shader stock UT2004 left out for Hebeny.</p>
+              <p>Hebeny has her UC1 body, 98 embedded clips (75 UC1 + 23 UT2004), true-face portrait, menu shoulder glow, voice and effects. Two lights on her shoulders show her team. Servers and players need the same version.</p>
               <div class="link-pills">
-                <a class="pill-link pill-primary" href="https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_UT2004.zip" download title="Direct download (.zip)">Download · 0.4 MB</a>
+                <a class="pill-link pill-primary" href="https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_UT2004_v1.2.zip" download title="Direct download (.zip)">Download · 1.1 MB</a>
                 <a class="pill-link" href="https://www.nexusmods.com/unrealtournament2004/mods/2515" target="_blank" rel="noopener noreferrer">Nexus Mods</a>
                 <a class="pill-link" href="https://www.moddb.com/games/unreal-tournament-2004/addons/hebeny-uc1-memphis-for-ut2004-v10" target="_blank" rel="noopener noreferrer">ModDB</a>
                 <a class="pill-link" href="https://gamebanana.com/mods/749140" target="_blank" rel="noopener noreferrer">GameBanana</a>
-                <a class="pill-link" href="https://youtu.be/dxcK8zIC1EI" target="_blank" rel="noopener noreferrer">YouTube Trailer</a>
+                <a class="pill-link" href="https://youtu.be/zvQjHiyeBz4" target="_blank" rel="noopener noreferrer">YouTube Trailer</a>
                 <a class="pill-link" href="https://ut99.org/viewtopic.php?t=17418" target="_blank" rel="noopener noreferrer">UT99.org</a>
                 <a class="pill-link" href="https://www.oldunreal.com/phpBB3/viewtopic.php?t=11550" target="_blank" rel="noopener noreferrer">OldUnreal</a>
                 <a class="pill-link" href="known-issues.html#hebeny">Known issues</a>
               </div>
+              <details class="pack-pbr">
+                <summary>Optional PBR texture pack (.upbr · 2.0 MB)</summary>
+                <div class="pack-pbr-body">
+                  <p>The optional <code>.upbr</code> file adds sharper color textures plus normal, roughness, metallic and ambient occlusion maps for Hebeny and the Santa hat.</p>
+                  <p>The original 256x256 body and 128x128 face textures from the 2002 Xbox disc were enlarged 4x with local AI upscaling. The normal maps were estimated from those textures. The gloss comes from the original UC1 gloss masks. The Xbox game had no PBR maps of its own.</p>
+                  <p>With the free <a href="#urgldrv">UrGLDrv</a> OpenGL 4.3+ renderer, her gold armor reflects light like metal. Her suit and skin stay matte, and small details catch the light. The normal game renderers ignore the file. Servers do not need the PBR add-on.</p>
+                  <ol class="pack-pbr-steps">
+                    <li>Install the main Hebeny v1.2 pack and the free <a href="#urgldrv">UrGLDrv</a> renderer (v0.3.6 or later).</li>
+                    <li>Put <code>UC1Hebeny_PBR.upbr</code> into <code>UT2004/TexturesPBR/</code> (create the folder if it is missing). Do not unzip it.</li>
+                    <li>Set <code>RenderDevice=UrGLDrv.UrGLRenderDevice</code> under <code>[Engine.Engine]</code> in <code>System/UT2004.ini</code>.</li>
+                  </ol>
+                  <div class="link-pills" aria-label="Optional Hebeny PBR pack">
+                    <a class="pill-link" href="https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_PBR.upbr" download title="Hebeny optional PBR sidecar pack (.upbr)">Hebeny PBR · 2.0 MB</a>
+                  </div>
+                </div>
+              </details>
             </div>
           </article>
         </div>

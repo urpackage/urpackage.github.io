@@ -286,7 +286,7 @@ The first Xbox Unreal game.
 
 ### Characters
 
-- **Hebeny** (in game). The UC1 model with its original 2002 face art and gloss shader restored. Ported in [Hebeny (UC1 Memphis)](https://www.nexusmods.com/unrealtournament2004/mods/2515) · 2,554 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#uc1-hebeny)
+- **Hebeny** (in game). Her own 2002 Xbox model, with UC1's suit, moves and voice. Ported in [Hebeny (UC1 Memphis)](https://www.nexusmods.com/unrealtournament2004/mods/2515) · 1,969 triangles · original animation: Skeletal. [Entry](https://urpackage.net/canon.html#uc1-hebeny)
 
 ## Unreal II: The Awakening (2003)
 

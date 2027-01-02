@@ -1052,6 +1052,11 @@ code {
   margin-top: 4px;
 }
 
+.pack-pbr-body code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 /* WIPs */
 .wip-grid {
   display: grid;

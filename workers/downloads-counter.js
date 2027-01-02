@@ -21,6 +21,8 @@ const PROJECT = {
   "ut2004/ut3-roster/pbr/UT3Chars_PBR_Necris.upbr": "ut3roster",
   "ut2004/ut3-roster/pbr/UT3Chars_PBR_TwinSouls.upbr": "ut3roster",
   "ut2004/ut99-roster/UT99Chars_UT2004.zip": "ut99roster",
+  "ut2004/hebeny/UC1Hebeny_UT2004_v1.2.zip": "hebeny",
+  "ut2004/hebeny/UC1Hebeny_PBR.upbr": "hebeny",
 };
 const CORS = { "access-control-allow-origin": "*" };
 

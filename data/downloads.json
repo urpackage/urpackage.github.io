@@ -379,11 +379,25 @@
       "label": "urpackage.net",
       "items": [
         {
+          "key": "ut2004/hebeny/UC1Hebeny_PBR.upbr",
+          "name": "Hebeny (UC1 Memphis) (optional PBR pack)",
+          "project": "hebeny",
+          "downloads": 0,
+          "url": "https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_PBR.upbr"
+        },
+        {
           "key": "ut2004/hebeny/UC1Hebeny_UT2004.zip",
           "name": "Hebeny (UC1 Memphis) (direct .zip)",
           "project": "hebeny",
           "downloads": 66,
           "url": "https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_UT2004.zip"
+        },
+        {
+          "key": "ut2004/hebeny/UC1Hebeny_UT2004_v1.2.zip",
+          "name": "Hebeny (UC1 Memphis) (direct .zip)",
+          "project": "hebeny",
+          "downloads": 0,
+          "url": "https://downloads.urpackage.net/ut2004/hebeny/UC1Hebeny_UT2004_v1.2.zip"
         },
         {
           "key": "ut2004/u2-roster/U2Chars_UT2004_v1.0.zip",
@@ -436,35 +450,35 @@
         },
         {
           "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Ironguard.upbr",
-          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "name": "Unreal Tournament 3 Roster (optional PBR pack)",
           "project": "ut3roster",
           "downloads": 36,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Ironguard.upbr"
         },
         {
           "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Krall.upbr",
-          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "name": "Unreal Tournament 3 Roster (optional PBR pack)",
           "project": "ut3roster",
           "downloads": 35,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Krall.upbr"
         },
         {
           "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Liandri.upbr",
-          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "name": "Unreal Tournament 3 Roster (optional PBR pack)",
           "project": "ut3roster",
           "downloads": 39,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Liandri.upbr"
         },
         {
           "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_Necris.upbr",
-          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "name": "Unreal Tournament 3 Roster (optional PBR pack)",
           "project": "ut3roster",
           "downloads": 34,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_Necris.upbr"
         },
         {
           "key": "ut2004/ut3-roster/pbr/UT3Chars_PBR_TwinSouls.upbr",
-          "name": "Unreal Tournament 3 Roster (direct .zip)",
+          "name": "Unreal Tournament 3 Roster (optional PBR pack)",
           "project": "ut3roster",
           "downloads": 39,
           "url": "https://downloads.urpackage.net/ut2004/ut3-roster/pbr/UT3Chars_PBR_TwinSouls.upbr"
