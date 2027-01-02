@@ -5,11 +5,19 @@
   <link href="https://urpackage.net/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://urpackage.net/" rel="alternate" type="text/html"/>
   <id>https://urpackage.net/</id>
-  <updated>2026-12-29T11:08:05Z</updated>
+  <updated>2027-01-02T03:32:00Z</updated>
   <author>
     <name>urPackage (Jared Fisher)</name>
     <uri>https://urpackage.net/</uri>
   </author>
+
+  <entry>
+    <title>UrGLDrv v0.3.8 — OpenGL 4.3+ Core PBR/HDR Renderer for UT2004 &amp; UT99</title>
+    <link href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.8"/>
+    <id>https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.8</id>
+    <updated>2027-01-02T03:32:00Z</updated>
+    <summary>Open-source (MPL-2.0) OpenGL 4.3+ renderer across all 7 UT2004 and UT99 Windows/Linux builds. Removes multi-second AMD shader freezes in UT2004 on Windows (worst frame from 2.27 s down to under 0.1 s), adds background PBR streaming, AlphaToCoverage, UT99 MenuPreviewPBR, and eye/hair/cloth/clearcoat PBR profiles, and fixes UT99 v436 close crashes, Linux fullscreen scaling, and UT99 v469 brightness parity.</summary>
+  </entry>
 
   <entry>
     <title>UrGLDrv v0.3.7 — OpenGL 4.3+ Core PBR/HDR Renderer for UT2004 &amp; UT99</title>

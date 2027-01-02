@@ -167,13 +167,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://urpackage.net/#urgldrv",
       "name": "UrGLDrv",
-      "softwareVersion": "0.3.38",
+      "softwareVersion": "0.3.8",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Windows, Linux",
-      "description": "Free, open-source OpenGL 4.3+ Core renderer for Unreal Tournament 2004 (v3374/v3369) and Unreal Tournament 1999 (v469f/v436) across Linux and Windows, with split stock and PBR shaders, GPU-compressed DDS (BC4/BC5/BC7/DXT) .zip/.upbr TexturesPBR packs with _ORM/_ORMH support, MenuPreviewPBR studio lighting for 3D Character Select previews, real-time ShadowBitmapMaterial and BlobShadow projectors, PBR overlay shader preservation, GL_RGBA16F HDR with Neutral HDR/ACES/AgX tone mapping, tunable linear bloom, clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS.",
+      "description": "Free, open-source OpenGL 4.3+ Core renderer for Unreal Tournament 2004 (v3374/v3369) and Unreal Tournament 1999 (v469f/v436) across Linux and Windows, with split stock and PBR shaders, background PBR texture streaming, GPU-compressed DDS (BC4/BC5/BC7/DXT) .zip/.upbr TexturesPBR packs with _ORM/_ORMH support, MenuPreviewPBR studio lighting for 3D Character Select previews in both games, AlphaToCoverage, real-time ShadowBitmapMaterial and BlobShadow projectors, PBR overlay shader preservation, GL_RGBA16F HDR with Neutral HDR/ACES/AgX tone mapping, tunable linear bloom, clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS.",
       "license": "https://spdx.org/licenses/MPL-2.0.html",
       "url": "https://github.com/urpackage-org/UrGLDrv",
-      "downloadUrl": "https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.7",
+      "downloadUrl": "https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.8",
       "codeRepository": "https://github.com/urpackage-org/UrGLDrv",
       "screenshot": "https://urpackage.net/assets/img/urgldrv-akasha-matrix-4k-sbs.webp",
       "author": {
@@ -762,7 +762,7 @@
     <section class="section section-alt" id="urgldrv">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">OPENGL 4.3+ RENDERER // UrGLDrv v0.3.7</span>
+          <span class="section-tag">OPENGL 4.3+ RENDERER // UrGLDrv v0.3.8</span>
           <h2>UrGLDrv: OpenGL 4.3+ Core for UT2004 &amp; UT99</h2>
           <p class="section-intro">
             Drop-in open-source (MPL-2.0) renderer for UT2004 (OldUnreal v3374 &amp; Retail v3369) and UT99 (OldUnreal v469f &amp; Classic Retail v436) across Linux and Windows. Keeps stock visual parity on a neutral fast path while adding optional split PBR shaders, GPU-compressed DDS (<code>BC4</code>/<code>BC5</code>/<code>BC7</code>/<code>DXT</code>) <code>.zip</code>/<code>.upbr</code> character and map packs, <code>MenuPreviewPBR</code> studio lighting for 3D Character Select previews, real-time <code>ShadowBitmapMaterial</code> and <code>BlobShadow</code> projectors, PBR overlay preservation, <code>GL_RGBA16F</code> Neutral HDR/ACES/AgX tone mapping, tunable linear bloom with clean HUD separation, soft particles, GTAO, SSR, FXAA, and FidelityFX CAS without touching original <code>.utx</code> or <code>.u</code> packages.
@@ -1057,7 +1057,7 @@
 RenderDevice=UrGLDrv.UrGLRenderDevice
 <span class="c-dim"># UT99 uses GameRenderDevice= and WindowedRenderDevice=</span>
 
-<span class="c-dim"># Recommended v0.3.7 settings in System/UrGLDrv.ini:</span>
+<span class="c-dim"># Recommended v0.3.8 settings in System/UrGLDrv.ini:</span>
 <span class="c-gold">[UrGLDrv.UrGLRenderDevice]</span>
 MSAA=4
 ToneMap=3
@@ -1071,19 +1071,19 @@ Sharpen=0.25
 SidecarPBR=True
 MenuPreviewPBR=True</code></pre>
             <div class="spec-actions">
-              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.7" target="_blank" rel="noopener noreferrer">GitHub Releases (v0.3.7)</a>
+              <a class="btn btn-gold btn-sm" href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.8" target="_blank" rel="noopener noreferrer">GitHub Releases (v0.3.8)</a>
               <a class="btn btn-outline btn-sm" href="https://www.moddb.com/games/unreal-tournament-2004/downloads/urgldrv-v036-opengl-43-pbrhdr-renderer-ut2004-ut99" target="_blank" rel="noopener noreferrer">ModDB (v0.3.6)</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/urpackage-org/UrGLDrv" target="_blank" rel="noopener noreferrer">Source &amp; Docs</a>
             </div>
-            <div class="link-pills" aria-label="UrGLDrv v0.3.7 published binary downloads">
-              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut2004-win64-v3374.zip" target="_blank" rel="noopener noreferrer">UT2004 Win64 v3374</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut2004-win32-v3369.zip" target="_blank" rel="noopener noreferrer">UT2004 Win32 v3369</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut2004-linux-x64-v3374.tar.gz" target="_blank" rel="noopener noreferrer">UT2004 Linux v3374</a>
-              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut99-win64-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win64 v469f</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut99-win32-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v469f</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut99-win32-v436.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v436</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/UrGLDrv-v0.3.7-ut99-linux-x64-v469f.tar.gz" target="_blank" rel="noopener noreferrer">UT99 Linux v469f</a>
-              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.7/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
+            <div class="link-pills" aria-label="UrGLDrv v0.3.8 published binary downloads">
+              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut2004-win64-v3374.zip" target="_blank" rel="noopener noreferrer">UT2004 Win64 v3374</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut2004-win32-v3369.zip" target="_blank" rel="noopener noreferrer">UT2004 Win32 v3369</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut2004-linux-x64-v3374.tar.gz" target="_blank" rel="noopener noreferrer">UT2004 Linux v3374</a>
+              <a class="pill-link pill-primary" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut99-win64-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win64 v469f</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut99-win32-v469f.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v469f</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut99-win32-v436.zip" target="_blank" rel="noopener noreferrer">UT99 Win32 v436</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/UrGLDrv-v0.3.8-ut99-linux-x64-v469f.tar.gz" target="_blank" rel="noopener noreferrer">UT99 Linux v469f</a>
+              <a class="pill-link" href="https://github.com/urpackage-org/UrGLDrv/releases/download/v0.3.8/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt</a>
             </div>
           </article>
         </div>
