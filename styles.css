@@ -1269,12 +1269,19 @@ code {
 
 .lightbox-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px 12px;
   font-family: var(--font-display);
   font-weight: 600;
   color: var(--gold-hi-ink);
+}
+
+#lightbox-title {
+  min-width: 0;
+  flex: 1 1 200px;
+  overflow-wrap: anywhere;
 }
 
 .lightbox-actions {
@@ -1302,7 +1309,7 @@ code {
 }
 
 .lightbox-dialog.is-compare {
-  width: min(1560px, 96vw);
+  width: min(1560px, 100%);
 }
 
 /* Interactive before/after comparison slider (UrGLDrv 4K gallery & lightbox) */
@@ -1452,10 +1459,17 @@ body.is-compare-dragging {
 }
 
 @media (max-width: 560px) {
+  .lightbox {
+    padding: 12px;
+  }
+
   .compare-badge {
     top: 8px;
     padding: 3px 7px;
     font-size: 0.62rem;
+    max-width: calc(50% - 14px);
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .compare-badge-left {
@@ -1464,6 +1478,12 @@ body.is-compare-dragging {
 
   .compare-badge-right {
     right: 8px;
+  }
+
+  .lightbox-actions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
   }
 
   .compare-handle {

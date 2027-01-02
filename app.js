@@ -79,6 +79,7 @@
   const lightboxTitle = document.getElementById("lightbox-title");
   const lightboxClose = document.getElementById("lightbox-close");
   const backgroundRegions = [
+    document.querySelector(".skip-link"),
     document.getElementById("site-header"),
     document.getElementById("main-content"),
     document.getElementById("site-footer")
@@ -172,25 +173,42 @@
     lightboxCompare.hidden = false;
     lightboxCompareBefore.src = BLANK_IMG;
     lightboxCompareAfter.src = BLANK_IMG;
-    lightboxCompareBefore.src = btn.getAttribute("data-before") || "";
-    lightboxCompareAfter.src = btn.getAttribute("data-after") || "";
+    const beforeSrc = btn.getAttribute("data-before") || "";
+    const afterSrc = btn.getAttribute("data-after") || "";
+    const isZoomCrop = beforeSrc.includes("-zoom-") || afterSrc.includes("-zoom-");
+    lightboxCompareBefore.width = isZoomCrop ? 1600 : 3840;
+    lightboxCompareBefore.height = isZoomCrop ? 900 : 2160;
+    lightboxCompareAfter.width = isZoomCrop ? 1600 : 3840;
+    lightboxCompareAfter.height = isZoomCrop ? 900 : 2160;
+    lightboxCompareBefore.src = beforeSrc;
+    lightboxCompareAfter.src = afterSrc;
     if (lightboxRawStock) {
       lightboxRawStock.href = lightboxCompareBefore.src;
+      lightboxRawStock.textContent = isZoomCrop ? "Crop Stock \u2197" : "4K Stock \u2197";
       lightboxRawStock.hidden = false;
     }
     if (lightboxRawUrgl) {
       lightboxRawUrgl.href = lightboxCompareAfter.src;
+      lightboxRawUrgl.textContent = isZoomCrop ? "Crop UrGLDrv \u2197" : "4K UrGLDrv \u2197";
       lightboxRawUrgl.hidden = false;
     }
     lightboxCompareBefore.alt = btn.getAttribute("data-before-alt") || "Stock OpenGLDrv";
-    lightboxCompareAfter.alt = btn.getAttribute("data-after-alt") || "UrGLDrv v0.3.4";
-    if (lightboxCompareLeft) lightboxCompareLeft.textContent = btn.getAttribute("data-label-left") || "STOCK OPENGLDRV (4K)";
-    if (lightboxCompareRight) lightboxCompareRight.textContent = btn.getAttribute("data-label-right") || "URGLDRV v0.3.4 (4K PBR)";
+    lightboxCompareAfter.alt = btn.getAttribute("data-after-alt") || "UrGLDrv v0.3.8";
+    if (lightboxCompareLeft) lightboxCompareLeft.textContent = btn.getAttribute("data-label-left") || (isZoomCrop ? "STOCK (2.4x CROP)" : "STOCK OPENGLDRV (4K)");
+    if (lightboxCompareRight) lightboxCompareRight.textContent = btn.getAttribute("data-label-right") || (isZoomCrop ? "URGLDRV v0.3.8 (2.4x)" : "URGLDRV v0.3.8 (4K PBR)");
     const parentSlider = btn.closest("[data-compare]");
     const parentRange = parentSlider ? parentSlider.querySelector(".compare-range") : null;
     const startPos = parentRange ? parentRange.value : "50";
     lightboxCompare.style.setProperty("--pos", `${startPos}%`);
-    if (lightboxCompareRange) lightboxCompareRange.value = String(startPos);
+    if (lightboxCompareRange) {
+      lightboxCompareRange.value = String(startPos);
+      lightboxCompareRange.setAttribute(
+        "aria-label",
+        isZoomCrop
+          ? "Drag to compare Stock OpenGLDrv vs UrGLDrv v0.3.8 (2.4x 4K crop)"
+          : "Drag to compare Stock OpenGLDrv vs UrGLDrv v0.3.8 at full 4K"
+      );
+    }
     bindCompareSlider(lightboxCompare);
     lightboxTitle.textContent = btn.getAttribute("data-zoom-title") || "4K Interactive Comparison";
     backgroundRegions.forEach((el) => {

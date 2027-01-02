@@ -24,7 +24,7 @@
     <link href="https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.8"/>
     <id>https://github.com/urpackage-org/UrGLDrv/releases/tag/v0.3.8</id>
     <updated>2027-01-02T03:32:00Z</updated>
-    <summary>Open-source (MPL-2.0) OpenGL 4.3+ renderer across all 7 UT2004 and UT99 Windows/Linux builds. Removes multi-second AMD shader freezes in UT2004 on Windows (worst frame from 2.27 s down to under 0.1 s), adds background PBR streaming, AlphaToCoverage, UT99 MenuPreviewPBR, and eye/hair/cloth/clearcoat PBR profiles, and fixes UT99 v436 close crashes, Linux fullscreen scaling, and UT99 v469 brightness parity.</summary>
+    <summary>Open-source (MPL-2.0) OpenGL 4.3+ renderer across all 7 UT2004 and UT99 Windows/Linux builds. Cuts multi-second AMD shader freezes in UT2004 on Windows (worst external frame in DM-Rankin bot matches down from 2.27 s to 85–97 ms), adds background PBR streaming, AlphaToCoverage, UT99 MenuPreviewPBR, and eye/hair/cloth/clearcoat PBR profiles, and fixes UT99 v436 close crashes, Linux fullscreen scaling, and UT99 v469 brightness parity.</summary>
   </entry>
 
   <entry>
